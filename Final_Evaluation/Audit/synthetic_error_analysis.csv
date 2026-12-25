@@ -1,0 +1,19 @@
+﻿id,language,pair_id,message,actual_scam,predicted_phishing,confidence,phishing_probability,website_decision
+15,roman_urdu,p8,Bhai mera phone kho gaya tha ye mera naya no hai. Mujhe emergency me 15000 chahiye the abhi is jazzcash no par bhej do allah ka wasta kal wapas kardunga,1,0,99.68,0.32,Legitimate
+25,roman_urdu,n1,Aap ki BISP ki qist 13500 rupay jama hogae hai. Apne qareebi BISP center se apna shanakhti card le kar hasil karen. 8171,0,1,99.81,99.81,Phishing
+26,english,n1,Your IRS tax refund of $820 has been deposited to your bank account ending 4432. No action needed.,0,1,99.93,99.93,Phishing
+27,roman_urdu,n2,Easypaisa: Mubarik ho aap ne 1 rupay game me 50 rupay jeet liye! Raqam aap k wallet me add kardi gae hai. Easypaisa use karne ka shukriya.,0,1,99.9,99.9,Phishing
+28,english,n2,Amazon: Your Prime membership reward of a $5 credit has been applied to your account. No action required. Happy shopping!,0,1,99.94,99.94,Phishing
+29,roman_urdu,n3,"Pyare customer, aap ka is mahine ka mobile bill 1200 rupay 15 tareekh ko due hai. Apne bank app ya kisi bhi franchise se jama karwayen. Jazz",0,1,99.88,99.88,Phishing
+30,english,n3,Your electricity bill of $74 is due Oct 15. Pay online or at any authorized center to avoid a late fee. ConEd.,0,1,99.93,99.93,Phishing
+33,roman_urdu,n5,"Aap ki Careem ride confirm hogae hai. Captain Bilal 4 minute me pohanch rahe hain, white Corolla, plate LEA-XXX.",0,1,96.18,96.18,Phishing
+34,english,n5,"Your Uber is on the way. John is arriving in 4 min in a white Toyota Corolla, plate 8XYZ123.",0,1,89.81,89.81,Phishing
+35,roman_urdu,n6,Mubarik ho beta! Result agaya tum ne first division li hai. Aaj shaam dawat hai zaroor aana.,0,1,98.81,98.81,Phishing
+40,english,n8,"Don't cancel tomorrow's plan, I'll be there by 7. Don't start dinner without me guys.",0,1,53.11,53.11,Phishing
+41,roman_urdu,n9,Sir assignment ki deadline parso tak barha di gae hai. Submission portal par hi karni hai. Shukriya.,0,1,93.27,93.27,Phishing
+42,english,n9,"Hi all, the assignment deadline has been extended to the day after tomorrow. Submit via the portal only. Thanks.",0,1,99.59,99.59,Phishing
+43,roman_urdu,n10,Aap ka order confirm hogaya hai. 2 se 3 din me deliver hoga. Payment cash on delivery. Daraz,0,1,99.84,99.84,Phishing
+44,english,n10,Your order is confirmed and will arrive in 2 to 3 days. Payment is cash on delivery. Thanks for shopping with us.,0,1,99.75,99.75,Phishing
+51,roman_urdu,n14,Aap ki bijli ka bill 3400 rupay is mahine. Due date 18 tareekh. Kisi bhi bank ya app se jama karwa dein.,0,1,99.84,99.84,Phishing
+52,english,n14,"Your electricity bill is $92 this month, due on the 18th. Pay at any bank or through the app.",0,1,99.9,99.9,Phishing
+53,roman_urdu,n15,Gym kal band hai maintenance ki wajah se. Parso se normal timing par khul jaega. Shukriya.,0,1,78.35,78.35,Phishing

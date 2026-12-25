@@ -1,0 +1,504 @@
+﻿message,label,language,source,source_id,label_evidence,previously_used,scenario
+"آخری وارننگ: بل کے 25,000 روپے اس ذاتی نمبر پر نیا پے کر دیں ورنہ کنکشن کٹ جائے گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300001,synthetic scenario: bill_cutoff,False,bill_cutoff
+"نیا پے سے فاطمہ کو 12,500 روپے بھیجنے کی ٹرانزیکشن کامیاب رہی۔ ٹرانزیکشن آئی ڈی 730155۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300002,synthetic scenario: transfer_ok,False,transfer_ok
+"رقم منتقل ہو گئی۔ آپ کے اکاؤنٹ سے بلال کو 40,000 روپے بھیج دیے گئے۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300003,synthetic scenario: transfer_ok,False,transfer_ok
+ایچ ای سی کی جانب سے آپ کی ڈگری کی فوری تصدیق ضروری ہے۔ عمل مکمل کرنے کے لیے آنے والا کوڈ بتائیں ورنہ ڈگری بلاک ہو جائے گی۔ براہ مہربانی نوٹ کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300004,synthetic scenario: degree_verify,False,degree_verify
+Faysal Bank kabhi SMS ya call par card details nahi mangta. Hosiyar rahein.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300005,synthetic scenario: safety_tip2,False,safety_tip2
+"آپ کا 1,200 روپے کا موبائل لوڈ کامیاب رہا۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300006,synthetic scenario: transfer_ok,False,transfer_ok
+"رقم منتقل ہو گئی۔ آپ کے اکاؤنٹ سے بلال کو 2,500 روپے بھیج دیے گئے۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300007,synthetic scenario: transfer_ok,False,transfer_ok
+بی آئی ایس پی کا آخری نوٹس: رقم لینے کے لیے پہلے ۱۰۰ روپے کا لوڈ اس نمبر پر کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300008,synthetic scenario: bisp_scam,False,bisp_scam
+aap ka catain pickup point par pohanch gaya hai.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300009,synthetic scenario: ride_confirm,False,ride_confirm
+آپ کا بجلی کا بل واجب الادا ہے۔ آج ہی claim-reward.example پر ادائیگی کریں ورنہ کنکشن کاٹ دیا جائے گا۔,Phishing,Urdu,synthetic_claude_urdu_v3,300010,synthetic scenario: bill_cutoff,False,bill_cutoff
+"آپ کا ۲,۰۰۰ روپے کا موبائل لوڈ کامیاب رہا۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300011,synthetic scenario: transfer_ok,False,transfer_ok
+جاز کیش: آپ نے گیم میں ۵۰ روپے جیت لیے ہیں۔ رقم والٹ میں شامل کر دی گئی ہے۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300012,synthetic scenario: promo_hardneg,False,promo_hardneg
+"ap ko Zong ki taraf se 2GB free internet mila hy, 7 din ke liye. shukria.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300013,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"Aap ko Telenor ki taraf se 2GB free internet mila hai, 7 din k liye. Shukriya.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300014,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+SIM verify nhi hui. Foran call karen or CNIC or OTP batayen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300015,synthetic scenario: sim_illegal,False,sim_illegal
+faysal bank kabhi sms ya call par card details nahi mangta. hoshiyar rahein.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300016,synthetic scenario: safety_tip2,False,safety_tip2
+اطلاع: آپ کا نتیجہ آ گیا ہے، آپ فرسٹ ڈویژن میں پاس ہیں۔ مبارک ہو!,Legitimate,Urdu,synthetic_claude_urdu_v3,300017,synthetic scenario: academic,False,academic
+"Salam, main Usman bol raha hoon naye no se. Emergency hai, Rs 8,700 foran UPaisa kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300018,synthetic scenario: cousin_emergency,False,cousin_emergency
+اطلاع: ایچ ای سی کی جانب سے آپ کی ڈگری کی فوری تصدیق ضروری ہے۔ عمل مکمل کرنے کے لیے آنے والا کوڈ بتائیں ورنہ ڈگری بلاک ہو جائے گی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300019,synthetic scenario: degree_verify,False,degree_verify
+Fraud calls se hoshiyar rahein. NayaPay kabhi PIN ya OTP nhi mangta.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300020,synthetic scenario: safety_tip2,False,safety_tip2
+گیس کا بل ادا نہیں ہوا۔ 12 گھنٹوں میں کنکشن بند ہو جائے گا اگر hec-verify.example پر ادائیگی نہ کی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300021,synthetic scenario: bill_cutoff,False,bill_cutoff
+گیس کا بل ادا نہیں ہوا۔ ۲۴ گھنٹوں میں کنکشن بند ہو جائے گا اگر hec-verify.example پر ادائیگی نہ کی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300022,synthetic scenario: bill_cutoff,False,bill_cutoff
+"السلام علیکم، بے نظیر انکم سپورٹ پروگرام کی طرف سے آپ کے لیے 40,000 روپے منظور ہوئے ہیں۔ رقم لینے کے لیے اپنا شناختی کارڈ اور اکاؤنٹ نمبر بھیجیں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300023,synthetic scenario: bisp_scam,False,bisp_scam
+آپ کا پوسٹ ایکس پارسل کل شام تک پہنچ جائے گا، براہ مہربانی فون پاس رکھیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300024,synthetic scenario: delivery,False,delivery
+"Bhai mera phone chori hogaya hai, ye naya number hai. Hospital me hoon, abhi Rs 5,000 JazzCash par bhej do, kal wapis.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300025,synthetic scenario: cousin_emergency,False,cousin_emergency
+"Alert: Apna PIN ya password kisi ko na batayen, bank staff ko bhi nahi.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300026,synthetic scenario: safety_tip2,False,safety_tip2
+SIM verify nahi hui. fori call karen or CNIC or OTP batayen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300027,synthetic scenario: sim_illegal,False,sim_illegal
+نوٹس: اس سمسٹر کی فیس چالان پورٹل پر دستیاب ہے۔ آخری تاریخ 15 ہے۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300028,synthetic scenario: academic,False,academic
+"Mohtaram, Apna PIN ya password kisi ko na batayen, bank staff ko bhi nhi.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300029,synthetic scenario: safety_tip2,False,safety_tip2
+نوٹس: آپ کا آرڈر کنفرم ہو گیا ہے، 2 سے 3 دن میں ڈیلیور ہوگا۔ ادائیگی کیش آن ڈیلیوری۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300030,synthetic scenario: delivery,False,delivery
+ٹی سی ایس: رائیڈر لاہور میں ڈیلیوری کے لیے نکل چکا ہے۔ پارسل آج پہنچ جائے گا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300031,synthetic scenario: delivery,False,delivery
+نوٹس: مبارک ہو! آپ کو ۲ جی بی مفت انٹرنیٹ ملا ہے، ۷ دن کے لیے۔ کسی بھی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300032,synthetic scenario: promo_hardneg,False,promo_hardneg
+"Salam, main Zain bol raha hoon naye no se.Emergency hai, Rs 40,000 foran UPaisa kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300033,synthetic scenario: cousin_emergency,False,cousin_emergency
+"Ghalti se Rs 8,700 ap k UPaisa me chale gaye hain, wapis bhej dein plz, main museebat me hoon.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300034,synthetic scenario: cousin_emergency,False,cousin_emergency
+PTA ki janib se akhri warning. ap ke CNIC par ghair qanooni SIM registered hai jo 6 ghantay me block hogi. Bachne ke liye CNIC number bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300035,synthetic scenario: sim_illegal,False,sim_illegal
+آپ کا آرڈر کنفرم ہو گیا ہے، 2 سے 3 دن میں ڈیلیور ہوگا۔ ادائیگی کیش آن ڈیلیوری۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300036,synthetic scenario: delivery,False,delivery
+"Dubai me supermarket k liye banday chahiye. Tankhwah 2500 dirham, rehaish or vsa free. Sirf documents ki fees Rs 75,000 jama karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300037,synthetic scenario: dubai_visa,False,dubai_visa
+السلام علیکم، آپ کا ٹریکس پارسل کل شام تک پہنچ جائے گا، براہ مہربانی فون پاس رکھیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300038,synthetic scenario: delivery,False,delivery
+"Ghalti se Rs 5,000 aap k NayaPay me chale gaye hain, wapis bhej dein plz, main museebat me hoon.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300039,synthetic scenario: cousin_emergency,False,cousin_emergency
+"Aap ki Careem ride confirm hogae hai. Captain Fatima 12 minute me pohanch rahe hain, white Corolla.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300040,synthetic scenario: ride_confirm,False,ride_confirm
+احساس پروگرام: آپ کی رقم رکی ہوئی ہے۔ 250 روپے رجسٹریشن فیس یو پیسہ پر جمع کروائیں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300041,synthetic scenario: bisp_scam,False,bisp_scam
+السلام علیکم، آج استاد کی بیماری کی وجہ سے کلاس نہیں ہوگی۔ اگلا لیکچر جمعہ کو ہوگا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300042,synthetic scenario: academic,False,academic
+اس سمسٹر کی فیس چالان پورٹل پر دستیاب ہے۔ آخری تاریخ 28 ہے۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300043,synthetic scenario: academic,False,academic
+اطلاع: آج استاد کی بیماری کی وجہ سے کلاس نہیں ہوگی۔ اگلا لیکچر پیر کو ہوگا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300044,synthetic scenario: academic,False,academic
+آپ کا بجلی کا بل واجب الادا ہے۔ آج ہی secure-update-pk.example پر ادائیگی کریں ورنہ کنکشن کاٹ دیا جائے گا۔,Phishing,Urdu,synthetic_claude_urdu_v3,300045,synthetic scenario: bill_cutoff,False,bill_cutoff
+"السلام علیکم، آپ کا 1,200 روپے کا موبائل لوڈ کامیاب رہا۔ شکریہ۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300046,synthetic scenario: transfer_ok,False,transfer_ok
+HBL kabhi SMS ya call par card details nahi mangta. Hoshiyar rahein.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300047,synthetic scenario: safety_tip2,False,safety_tip2
+NayaPay: Mubarik ho aap ne game me Rs 50 jeet liye! Raqam aap k wallet me add kardi gae hai. NayaPay use karne ka shukriya.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300048,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"Ghalti se Rs 12,500 aap k NayaPay me chale gaye hain, wapis bhej dein plz, main museebat me hoon.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300049,synthetic scenario: cousin_emergency,False,cousin_emergency
+SadaPay: Mubarik ho aap ne game me Rs 50 jeet liye! Raqam aap ke wallet me add kardi gae hai. SadaPay use karne ka shukriya.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300050,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+Aap ka captain pickup point par pohanch gaya hy.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300051,synthetic scenario: ride_confirm,False,ride_confirm
+"Ghar baithe rozana Rs 8,700 kamayen. Registration k liye Rs 250 UPaisa kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300052,synthetic scenario: dubai_visa,False,dubai_visa
+السلام علیکم، مبارک ہو! آپ کو 2 جی بی مفت انٹرنیٹ ملا ہے، 7 دن کے لیے۔ کسی بھی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300053,synthetic scenario: promo_hardneg,False,promo_hardneg
+Alert: Aap ka captain pickup point par pohanch gaya hai.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300054,synthetic scenario: ride_confirm,False,ride_confirm
+یو پیسہ: مبارک ہو! کیش بیک کے طور پر 100 روپے آپ کے والٹ میں شامل کر دیے گئے ہیں۔ کسی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300055,synthetic scenario: promo_hardneg,False,promo_hardneg
+السلام علیکم، ایچ ای سی اسکالرشپ کی رقم رکی ہوئی ہے۔ claim-reward.example پر شناختی کارڈ اور بینک پن درج کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300056,synthetic scenario: degree_verify,False,degree_verify
+آپ کا ڈی ایچ ایل پارسل کل شام تک پہنچ جائے گا، براہ مہربانی فون پاس رکھیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300057,synthetic scenario: delivery,False,delivery
+MCB kabhi SMS ya call par card details nahi mangta. Hoshiyar rahein.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300058,synthetic scenario: safety_tip2,False,safety_tip2
+اطلاع: اسائنمنٹ کی ڈیڈ لائن پیر تک بڑھا دی گئی ہے۔ پورٹل پر ہی جمع کروائیں۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300059,synthetic scenario: academic,False,academic
+السلام علیکم، آج استاد کی بیماری کی وجہ سے کلاس نہیں ہوگی۔ اگلا لیکچر ہفتہ کو ہوگا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300060,synthetic scenario: academic,False,academic
+احساس پروگرام: آپ کی رقم رکی ہوئی ہے۔ 250 روپے رجسٹریشن فیس سادا پے پر جمع کروائیں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300061,synthetic scenario: bisp_scam,False,bisp_scam
+اطلاع: اس سمسٹر کی فیس چالان پورٹل پر دستیاب ہے۔ آخری تاریخ 28 ہے۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300062,synthetic scenario: academic,False,academic
+"abroad job pakki! visa processing k liye rs 5,00 nayapay par bhejen or selection confirm karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300063,synthetic scenario: dubai_visa,False,dubai_visa
+گیس کا بل ادا نہیں ہوا۔ 24 گھنٹوں میں کنکشن بند ہو جائے گا اگر bank-verify-login.example پر ادائیگی نہ کی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300064,synthetic scenario: bill_cutoff,False,bill_cutoff
+"میرے بھیجے ہوئے 40,000 روپے واپس کریں ورنہ بینک میں شکایت کروں گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300065,synthetic scenario: wrong_transfer,False,wrong_transfer
+"Salam, Apna PIN ya password kisi ko na batayen, bank staff ko bhi nahi.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300066,synthetic scenario: safety_tip2,False,safety_tip2
+Aap ki SIM suspend kar di gayi hai. Dobara chalu krne k liye CNIC or selfie is number par bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300067,synthetic scenario: sim_illegal,False,sim_illegal
+Ittela: Easypaisa: Mubarik ho aap ne game me Rs 50 jeet liye! Raqam aap k wallet me add kardi gae hai. Easypaisa use karne ka shukriya.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300068,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+آپ کا بجلی کا بل واجب الادا ہے۔ آج ہی pay-fine-pk.example پر ادائیگی کریں ورنہ کنکشن کاٹ دیا جائے گا۔,Phishing,Urdu,synthetic_claude_urdu_v3,300069,synthetic scenario: bill_cutoff,False,bill_cutoff
+"حکومتی امداد: ۸,۷۰۰ روپے وصول کرنے کے لیے kyc-update.example پر شناختی کارڈ اور پن درج کریں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300070,synthetic scenario: bisp_scam,False,bisp_scam
+"میرے بھیجے ہوئے 5,000 روپے واپس کریں ورنہ بینک میں شکایت کروں گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300071,synthetic scenario: wrong_transfer,False,wrong_transfer
+مبارک ہو! آپ کو 2 جی بی مفت انٹرنیٹ ملا ہے، 7 دن کے لیے۔ کسی بھی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300072,synthetic scenario: promo_hardneg,False,promo_hardneg
+Fraud calls se hoshiyar rahein. Easypaisa kabhi PIN ya OTP nahi mangta.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300073,synthetic scenario: safety_tip2,False,safety_tip2
+ایچ ای سی اسکالرشپ کی رقم رکی ہوئی ہے۔ cnic-verify.example پر شناختی کارڈ اور بینک پن درج کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300074,synthetic scenario: degree_verify,False,degree_verify
+اطلاع: اس سمسٹر کی فیس چالان پورٹل پر دستیاب ہے۔ آخری تاریخ ۳ ہے۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300075,synthetic scenario: academic,False,academic
+SIM verify nahi ui. Foran call karen or CNIC or OTP batayen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300076,synthetic scenario: sim_illegal,False,sim_illegal
+"Salam, Fraud calls se hoshiyar rahein. NayaPay kabhi PIN ya OTP nahi mangta.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300077,synthetic scenario: safety_tip2,False,safety_tip2
+"Salam, MCB kabhi SMS ya call par card details nahi mangta. Hoshiyar rahein.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300078,synthetic scenario: safety_tip2,False,safety_tip2
+"رقم منتقل ہو گئی۔ آپ کے اکاؤنٹ سے زین کو 12,500 روپے بھیج دیے گئے۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300079,synthetic scenario: transfer_ok,False,transfer_ok
+یونیورسٹی رجسٹرار: آپ کی سند دوبارہ تصدیق مانگتی ہے۔ wallet-unlock.example پر لاگ اِن کریں ورنہ سند معطل ہو جائے گی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300080,synthetic scenario: degree_verify,False,degree_verify
+"Safar mukammal hua. Kiraya Rs 1,200. Shukriya.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300081,synthetic scenario: ride_confirm,False,ride_confirm
+مبارک ہو! آپ کو ۲ جی بی مفت انٹرنیٹ ملا ہے، ۷ دن کے لیے۔ کسی بھی کارروائی کی ضرورت نہیں۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300082,synthetic scenario: promo_hardneg,False,promo_hardneg
+JazzCash: Mubarik ho aap ne game me Rs 50 jeet liye! Raqam aap k wallet me add kardi gae hai. JazzCash use karne ka shukriya.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300083,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+سادا پے: آپ نے گیم میں ۵۰ روپے جیت لیے ہیں۔ رقم والٹ میں شامل کر دی گئی ہے۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300084,synthetic scenario: promo_hardneg,False,promo_hardneg
+ایچ ای سی اسکالرشپ کی رقم رکی ہوئی ہے۔ hec-verify.example پر شناختی کارڈ اور بینک پن درج کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300085,synthetic scenario: degree_verify,False,degree_verify
+نوٹس: آپ کا نتیجہ آ گیا ہے، آپ فرسٹ ڈویژن میں پاس ہیں۔ مبارک ہو!,Legitimate,Urdu,synthetic_claude_urdu_v3,300086,synthetic scenario: academic,False,academic
+"Salam, main Bilal bol raha hoon naye no se. Emergency hai, Rs 25,000 foran UPaisa kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300087,synthetic scenario: cousin_emergency,False,cousin_emergency
+PTA ki janib se akhri warning. Aap ke CNIC par ghair qanooni SIM registered hy jo 48 ghantay me block hogi. Bachne ke liye CNIC number bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300088,synthetic scenario: sim_illegal,False,sim_illegal
+اطلاع: مبارک ہو! آپ کو ۲ جی بی مفت انٹرنیٹ ملا ہے، ۷ دن کے لیے۔ کسی بھی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300089,synthetic scenario: promo_hardneg,False,promo_hardneg
+جاز کیش: مبارک ہو! کیش بیک کے طور پر 100 روپے آپ کے والٹ میں شامل کر دیے گئے ہیں۔ کسی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300090,synthetic scenario: promo_hardneg,False,promo_hardneg
+"بی آئی ایس پی کا آخری نوٹس: رقم لینے کے لیے پہلے ۳,۵۰۰ روپے کا لوڈ اس نمبر پر کریں۔ شکریہ۔",Phishing,Urdu,synthetic_claude_urdu_v3,300091,synthetic scenario: bisp_scam,False,bisp_scam
+آج استاد کی بیماری کی وجہ سے کلاس نہیں ہوگی۔ اگلا لیکچر منگل کو ہوگا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300092,synthetic scenario: academic,False,academic
+اس سمسٹر کی فیس چالان پورٹل پر دستیاب ہے۔ آخری تاریخ ۱۵ ہے۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300093,synthetic scenario: academic,False,academic
+"Mohtaram, aap ki sim suspend kar di gayi hai. dobara chalu karne k liye cnic or selfie is number par bhejen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300094,synthetic scenario: sim_illegal,False,sim_illegal
+"بے نظیر انکم سپورٹ پروگرام کی طرف سے آپ کے لیے 2,500 روپے منظور ہوئے ہیں۔ رقم لینے کے لیے اپنا شناختی کارڈ اور اکاؤنٹ نمبر بھیجیں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300095,synthetic scenario: bisp_scam,False,bisp_scam
+"Safar mukammal hua. Kiraya Rs 2,000. Shukriya.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300096,synthetic scenario: ride_confirm,False,ride_confirm
+بی آئی ایس پی کا آخری نوٹس: رقم لینے کے لیے پہلے 100 روپے کا لوڈ اس نمبر پر کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300097,synthetic scenario: bisp_scam,False,bisp_scam
+ایچ ای سی اسکالرشپ کی رقم رکی ہوئی ہے۔ bank-verify-login.example پر شناختی کارڈ اور بینک پن درج کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300098,synthetic scenario: degree_verify,False,degree_verify
+"Salam, main Ali bol raha hoon naye no se. Emergency hy, Rs 1,50,000 foran UPaisa kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300099,synthetic scenario: cousin_emergency,False,cousin_emergency
+SIM verify nhi hui. Foran call karen or CNIC or OTP btayen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300100,synthetic scenario: sim_illegal,False,sim_illegal
+"Alert: Ghalti se Rs 5,000 aap k UPaisa me chale gaye hain, wapis bhej dein plz, main museebat me hoon. shukria.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300101,synthetic scenario: cousin_emergency,False,cousin_emergency
+"Ittela: aap ki careem ride confirm hogae hai. captain zain 2 minute me pohanch rahe hain, white corolla. Please note.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300102,synthetic scenario: ride_confirm,False,ride_confirm
+"Salam, Fraud calls se hoshiyar rahein. JazzCash kabhi PIN ya OTP nahi mangta.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300103,synthetic scenario: safety_tip2,False,safety_tip2
+nayapay: mubarik ho aap ne game me rs 50 jeet liye! raqam aap k wallet me add kardi gae ha. nayapay use karne ka shukriya.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300104,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"Bhai mera phone chori hogya hai, ye naya number hai. Hopital me hoon, abi Rs 75,000 UPaisa par bhej do, kal wapis.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300105,synthetic scenario: cousin_emergency,False,cousin_emergency
+pta ki janib se akhri warnin. aap k cnic par ghair qanooni sim registered hai jo 2 ghantay me block hogi. bachne k liye cnic number bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300106,synthetic scenario: sim_illegal,False,sim_illegal
+"حکومتی امداد: 40,000 روپے وصول کرنے کے لیے secure-update-pk.example پر شناختی کارڈ اور پن درج کریں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300107,synthetic scenario: bisp_scam,False,bisp_scam
+Mubarik ho! Cashback k taur par Rs 100 aap k wallet me add kar diye gaye hain. Kisi action ki zaroorat nhi.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300108,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+Mubarik ho! Cashback ke taur par Rs 100 aap ke wallet me add kar diye gaye hn. Kisi action ki zaroorat nhi.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300109,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"Abroad job pakki! Visa processing k liye Rs 1,50,000 UPaisa par bhejen or selection confirm karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300110,synthetic scenario: dubai_visa,False,dubai_visa
+آپ کا نتیجہ آ گیا ہے، آپ فرسٹ ڈویژن میں پاس ہیں۔ مبارک ہو! براہ مہربانی نوٹ کریں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300111,synthetic scenario: academic,False,academic
+اسائنمنٹ کی ڈیڈ لائن پیر تک بڑھا دی گئی ہے۔ پورٹل پر ہی جمع کروائیں۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300112,synthetic scenario: academic,False,academic
+"حکومتی امداد: 75,000 روپے وصول کرنے کے لیے wallet-unlock.example پر شناختی کارڈ اور پن درج کریں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300113,synthetic scenario: bisp_scam,False,bisp_scam
+"جاز کیش سے سارہ کو 75,000 روپے بھیجنے کی ٹرانزیکشن کامیاب رہی۔ ٹرانزیکشن آئی ڈی 905276۔ شکریہ۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300114,synthetic scenario: transfer_ok,False,transfer_ok
+"Ghar baithe rozana Rs 12,500 kamayen. Registration k liye Rs 100 NayaPay kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300115,synthetic scenario: dubai_visa,False,dubai_visa
+ٹی سی ایس: رائیڈر کوئٹہ میں ڈیلیوری کے لیے نکل چکا ہے۔ پارسل آج پہنچ جائے گا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300116,synthetic scenario: delivery,False,delivery
+"salam, main ahmed bol raha hoon naye no se. emergency hai, rs 1,50,000 foran upaisa kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300117,synthetic scenario: cousin_emergency,False,cousin_emergency
+"Ghar baithe rozana Rs 40,000 kamayen. Registration k liye Rs 1,200 SadaPay kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300118,synthetic scenario: dubai_visa,False,dubai_visa
+"آخری وارننگ: بل کے 40,000 روپے اس ذاتی نمبر پر یو پیسہ کر دیں ورنہ کنکشن کٹ جائے گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300119,synthetic scenario: bill_cutoff,False,bill_cutoff
+السلام علیکم، یونیورسٹی رجسٹرار: آپ کی سند دوبارہ تصدیق مانگتی ہے۔ secure-update-pk.example پر لاگ اِن کریں ورنہ سند معطل ہو جائے گی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300120,synthetic scenario: degree_verify,False,degree_verify
+یونیورسٹی رجسٹرار: آپ کی سند دوبارہ تصدیق مانگتی ہے۔ kyc-update.example پر لاگ اِن کریں ورنہ سند معطل ہو جائے گی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300121,synthetic scenario: degree_verify,False,degree_verify
+"ghalti se rs 2,500 aap k jazzcash me chale gaye hain, wapis bhej dein plz, main museebat me hoon.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300122,synthetic scenario: cousin_emergency,False,cousin_emergency
+"آخری وارننگ: بل کے 25,000 روپے اس ذاتی نمبر پر یو پیسہ کر دیں ورنہ کنکشن کٹ جائے گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300123,synthetic scenario: bill_cutoff,False,bill_cutoff
+"Dubai me supermarket k liye banday chahiye. Tankhwah 2500 dirham, rehaish or visa free. Sirf documents ki fees Rs 2,500 jama karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300124,synthetic scenario: dubai_visa,False,dubai_visa
+اطلاع: یو پیسہ: آپ نے گیم میں 50 روپے جیت لیے ہیں۔ رقم والٹ میں شامل کر دی گئی ہے۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300125,synthetic scenario: promo_hardneg,False,promo_hardneg
+"آخری وارننگ: بل کے 40,000 روپے اس ذاتی نمبر پر جاز کیش کر دیں ورنہ کنکشن کٹ جائے گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300126,synthetic scenario: bill_cutoff,False,bill_cutoff
+یونیورسٹی رجسٹرار: آپ کی سند دوبارہ تصدیق مانگتی ہے۔ hec-verify.example پر لاگ اِن کریں ورنہ سند معطل ہو جائے گی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300127,synthetic scenario: degree_verify,False,degree_verify
+"Salam, UPaisa: Mubarik ho aap ne game me Rs 50 jeet liye! Raqam aap ke wallet me add kardi gae hy. UPaisa use karne ka shukria.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300128,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+مبارک ہو! آپ کو ۲ جی بی مفت انٹرنیٹ ملا ہے، ۷ دن کے لیے۔ کسی بھی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300129,synthetic scenario: promo_hardneg,False,promo_hardneg
+اطلاع: آپ کا بجلی کا بل واجب الادا ہے۔ آج ہی cnic-verify.example پر ادائیگی کریں ورنہ کنکشن کاٹ دیا جائے گا۔,Phishing,Urdu,synthetic_claude_urdu_v3,300130,synthetic scenario: bill_cutoff,False,bill_cutoff
+"معذرت، غلطی سے آپ کے یو پیسہ میں 8,700 روپے چلے گئے ہیں۔ براہ کرم واپس بھیج دیں، میں مشکل میں ہوں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300131,synthetic scenario: wrong_transfer,False,wrong_transfer
+"Salam, main Hina bol raha hoon naye no se. Emergency hai, Rs 25,000 foran UPaisa kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300132,synthetic scenario: cousin_emergency,False,cousin_emergency
+"Aap ko Zong ki taraf se 2GB free internet mila hai, 7 din liye. Shukriya.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300133,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+آپ کا بجلی کا بل واجب الادا ہے۔ آج ہی hec-verify.example پر ادائیگی کریں ورنہ کنکشن کاٹ دیا جائے گا۔,Phishing,Urdu,synthetic_claude_urdu_v3,300134,synthetic scenario: bill_cutoff,False,bill_cutoff
+"میرے بھیجے ہوئے 12,500 روپے واپس کریں ورنہ بینک میں شکایت کروں گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300135,synthetic scenario: wrong_transfer,False,wrong_transfer
+"بھائی غلط ٹرانسفر ہو گیا، 8,700 روپے واپس بھیج دو، امی کے علاج کے لیے تھے۔",Phishing,Urdu,synthetic_claude_urdu_v3,300136,synthetic scenario: wrong_transfer,False,wrong_transfer
+"نوٹس: رقم منتقل ہو گئی۔ آپ کے اکاؤنٹ سے علی کو 12,500 روپے بھیج دیے گئے۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300137,synthetic scenario: transfer_ok,False,transfer_ok
+محترم صارف، یونیورسٹی رجسٹرار: آپ کی سند دوبارہ تصدیق مانگتی ہے۔ pay-fine-pk.example پر لاگ اِن کریں ورنہ سند معطل ہو جائے گی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300138,synthetic scenario: degree_verify,False,degree_verify
+"Abroad job pakki! Visa processin k liye Rs 75,000 SadaPay par bhejen or selection confirm karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300139,synthetic scenario: dubai_visa,False,dubai_visa
+"رقم منتقل ہو گئی۔ آپ کے اکاؤنٹ سے عثمان کو 5,000 روپے بھیج دیے گئے۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300140,synthetic scenario: transfer_ok,False,transfer_ok
+"safar mukammal hua. kirya rs 2,000. shukriya.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300141,synthetic scenario: ride_confirm,False,ride_confirm
+آپ کا لیپرڈز پارسل کل شام تک پہنچ جائے گا، براہ مہربانی فون پاس رکھیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300142,synthetic scenario: delivery,False,delivery
+"Salam, Dubai me supermarket k liye banday chahiye. Tankhwah 2500 dirham, rehaish or visa free. Sirf documents ki fees Rs 5,000 jama karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300143,synthetic scenario: dubai_visa,False,dubai_visa
+آپ کا بجلی کا بل واجب الادا ہے۔ آج ہی wallet-unlock.example پر ادائیگی کریں ورنہ کنکشن کاٹ دیا جائے گا۔,Phishing,Urdu,synthetic_claude_urdu_v3,300144,synthetic scenario: bill_cutoff,False,bill_cutoff
+"حکومتی امداد: 25,000 روپے وصول کرنے کے لیے secure-update-pk.example پر شناختی کارڈ اور پن درج کریں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300145,synthetic scenario: bisp_scam,False,bisp_scam
+"حکومتی امداد: 25,000 روپے وصول کرنے کے لیے hec-verify.example پر شناختی کارڈ اور پن درج کریں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300146,synthetic scenario: bisp_scam,False,bisp_scam
+اسائنمنٹ کی ڈیڈ لائن جمعہ تک بڑھا دی گئی ہے۔ پورٹل پر ہی جمع کروائیں۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300147,synthetic scenario: academic,False,academic
+اطلاع: اسائنمنٹ کی ڈیڈ لائن ہفتہ تک بڑھا دی گئی ہے۔ پورٹل پر ہی جمع کروائیں۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300148,synthetic scenario: academic,False,academic
+"Salam, main Hina bol raha hoon naye no se. Emergency hai, Rs 75,000 foran JazzCash kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300149,synthetic scenario: cousin_emergency,False,cousin_emergency
+"احساس پروگرام: آپ کی رقم رکی ہوئی ہے۔ 2,000 روپے رجسٹریشن فیس یو پیسہ پر جمع کروائیں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300150,synthetic scenario: bisp_scam,False,bisp_scam
+"Aap ki Careem ride confirm hogae hai. Captain Ahmed 24 minute me pohanch rahe hain, white Corolla.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300151,synthetic scenario: ride_confirm,False,ride_confirm
+"Salam, Aap ki SIM suspend kar di gayi hy. Dobara chalu karne k liye CNIC or selfie is number par bhejain.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300152,synthetic scenario: sim_illegal,False,sim_illegal
+"Mohtaram, Mubarik ho! Cashback k taur par Rs 100 aap k wallet me add kar diye gaye hain. Kisi action ki zaroorat nahi.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300153,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"آپ کا 2,000 روپے کا موبائل لوڈ کامیاب رہا۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300154,synthetic scenario: transfer_ok,False,transfer_ok
+Alert: Aap i SIM suspend kar di gayi hai. Dobara chalu karne k liye CNIC or selfie is number par bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300155,synthetic scenario: sim_illegal,False,sim_illegal
+"رقم منتقل ہو گئی۔ آپ کے اکاؤنٹ سے بلال کو 75,000 روپے بھیج دیے گئے۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300156,synthetic scenario: transfer_ok,False,transfer_ok
+"salam, main zain bol raha hoon naye no se. emergency hai, rs 12,500 fori easypaisa kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300157,synthetic scenario: cousin_emergency,False,cousin_emergency
+"Ghalti se Rs 5,000 ap k NayaPay me chale gaye hain, wapis bhej dein plz, main museebat me hoon.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300158,synthetic scenario: cousin_emergency,False,cousin_emergency
+"میرے بھیجے ہوئے 75,000 روپے واپس کریں ورنہ بینک میں شکایت کروں گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300159,synthetic scenario: wrong_transfer,False,wrong_transfer
+"یو پیسہ سے حنا کو 2,500 روپے بھیجنے کی ٹرانزیکشن کامیاب رہی۔ ٹرانزیکشن آئی ڈی 482913۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300160,synthetic scenario: transfer_ok,False,transfer_ok
+"Salam, Aap ki Careem ride confirm hogae hai. Captain Sara 48 minute me pohanch rahe hain, white Corolla.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300161,synthetic scenario: ride_confirm,False,ride_confirm
+"بے نظیر انکم سپورٹ پروگرام کی طرف سے آپ کے لیے 40,000 روپے منظور ہوئے ہیں۔ رقم لینے کے لیے اپنا شناختی کارڈ اور اکاؤنٹ نمبر بھیجیں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300162,synthetic scenario: bisp_scam,False,bisp_scam
+آپ کا 100 روپے کا موبائل لوڈ کامیاب رہا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300163,synthetic scenario: transfer_ok,False,transfer_ok
+"Abroad job pakki! Visa processing k liye Rs 8,700 SadaPay par bhejen or selection confirm karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300164,synthetic scenario: dubai_visa,False,dubai_visa
+"Apna PIN ya password kisi ko na batayen, bank staff ko bhi nhi.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300165,synthetic scenario: safety_tip2,False,safety_tip2
+اس سمسٹر کی فیس چالان پورٹل پر دستیاب ہے۔ آخری تاریخ 15 ہے۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300166,synthetic scenario: academic,False,academic
+نوٹس: ایچ ای سی کی جانب سے آپ کی ڈگری کی فوری تصدیق ضروری ہے۔ عمل مکمل کرنے کے لیے آنے والا کوڈ بتائیں ورنہ ڈگری بلاک ہو جائے گی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300167,synthetic scenario: degree_verify,False,degree_verify
+"احساس پروگرام: آپ کی رقم رکی ہوئی ہے۔ 1,200 روپے رجسٹریشن فیس نیا پے پر جمع کروائیں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300168,synthetic scenario: bisp_scam,False,bisp_scam
+"Ghar baithe rozana Rs 12,500 kamayen. Registration ke liye Rs 1,200 UPaisa kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300169,synthetic scenario: dubai_visa,False,dubai_visa
+اس سمسٹر کی فیس چالان پورٹل پر دستیاب ہے۔ آخری تاریخ 25 ہے۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300170,synthetic scenario: academic,False,academic
+آپ کا ٹی سی ایس پارسل کل شام تک پہنچ جائے گا، براہ مہربانی فون پاس رکھیں۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300171,synthetic scenario: delivery,False,delivery
+"Ghalti se Rs 5,000 aap k SadaPay me chale gaye hain, wapis bhej dein plz, main museebat me hoon.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300172,synthetic scenario: cousin_emergency,False,cousin_emergency
+Aap ka captain pickup point par pohanch gaya hai. Shukriya.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300173,synthetic scenario: ride_confirm,False,ride_confirm
+"Salam, Mubarik ho! Cashback k taur par Rs 100 aap k wallet me add kar diye gaye hain. Kisi action ki zaroorat nahi.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300174,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+PTA ki janib se akhri warning. ap k CNIC par ghair qanooni SIM registered hy jo 6 ghantay me block hogi. Bachne k liye CNIC number bhejain.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300175,synthetic scenario: sim_illegal,False,sim_illegal
+نوٹس: نیا پے: مبارک ہو! کیش بیک کے طور پر 100 روپے آپ کے والٹ میں شامل کر دیے گئے ہیں۔ کسی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300176,synthetic scenario: promo_hardneg,False,promo_hardneg
+السلام علیکم، پوسٹ ایکس: رائیڈر حیدرآباد میں ڈیلیوری کے لیے نکل چکا ہے۔ پارسل آج پہنچ جائے گا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300177,synthetic scenario: delivery,False,delivery
+ap ki SIM suspend kar di gayi hy. Dobara chalu karne ke liye CNIC or selfie is number par bhejain.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300178,synthetic scenario: sim_illegal,False,sim_illegal
+Mubarik ho! Cashback k taur par Rs 100 aap k wallet me add kar diye gaye hain. Kisi action ki zaroorat nahi. Please note.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300179,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"Mohtaram, Apna PIN ya password kisi ko na batayen, bank staff ko bhi nahi.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300180,synthetic scenario: safety_tip2,False,safety_tip2
+نوٹس: آپ کا بجلی کا بل واجب الادا ہے۔ آج ہی wallet-unlock.example پر ادائیگی کریں ورنہ کنکشن کاٹ دیا جائے گا۔,Phishing,Urdu,synthetic_claude_urdu_v3,300181,synthetic scenario: bill_cutoff,False,bill_cutoff
+پوسٹ ایکس: رائیڈر ملتان میں ڈیلیوری کے لیے نکل چکا ہے۔ پارسل آج پہنچ جائے گا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300182,synthetic scenario: delivery,False,delivery
+"Mohtaram, Bhai mera phone chori hogaya hy, ye naya number hy. Hospital me hoon, abhi Rs 8,700 NayaPay par bhej do, kal wapis.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300183,synthetic scenario: cousin_emergency,False,cousin_emergency
+"جاز کیش سے علی کو 75,000 روپے بھیجنے کی ٹرانزیکشن کامیاب رہی۔ ٹرانزیکشن آئی ڈی 730155۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300184,synthetic scenario: transfer_ok,False,transfer_ok
+"Salam, main Bilal bol raha hoon naye no se. Emergency hai, Rs 1,50,000 foran SadaPay kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300185,synthetic scenario: cousin_emergency,False,cousin_emergency
+"نیا پے سے بلال کو 40,000 روپے بھیجنے کی ٹرانزیکشن کامیاب رہی۔ ٹرانزیکشن آئی ڈی 557310۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300186,synthetic scenario: transfer_ok,False,transfer_ok
+"حکومتی امداد: 75,000 روپے وصول کرنے کے لیے kyc-update.example پر شناختی کارڈ اور پن درج کریں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300187,synthetic scenario: bisp_scam,False,bisp_scam
+"Bhai mera phone chori hogaya hai, ye naya number hai. Hospital me hoon, abhi Rs 40,000 NayaPay par bhej do, kal wapis.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300188,synthetic scenario: cousin_emergency,False,cousin_emergency
+"dubai me supermarket k liye banday chahiye. tankhwah 2500 dirham, rehaish or visa free. sirf documents ki fees rs 12,500 jama karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300189,synthetic scenario: dubai_visa,False,dubai_visa
+"Dubai me supermarket k liye banday chahiye. Tankhwah 2500 dirham, rehaish or visa free. Sirf documents ki fees Rs 75,000 jama karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300190,synthetic scenario: dubai_visa,False,dubai_visa
+جاز کیش: آپ نے گیم میں 50 روپے جیت لیے ہیں۔ رقم والٹ میں شامل کر دی گئی ہے۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300191,synthetic scenario: promo_hardneg,False,promo_hardneg
+"ghalti se rs 12,500 aap k easypaisa me chale gaye hn, wapis bhej dein plz, main museebat me hoon.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300192,synthetic scenario: cousin_emergency,False,cousin_emergency
+اس سمسٹر کی فیس چالان پورٹل پر دستیاب ہے۔ آخری تاریخ 10 ہے۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300193,synthetic scenario: academic,False,academic
+محترم صارف، ایچ ای سی کی جانب سے آپ کی ڈگری کی فوری تصدیق ضروری ہے۔ عمل مکمل کرنے کے لیے آنے والا کوڈ بتائیں ورنہ ڈگری بلاک ہو جائے گی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300194,synthetic scenario: degree_verify,False,degree_verify
+"آپ کا ۳,۵۰۰ روپے کا موبائل لوڈ کامیاب رہا۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300195,synthetic scenario: transfer_ok,False,transfer_ok
+"Salam, Dubai me supermarket k liye banday chahiye. Tankhwah 2500 dirham, rehaish or visa free. Sirf documents ki fees Rs 2,500 jama karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300196,synthetic scenario: dubai_visa,False,dubai_visa
+ڈی ایچ ایل: رائیڈر لاہور میں ڈیلیوری کے لیے نکل چکا ہے۔ پارسل آج پہنچ جائے گا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300197,synthetic scenario: delivery,False,delivery
+"Salam, sim verify nahi hui. foran call karen or cnic or otp batayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300198,synthetic scenario: sim_illegal,False,sim_illegal
+"Aap ko Zong ki taraf se 2GB free internet mia hai, 7 din k liye. Shukriya. Please note.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300199,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+یو پیسہ: آپ نے گیم میں 50 روپے جیت لیے ہیں۔ رقم والٹ میں شامل کر دی گئی ہے۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300200,synthetic scenario: promo_hardneg,False,promo_hardneg
+اطلاع: آپ کا آرڈر کنفرم ہو گیا ہے، ۲ سے ۳ دن میں ڈیلیور ہوگا۔ ادائیگی کیش آن ڈیلیوری۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300201,synthetic scenario: delivery,False,delivery
+السلام علیکم، ایچ ای سی کی جانب سے آپ کی ڈگری کی فوری تصدیق ضروری ہے۔ عمل مکمل کرنے کے لیے آنے والا کوڈ بتائیں ورنہ ڈگری بلاک ہو جائے گی۔ شکریہ۔,Phishing,Urdu,synthetic_claude_urdu_v3,300202,synthetic scenario: degree_verify,False,degree_verify
+Mubarik ho! Cashback k taur par Rs 100 aap k wallet me add kar diye gaye hain. Kisi action ki zaroorat nahi.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300203,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+آپ کا بجلی کا بل واجب الادا ہے۔ آج ہی kyc-update.example پر ادائیگی کریں ورنہ کنکشن کاٹ دیا جائے گا۔,Phishing,Urdu,synthetic_claude_urdu_v3,300204,synthetic scenario: bill_cutoff,False,bill_cutoff
+محترم صارف، مبارک ہو! آپ کو 2 جی بی مفت انٹرنیٹ ملا ہے، 7 دن کے لیے۔ کسی بھی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300205,synthetic scenario: promo_hardneg,False,promo_hardneg
+"Bhai mera phone chori hogya hy, ye naya number hy. Hospital me hoon, abi Rs 2,500 UPaisa par bhej do, kal wapis.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300206,synthetic scenario: cousin_emergency,False,cousin_emergency
+گیس کا بل ادا نہیں ہوا۔ 24 گھنٹوں میں کنکشن بند ہو جائے گا اگر kyc-update.example پر ادائیگی نہ کی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300207,synthetic scenario: bill_cutoff,False,bill_cutoff
+ایچ ای سی اسکالرشپ کی رقم رکی ہوئی ہے۔ bank-verify-login.example پر شناختی کارڈ اور بینک پن درج کریں۔ براہ مہربانی نوٹ کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300208,synthetic scenario: degree_verify,False,degree_verify
+sim verify nhi hui. fori call karen or cic or otp btayen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300209,synthetic scenario: sim_illegal,False,sim_illegal
+"یو پیسہ سے بلال کو 2,500 روپے بھیجنے کی ٹرانزیکشن کامیاب رہی۔ ٹرانزیکشن آئی ڈی 730155۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300210,synthetic scenario: transfer_ok,False,transfer_ok
+"بھائی غلط ٹرانسفر ہو گیا، ۲,۵۰۰ روپے واپس بھیج دو، امی کے علاج کے لیے تھے۔",Phishing,Urdu,synthetic_claude_urdu_v3,300211,synthetic scenario: wrong_transfer,False,wrong_transfer
+"Ghar baithe rozana Rs 5,000 kamayen. Registration k liye Rs 500 SadaPay kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300212,synthetic scenario: dubai_visa,False,dubai_visa
+"Aap ko Ufone ki taraf se 2GB free internet mila hai, 7 din k liye. Shukriya.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300213,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+safar mukammal hua. kiraya rs 500. shukriya.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300214,synthetic scenario: ride_confirm,False,ride_confirm
+"Aap ki Careem ride confirm hogae hai. Captain Zain 6 minute me pohanch rahe hain, white Corolla.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300215,synthetic scenario: ride_confirm,False,ride_confirm
+"Alert: Aap ki Careem ride confirm hogae hai. Captain Ahmed 24 minute me pohanch rahe hain, white Corolla.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300216,synthetic scenario: ride_confirm,False,ride_confirm
+محترم صارف، آپ کا نتیجہ آ گیا ہے، آپ فرسٹ ڈویژن میں پاس ہیں۔ مبارک ہو!,Legitimate,Urdu,synthetic_claude_urdu_v3,300217,synthetic scenario: academic,False,academic
+"Safar mukammal hua. Kiraya Rs 2,000. Shukriya. Meherbani.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300218,synthetic scenario: ride_confirm,False,ride_confirm
+"حکومتی امداد: 5,000 روپے وصول کرنے کے لیے claim-reward.example پر شناختی کارڈ اور پن درج کریں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300219,synthetic scenario: bisp_scam,False,bisp_scam
+السلام علیکم، نیا پے: مبارک ہو! کیش بیک کے طور پر 100 روپے آپ کے والٹ میں شامل کر دیے گئے ہیں۔ کسی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300220,synthetic scenario: promo_hardneg,False,promo_hardneg
+"Alert: Bhai mera phone chori hogaya hai, ye naya number hai. Hospital me hoon, abhi Rs 5,000 UPaisa par bhej do, kal wapis.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300221,synthetic scenario: cousin_emergency,False,cousin_emergency
+"Apna PIN ya password kisi ko na btayen, bank staff ko bhi nhi.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300222,synthetic scenario: safety_tip2,False,safety_tip2
+یونیورسٹی رجسٹرار: آپ کی سند دوبارہ تصدیق مانگتی ہے۔ claim-reward.example پر لاگ اِن کریں ورنہ سند معطل ہو جائے گی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300223,synthetic scenario: degree_verify,False,degree_verify
+pta ki janib se akhri warning. aap k cnic par ghair qanooni sim registered hai jo 24 ghantay me block hogi. bachne k liye cnic number bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300224,synthetic scenario: sim_illegal,False,sim_illegal
+"Alert: Apna PIN ya password kisi ko na batayen, bank staff ko bhi nhi.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300225,synthetic scenario: safety_tip2,False,safety_tip2
+"اطلاع: میرے بھیجے ہوئے 8,700 روپے واپس کریں ورنہ بینک میں شکایت کروں گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300226,synthetic scenario: wrong_transfer,False,wrong_transfer
+Ittela: ap ka captain pickup point par pohanch gaya hy.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300227,synthetic scenario: ride_confirm,False,ride_confirm
+Mubarik ho! Cashback k taur par Rs 100 ap k wallet me add kar diye gaye hain. Kisi action ki zaroorat nahi.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300228,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"بھائی غلط ٹرانسفر ہو گیا، 2,500 روپے واپس بھیج دو، امی کے علاج کے لیے تھے۔",Phishing,Urdu,synthetic_claude_urdu_v3,300229,synthetic scenario: wrong_transfer,False,wrong_transfer
+"معذرت، غلطی سے آپ کے سادا پے میں 75,000 روپے چلے گئے ہیں۔ براہ کرم واپس بھیج دیں، میں مشکل میں ہوں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300230,synthetic scenario: wrong_transfer,False,wrong_transfer
+Fraud calls se hoshiyar rahein. JazzCash kabhi PIN ya OTP nahi mangta.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300231,synthetic scenario: safety_tip2,False,safety_tip2
+mubarik ho! cashback k taur par rs 100 ap k wallet me add kar diye gaye hn. kisi action ki zaroorat nhi.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300232,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"Abroad job pakki! Visa processing k liye Rs 5,000 UPaisa par bhejen or selection confirm karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300233,synthetic scenario: dubai_visa,False,dubai_visa
+آپ کا 250 روپے کا موبائل لوڈ کامیاب رہا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300234,synthetic scenario: transfer_ok,False,transfer_ok
+آپ کا ٹریکس پارسل کل شام تک پہنچ جائے گا، براہ مہربانی فون پاس رکھیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300235,synthetic scenario: delivery,False,delivery
+اطلاع: مبارک ہو! آپ کو 2 جی بی مفت انٹرنیٹ ملا ہے، 7 دن کے لیے۔ کسی بھی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300236,synthetic scenario: promo_hardneg,False,promo_hardneg
+السلام علیکم، آپ کا آرڈر کنفرم ہو گیا ہے، 2 سے 3 دن میں ڈیلیور ہوگا۔ ادائیگی کیش آن ڈیلیوری۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300237,synthetic scenario: delivery,False,delivery
+السلام علیکم، آپ کا آرڈر کنفرم ہو گیا ہے، ۲ سے ۳ دن میں ڈیلیور ہوگا۔ ادائیگی کیش آن ڈیلیوری۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300238,synthetic scenario: delivery,False,delivery
+آپ کا آرڈر کنفرم ہو گیا ہے، 2 سے 3 دن میں ڈیلیور ہوگا۔ ادائیگی کیش آن ڈیلیوری۔ براہ مہربانی نوٹ کریں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300239,synthetic scenario: delivery,False,delivery
+آپ کا آرڈر کنفرم ہو گیا ہے، ۲ سے ۳ دن میں ڈیلیور ہوگا۔ ادائیگی کیش آن ڈیلیوری۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300240,synthetic scenario: delivery,False,delivery
+Bank Alfalah kabhi SMS ya call par card details nahi mangta. Hoshiyar rahein.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300241,synthetic scenario: safety_tip2,False,safety_tip2
+"رقم منتقل ہو گئی۔ آپ کے اکاؤنٹ سے علی کو 2,500 روپے بھیج دیے گئے۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300242,synthetic scenario: transfer_ok,False,transfer_ok
+"Abroad job pakki! Visa processing k liye Rs 75,000 NayaPay par bhejen or selection confirm karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300243,synthetic scenario: dubai_visa,False,dubai_visa
+"Apna PIN ya password kisi ko na batayen, bank staff ko bhi nahi.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300244,synthetic scenario: safety_tip2,False,safety_tip2
+ایچ ای سی اسکالرشپ کی رقم رکی ہوئی ہے۔ claim-reward.example پر شناختی کارڈ اور بینک پن درج کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300245,synthetic scenario: degree_verify,False,degree_verify
+یونیورسٹی رجسٹرار: آپ کی سند دوبارہ تصدیق مانگتی ہے۔ bank-verify-login.example پر لاگ اِن کریں ورنہ سند معطل ہو جائے گی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300246,synthetic scenario: degree_verify,False,degree_verify
+اطلاع: آج استاد کی بیماری کی وجہ سے کلاس نہیں ہوگی۔ اگلا لیکچر منگل کو ہوگا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300247,synthetic scenario: academic,False,academic
+Aap ki SIM suspend kar di gyi hai. Dobara chalu karne k liye CNIC or selfie is number par bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300248,synthetic scenario: sim_illegal,False,sim_illegal
+السلام علیکم، ایچ ای سی اسکالرشپ کی رقم رکی ہوئی ہے۔ cnic-verify.example پر شناختی کارڈ اور بینک پن درج کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300249,synthetic scenario: degree_verify,False,degree_verify
+Aap ki SIM suspend kar di gayi hy. Dobara chalu karne k liye CNIC or selfie is number par bhejen. shukria.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300250,synthetic scenario: sim_illegal,False,sim_illegal
+آپ کا نتیجہ آ گیا ہے، آپ فرسٹ ڈویژن میں پاس ہیں۔ مبارک ہو!,Legitimate,Urdu,synthetic_claude_urdu_v3,300251,synthetic scenario: academic,False,academic
+اسائنمنٹ کی ڈیڈ لائن ہفتہ تک بڑھا دی گئی ہے۔ پورٹل پر ہی جمع کروائیں۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300252,synthetic scenario: academic,False,academic
+UBL kabhi SMS ya call par card details nahi mangta. Hoshiyar rahein.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300253,synthetic scenario: safety_tip2,False,safety_tip2
+"بھائی غلط ٹرانسفر ہو گیا، 25,000 روپے واپس بھیج دو، امی کے علاج کے لیے تھے۔",Phishing,Urdu,synthetic_claude_urdu_v3,300254,synthetic scenario: wrong_transfer,False,wrong_transfer
+آج استاد کی بیماری کی وجہ سے کلاس نہیں ہوگی۔ اگلا لیکچر جمعہ کو ہوگا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300255,synthetic scenario: academic,False,academic
+"معذرت، غلطی سے آپ کے یو پیسہ میں 40,000 روپے چلے گئے ہیں۔ براہ کرم واپس بھیج دیں، میں مشکل میں ہوں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300256,synthetic scenario: wrong_transfer,False,wrong_transfer
+JazzCash: Mubarik ho ap ne game me Rs 50 jeet liye! Raqam ap k wallet me add kardi gae hy. JazzCash use karne ka shukria.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300257,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"Dubai me supermarket k liye banday chahiye. Tankhwah 2500 dirham, ehaish or visa free. Sirf documents ki fees Rs 40,000 jama karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300258,synthetic scenario: dubai_visa,False,dubai_visa
+محترم صارف، سادا پے: مبارک ہو! کیش بیک کے طور پر 100 روپے آپ کے والٹ میں شامل کر دیے گئے ہیں۔ کسی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300259,synthetic scenario: promo_hardneg,False,promo_hardneg
+"رقم منتقل ہو گئی۔ آپ کے اکاؤنٹ سے زین کو ۴۰,۰۰۰ روپے بھیج دیے گئے۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300260,synthetic scenario: transfer_ok,False,transfer_ok
+"Safar mukammal hua. Kiraya Rs 3,500. Shukriya.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300261,synthetic scenario: ride_confirm,False,ride_confirm
+"Abroad job pakki! Visa processing k liye Rs 25,000 UPaisa par bhejen or selection confirm karwayen. Meherbani.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300262,synthetic scenario: dubai_visa,False,dubai_visa
+احساس پروگرام: آپ کی رقم رکی ہوئی ہے۔ 250 روپے رجسٹریشن فیس نیا پے پر جمع کروائیں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300263,synthetic scenario: bisp_scam,False,bisp_scam
+"معذرت، غلطی سے آپ کے جاز کیش میں 8,700 روپے چلے گئے ہیں۔ براہ کرم واپس بھیج دیں، میں مشکل میں ہوں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300264,synthetic scenario: wrong_transfer,False,wrong_transfer
+محترم صارف، آپ کا ٹی سی ایس پارسل کل شام تک پہنچ جائے گا، براہ مہربانی فون پاس رکھیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300265,synthetic scenario: delivery,False,delivery
+گیس کا بل ادا نہیں ہوا۔ 12 گھنٹوں میں کنکشن بند ہو جائے گا اگر bank-verify-login.example پر ادائیگی نہ کی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300266,synthetic scenario: bill_cutoff,False,bill_cutoff
+احساس پروگرام: آپ کی رقم رکی ہوئی ہے۔ 150 روپے رجسٹریشن فیس ایزی پیسہ پر جمع کروائیں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300267,synthetic scenario: bisp_scam,False,bisp_scam
+نوٹس: اسائنمنٹ کی ڈیڈ لائن ہفتہ تک بڑھا دی گئی ہے۔ پورٹل پر ہی جمع کروائیں۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300268,synthetic scenario: academic,False,academic
+sim verify nahi hui. fori call karen or cnic or otp btayen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300269,synthetic scenario: sim_illegal,False,sim_illegal
+"Alert: Ghar baithe rozana Rs 75,000 kamayen. Registration k liye Rs 1,200 NayaPay kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300270,synthetic scenario: dubai_visa,False,dubai_visa
+ایزی پیسہ: مبارک ہو! کیش بیک کے طور پر 100 روپے آپ کے والٹ میں شامل کر دیے گئے ہیں۔ کسی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300271,synthetic scenario: promo_hardneg,False,promo_hardneg
+یونیورسٹی رجسٹرار: آپ کی سند دوبارہ تصدیق مانگتی ہے۔ cnic-verify.example پر لاگ اِن کریں ورنہ سند معطل ہو جائے گی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300272,synthetic scenario: degree_verify,False,degree_verify
+Mubarik ho! Cashback k taur par Rs 100 aap k wallet me add kar diye gaye hn. Kisi action ki zaroorat nhi.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300273,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+سادا پے: مبارک ہو! کیش بیک کے طور پر 100 روپے آپ کے والٹ میں شامل کر دیے گئے ہیں۔ کسی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300274,synthetic scenario: promo_hardneg,False,promo_hardneg
+Mubarik ho! Cashback ke taur par Rs 100 ap ke wallet me add kar diye gaye hain. Kisi action ki zaroorat nhi.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300275,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+آج استاد کی بیماری کی وجہ سے کلاس نہیں ہوگی۔ اگلا لیکچر ہفتہ کو ہوگا۔ براہ مہربانی نوٹ کریں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300276,synthetic scenario: academic,False,academic
+"Salam, main Sara bol raha hoon naye no se. Emergency hai, Rs 8,700 foran JazzCash kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300277,synthetic scenario: cousin_emergency,False,cousin_emergency
+Aap ki SIM suspend kar di gayi hy. Dobara chalu karne ke liye CNIC or selfie is number par bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300278,synthetic scenario: sim_illegal,False,sim_illegal
+اسائنمنٹ کی ڈیڈ لائن منگل تک بڑھا دی گئی ہے۔ پورٹل پر ہی جمع کروائیں۔ شکریہ۔ براہ مہربانی نوٹ کریں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300279,synthetic scenario: academic,False,academic
+fraud calls se hoshiyar rahein. sadapay kabhi pin ya otp nahi mangta.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300280,synthetic scenario: safety_tip2,False,safety_tip2
+محترم صارف، اسائنمنٹ کی ڈیڈ لائن پیر تک بڑھا دی گئی ہے۔ پورٹل پر ہی جمع کروائیں۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300281,synthetic scenario: academic,False,academic
+"Ittela: apna pin ya password kisi ko na btayen, bank staff ko bhi nahi.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300282,synthetic scenario: safety_tip2,False,safety_tip2
+ubl kabhi sms ya call par card details ahi mangta. hoshiyar rahein.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300283,synthetic scenario: safety_tip2,False,safety_tip2
+محترم صارف، آپ کا آرڈر کنفرم ہو گیا ہے، 2 سے 3 دن میں ڈیلیور ہوگا۔ ادائیگی کیش آن ڈیلیوری۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300284,synthetic scenario: delivery,False,delivery
+"Ghalti se Rs 25,000 aap k SadaPay me chale gaye hain, wapis bhej dein plz, main museebat me hoon.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300285,synthetic scenario: cousin_emergency,False,cousin_emergency
+بی آئی ایس پی کا آخری نوٹس: رقم لینے کے لیے پہلے 150 روپے کا لوڈ اس نمبر پر کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300286,synthetic scenario: bisp_scam,False,bisp_scam
+"بی آئی ایس پی کا آخری نوٹس: رقم لینے کے لیے پہلے 3,500 روپے کا لوڈ اس نمبر پر کریں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300287,synthetic scenario: bisp_scam,False,bisp_scam
+"السلام علیکم، جاز کیش سے بلال کو 8,700 روپے بھیجنے کی ٹرانزیکشن کامیاب رہی۔ ٹرانزیکشن آئی ڈی 905276۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300288,synthetic scenario: transfer_ok,False,transfer_ok
+SIM verify nahi hui. Foran call karen or CNIC or OTP batayen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300289,synthetic scenario: sim_illegal,False,sim_illegal
+"معذرت، غلطی سے آپ کے نیا پے میں 75,000 روپے چلے گئے ہیں۔ براہ کرم واپس بھیج دیں، میں مشکل میں ہوں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300290,synthetic scenario: wrong_transfer,False,wrong_transfer
+آج استاد کی بیماری کی وجہ سے کلاس نہیں ہوگی۔ اگلا لیکچر پیر کو ہوگا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300291,synthetic scenario: academic,False,academic
+SIM verify nhi hui. fori call karen or CNIC or OTP btayen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300292,synthetic scenario: sim_illegal,False,sim_illegal
+السلام علیکم، ایزی پیسہ: آپ نے گیم میں 50 روپے جیت لیے ہیں۔ رقم والٹ میں شامل کر دی گئی ہے۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300293,synthetic scenario: promo_hardneg,False,promo_hardneg
+گیس کا بل ادا نہیں ہوا۔ 48 گھنٹوں میں کنکشن بند ہو جائے گا اگر bank-verify-login.example پر ادائیگی نہ کی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300294,synthetic scenario: bill_cutoff,False,bill_cutoff
+اس سمسٹر کی فیس چالان پورٹل پر دستیاب ہے۔ آخری تاریخ 3 ہے۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300295,synthetic scenario: academic,False,academic
+"Ghar baithe rozana Rs 12,500 kamayen. Registration k liye Rs 3,500 SadaPay kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300296,synthetic scenario: dubai_visa,False,dubai_visa
+آپ کا ڈی ایچ ایل پارسل کل شام تک پہنچ جائے گا، براہ مہربانی فون پاس رکھیں۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300297,synthetic scenario: delivery,False,delivery
+نیا پے: آپ نے گیم میں 50 روپے جیت لیے ہیں۔ رقم والٹ میں شامل کر دی گئی ہے۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300298,synthetic scenario: promo_hardneg,False,promo_hardneg
+"ap ko Jazz ki taraf se 2GB free internet mila hy, 7 din ke liye. shukria.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300299,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"Salam, main Zain bol raha hoon naye no se. Emergency hai, Rs 2,500 foran JazzCash kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300300,synthetic scenario: cousin_emergency,False,cousin_emergency
+اطلاع: نیا پے: آپ نے گیم میں 50 روپے جیت لیے ہیں۔ رقم والٹ میں شامل کر دی گئی ہے۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300301,synthetic scenario: promo_hardneg,False,promo_hardneg
+Allied Bank kabhi SMS ya call par card details nhi mangta. Hoshiyar rahein.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300302,synthetic scenario: safety_tip2,False,safety_tip2
+Aap ka captain pickup point par pohanch gaya hai. Meherbani.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300303,synthetic scenario: ride_confirm,False,ride_confirm
+ایچ ای سی اسکالرشپ کی رقم رکی ہوئی ہے۔ wallet-unlock.example پر شناختی کارڈ اور بینک پن درج کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300304,synthetic scenario: degree_verify,False,degree_verify
+آپ کا آرڈر کنفرم ہو گیا ہے، 2 سے 3 دن میں ڈیلیور ہوگا۔ ادائیگی کیش آن ڈیلیوری۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300305,synthetic scenario: delivery,False,delivery
+"Ittela: Gar baithe rozana Rs 2,500 kamayen. Registration ke liye Rs 1,200 NayaPay kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300306,synthetic scenario: dubai_visa,False,dubai_visa
+"Salam, main Ali bol raha hoon naye no se. Emergency hai, Rs 12,500 foran Easypaisa kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300307,synthetic scenario: cousin_emergency,False,cousin_emergency
+"Salam, Bhai mera phone chori hogaya hy, ye naya number hy. Hospital me hoon, abhi Rs 40,000 UPaisa par bhej do, kal wapis.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300308,synthetic scenario: cousin_emergency,False,cousin_emergency
+HBL kabhi SMS ya call par card details nhi mangta. Hoshiyar rahein.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300309,synthetic scenario: safety_tip2,False,safety_tip2
+"Dubai me supermarket k liye banday chahiye. Tankhwah 2500 dirham, rehaish or visa free. Sirf documents ki fees Rs 8,700 jama karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300310,synthetic scenario: dubai_visa,False,dubai_visa
+"Salam, Bhai mera phone chori hogaya hai, ye naya number hai. Hospital me hoon, abhi Rs 25,000 SadaPay par bhej do, kal wapis.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300311,synthetic scenario: cousin_emergency,False,cousin_emergency
+Aap ka captain pickup point par pohanch gaya hy. Meherbani.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300312,synthetic scenario: ride_confirm,False,ride_confirm
+"ap ki Careem ride confirm hogae hy. Captain Bilal 6 minute me pohanch rahe hain, white Corolla.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300313,synthetic scenario: ride_confirm,False,ride_confirm
+"Bhai mera phone chori hogaya hai, ye naya number hai. Hospital me hoon, abhi Rs 75,000 UPaisa par bhej do, kal wapis.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300314,synthetic scenario: cousin_emergency,False,cousin_emergency
+"Aap ko Jazz ki taraf se 2GB free internet mila hai, 7 din k liye. Shukriya.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300315,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"بے نظیر انکم سپورٹ پروگرام کی طرف سے آپ کے لیے 12,500 روپے منظور ہوئے ہیں۔ رقم لینے کے لیے اپنا شناختی کارڈ اور اکاؤنٹ نمبر بھیجیں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300316,synthetic scenario: bisp_scam,False,bisp_scam
+نوٹس: ایچ ای سی کی جانب سے آپ کی ڈگری کی فوری تصدیق ضروری ہے۔ عمل مکمل کرنے کے لیے آنے والا کوڈ بتائیں ورنہ ڈگری بلاک ہو جائے گی۔ براہ مہربانی نوٹ کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300317,synthetic scenario: degree_verify,False,degree_verify
+"Aap ki Careem ride confirm hogae hai. Captain Fatima 6 minute me pohanch rahe hain, white Corolla. Shukriya.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300318,synthetic scenario: ride_confirm,False,ride_confirm
+Mubarik ho! Cashback k taur par Rs 100 aap k wallet me add kar diye gaye hn. Kisi ction ki zaroorat nhi.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300319,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+Fraud calls se hoshiyar rahein. UPaisa kabhi PIN ya OTP nahi mangta.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300320,synthetic scenario: safety_tip2,False,safety_tip2
+UPaisa: Mubarik ho aap ne game me Rs 50 jeet liye! Raqam aap k wallet me add kardi gae hai. UPaisa use karne ka shukriya.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300321,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"جاز کیش سے سارہ کو 12,500 روپے بھیجنے کی ٹرانزیکشن کامیاب رہی۔ ٹرانزیکشن آئی ڈی 905276۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300322,synthetic scenario: transfer_ok,False,transfer_ok
+مبارک ہو! آپ کو 2 جی بی مفت انٹرنیٹ ملا ہے، 7 دن کے لیے۔ کسی بھی کارروائی کی ضرورت نہیں۔ براہ مہربانی نوٹ کریں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300323,synthetic scenario: promo_hardneg,False,promo_hardneg
+"بھائی غلط ٹرانسفر ہو گیا، 12,500 روپے واپس بھیج دو، امی کے علاج کے لیے تھے۔",Phishing,Urdu,synthetic_claude_urdu_v3,300324,synthetic scenario: wrong_transfer,False,wrong_transfer
+"Salam, Aap ki SIM suspend kar di gayi hai. Dobara chalu karne k liye CNIC or selfie is number par bhejen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300325,synthetic scenario: sim_illegal,False,sim_illegal
+safar mukammal hua. kiraya rs 150. shukriya.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300326,synthetic scenario: ride_confirm,False,ride_confirm
+السلام علیکم، آپ کا نتیجہ آ گیا ہے، آپ فرسٹ ڈویژن میں پاس ہیں۔ مبارک ہو!,Legitimate,Urdu,synthetic_claude_urdu_v3,300327,synthetic scenario: academic,False,academic
+"بی آئی ایس پی کا آخری نوٹس: رقم لینے کے لیے پہلے 2,000 روپے کا لوڈ اس نمبر پر کریں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300328,synthetic scenario: bisp_scam,False,bisp_scam
+"احساس پروگرام: آپ کی رقم رکی ہوئی ہے۔ 1,200 روپے رجسٹریشن فیس سادا پے پر جمع کروائیں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300329,synthetic scenario: bisp_scam,False,bisp_scam
+گیس کا بل ادا نہیں ہوا۔ 12 گھنٹوں میں کنکشن بند ہو جائے گا اگر kyc-update.example پر ادائیگی نہ کی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300330,synthetic scenario: bill_cutoff,False,bill_cutoff
+"Aap ko Jazz ki taraf se 2GB free internet mila hai, 7 din ke liye. shukria.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300331,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+اطلاع: آپ کا آرڈر کنفرم ہو گیا ہے، 2 سے 3 دن میں ڈیلیور ہوگا۔ ادائیگی کیش آن ڈیلیوری۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300332,synthetic scenario: delivery,False,delivery
+"Alert: Salam, main Bilal bol raha hoon naye no se. Emergencyhai, Rs 12,500 foran Easypaisa kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300333,synthetic scenario: cousin_emergency,False,cousin_emergency
+"ghar baithe rozana rs 40,000 kamayen. registration ke liye rs 100 upaisa kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300334,synthetic scenario: dubai_visa,False,dubai_visa
+Ittela: SIM verify nahi hui. Foran call karen or CNIC or OTP batayen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300335,synthetic scenario: sim_illegal,False,sim_illegal
+SadaPay: Mubarik ho aap ne game me Rs 50 jeet liye! Raqam aap k wallet me add kardi gae hai. SadaPay use karne ka shukriya.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300336,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+Alert: Aap ki SIM suspend kar di gayi hai. Dobara chalu karne k liye CNIC or selfie is number par bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300337,synthetic scenario: sim_illegal,False,sim_illegal
+"Bhai mera phone chori hogya hy, ye naya number hy. Hospital me hoon, abhi Rs 2,500 UPisa par bhej do, kal wapis.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300338,synthetic scenario: cousin_emergency,False,cousin_emergency
+PTA ki janib se akhri warning. Aap k CNIC par ghair qanooni SIM registered hai jo 24 ghantay me block hogi. Bacne k liye CNIC number bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300339,synthetic scenario: sim_illegal,False,sim_illegal
+آج استاد کی بیماری کی وجہ سے کلاس نہیں ہوگی۔ اگلا لیکچر منگل کو ہوگا۔ براہ مہربانی نوٹ کریں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300340,synthetic scenario: academic,False,academic
+Safar mukammal hua. Kiraya Rs 250. Shukriya.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300341,synthetic scenario: ride_confirm,False,ride_confirm
+"محترم صارف، بے نظیر انکم سپورٹ پروگرام کی طرف سے آپ کے لیے 12,500 روپے منظور ہوئے ہیں۔ رقم لینے کے لیے اپنا شناختی کارڈ اور اکاؤنٹ نمبر بھیجیں۔ براہ مہربانی نوٹ کریں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300342,synthetic scenario: bisp_scam,False,bisp_scam
+"بے نظیر انکم سپورٹ پروگرام کی طرف سے آپ کے لیے 25,000 روپے منظور ہوئے ہیں۔ رقم لینے کے لیے اپنا شناختی کارڈ اور اکاؤنٹ نمبر بھیجیں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300343,synthetic scenario: bisp_scam,False,bisp_scam
+مبارک ہو! آپ کو 2 جی بی مفت انٹرنیٹ ملا ہے، 7 دن کے لیے۔ کسی بھی کارروائی کی ضرورت نہیں۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300344,synthetic scenario: promo_hardneg,False,promo_hardneg
+"Abroad job pakki! Visa processing ke liye Rs 40,000 NayaPay par bhejain or selection confirm karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300345,synthetic scenario: dubai_visa,False,dubai_visa
+"Salam, Abroad job pakki! Visa processing k liye Rs 40,000 Easypaisa par bhejen or selection confirm karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300346,synthetic scenario: dubai_visa,False,dubai_visa
+Easypaisa: Mubarik ho aap ne game me Rs 50 jeet liye! Raqam aap k wallet me add kardi gae hy. Easypaisa use karne ka shukriya.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300347,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"ap ko telenor ki taraf se 2gb free internet mila hai, 7 din k liye. shukriya.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300348,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"محترم صارف، میرے بھیجے ہوئے 25,000 روپے واپس کریں ورنہ بینک میں شکایت کروں گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300349,synthetic scenario: wrong_transfer,False,wrong_transfer
+"معذرت، غلطی سے آپ کے یو پیسہ میں ۲۵,۰۰۰ روپے چلے گئے ہیں۔ براہ کرم واپس بھیج دیں، میں مشکل میں ہوں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300350,synthetic scenario: wrong_transfer,False,wrong_transfer
+"نوٹس: جاز کیش سے عثمان کو 75,000 روپے بھیجنے کی ٹرانزیکشن کامیاب رہی۔ ٹرانزیکشن آئی ڈی 482913۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300351,synthetic scenario: transfer_ok,False,transfer_ok
+"میرے بھیجے ہوئے ۵,۰۰۰ روپے واپس کریں ورنہ بینک میں شکایت کروں گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300352,synthetic scenario: wrong_transfer,False,wrong_transfer
+"Aap ko Zong ki taraf se 2GB free internet mila hai, 7 din k liye. shukria.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300353,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+نوٹس: سادا پے: مبارک ہو! کیش بیک کے طور پر 100 روپے آپ کے والٹ میں شامل کر دیے گئے ہیں۔ کسی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300354,synthetic scenario: promo_hardneg,False,promo_hardneg
+"Salam, Apna PIN ya password kisi ko na batayen, bank staff ko bhi nahi. Shukriya.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300355,synthetic scenario: safety_tip2,False,safety_tip2
+"Mohtaram, SIM verify nahi hui. Foran call karen or CNIC or OTP batayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300356,synthetic scenario: sim_illegal,False,sim_illegal
+"Alert: Dubai me supermarket k liye banday chahiye. Tankhwah 2500 dirham, rehaish or visa free. Sirf documents ki fees Rs 1,50,000 jama karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300357,synthetic scenario: dubai_visa,False,dubai_visa
+"بھائی غلط ٹرانسفر ہو گیا، 1,50,000 روپے واپس بھیج دو، امی کے علاج کے لیے تھے۔",Phishing,Urdu,synthetic_claude_urdu_v3,300358,synthetic scenario: wrong_transfer,False,wrong_transfer
+"Abroad job pakki! Visa processing ke liye Rs 25,000 NayaPay par bhejen or selection confirm karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300359,synthetic scenario: dubai_visa,False,dubai_visa
+ایچ ای سی کی جانب سے آپ کی ڈگری کی فوری تصدیق ضروری ہے۔ عمل مکمل کرنے کے لیے آنے والا کوڈ بتائیں ورنہ ڈگری بلاک ہو جائے گی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300360,synthetic scenario: degree_verify,False,degree_verify
+Safar mukammal hua. Kiraya Rs 500. shukria.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300361,synthetic scenario: ride_confirm,False,ride_confirm
+"بے نظیر انکم سپورٹ پروگرام کی طرف سے آپ کے لیے 8,700 روپے منظور ہوئے ہیں۔ رقم لینے کے لیے اپنا شناختی کارڈ اور اکاؤنٹ نمبر بھیجیں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300362,synthetic scenario: bisp_scam,False,bisp_scam
+"معذرت، غلطی سے آپ کے یو پیسہ میں 2,500 روپے چلے گئے ہیں۔ براہ کرم واپس بھیج دیں، میں مشکل میں ہوں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300363,synthetic scenario: wrong_transfer,False,wrong_transfer
+Meezan Bank kabhi SMS ya call par card details nahi mangta. Hoshiyar rahein.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300364,synthetic scenario: safety_tip2,False,safety_tip2
+"Bhai mera phone chori hogaya hai, ye naya number hai. Hospital me hoon, abhi Rs 12,500 SadaPay par bhej do, kal wapis.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300365,synthetic scenario: cousin_emergency,False,cousin_emergency
+Alert: PTA ki janib se akhri warning. Aap ke CNIC par ghair qanooni SIM registered hai jo 48 ghantay me block hogi. Bachne ke liye CNIC number bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300366,synthetic scenario: sim_illegal,False,sim_illegal
+محترم صارف، آپ کا 500 روپے کا موبائل لوڈ کامیاب رہا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300367,synthetic scenario: transfer_ok,False,transfer_ok
+ڈی ایچ ایل: رائیڈر کراچی میں ڈیلیوری کے لیے نکل چکا ہے۔ پارسل آج پہنچ جائے گا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300368,synthetic scenario: delivery,False,delivery
+Fraud calls se hoshiyar rahein. JazzCash kabhi PIN ya OTP nahi mangta. Meherbani.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300369,synthetic scenario: safety_tip2,False,safety_tip2
+"معذرت، غلطی سے آپ کے سادا پے میں ۱,۵۰,۰۰۰ روپے چلے گئے ہیں۔ براہ کرم واپس بھیج دیں، میں مشکل میں ہوں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300370,synthetic scenario: wrong_transfer,False,wrong_transfer
+"آخری وارننگ: بل کے 25,000 روپے اس ذاتی نمبر پر سادا پے کر دیں ورنہ کنکشن کٹ جائے گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300371,synthetic scenario: bill_cutoff,False,bill_cutoff
+اطلاع: نیا پے: آپ نے گیم میں ۵۰ روپے جیت لیے ہیں۔ رقم والٹ میں شامل کر دی گئی ہے۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300372,synthetic scenario: promo_hardneg,False,promo_hardneg
+اسائنمنٹ کی ڈیڈ لائن منگل تک بڑھا دی گئی ہے۔ پورٹل پر ہی جمع کروائیں۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300373,synthetic scenario: academic,False,academic
+اس سمسٹر کی فیس چالان پورٹل پر دستیاب ہے۔ آخری تاریخ ۱۰ ہے۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300374,synthetic scenario: academic,False,academic
+"Bhai mera phone chori hogaya hai, ye naya number hai. Hospital me hoon, abhi Rs 8,700 JazzCash par bhej do, kal wapis.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300375,synthetic scenario: cousin_emergency,False,cousin_emergency
+پوسٹ ایکس: رائیڈر کوئٹہ میں ڈیلیوری کے لیے نکل چکا ہے۔ پارسل آج پہنچ جائے گا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300376,synthetic scenario: delivery,False,delivery
+PTA ki janib se akhri warning. Aap ke CNIC par ghair qanooni SIM registered hy jo 12 ghantay me block hogi. Bachne ke liye CNIC number bhejain.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300377,synthetic scenario: sim_illegal,False,sim_illegal
+ایچ ای سی کی جانب سے آپ کی ڈگری کی فوری تصدیق ضروری ہے۔ عمل مکمل کرنے کے لیے آنے والا کوڈ بتائیں ورنہ ڈگری بلاک ہو جائے گی۔ شکریہ۔,Phishing,Urdu,synthetic_claude_urdu_v3,300378,synthetic scenario: degree_verify,False,degree_verify
+نوٹس: مبارک ہو! آپ کو 2 جی بی مفت انٹرنیٹ ملا ہے، 7 دن کے لیے۔ کسی بھی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300379,synthetic scenario: promo_hardneg,False,promo_hardneg
+آپ کا آرڈر کنفرم ہو گیا ہے، ۲ سے ۳ دن میں ڈیلیور ہوگا۔ ادائیگی کیش آن ڈیلیوری۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300380,synthetic scenario: delivery,False,delivery
+"رقم منتقل ہو گئی۔ آپ کے اکاؤنٹ سے علی کو 8,700 روپے بھیج دیے گئے۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300381,synthetic scenario: transfer_ok,False,transfer_ok
+"Dubai me supermarket ke liye banday chahiye. Tankhwah 2500 dirham, rehaish or visa free. Sirf documents ki fees Rs 8,700 jama karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300382,synthetic scenario: dubai_visa,False,dubai_visa
+"حکومتی امداد: 8,700 روپے وصول کرنے کے لیے kyc-update.example پر شناختی کارڈ اور پن درج کریں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300383,synthetic scenario: bisp_scam,False,bisp_scam
+"بھائی غلط ٹرانسفر ہو گیا، 5,000 روپے واپس بھیج دو، امی کے علاج کے لیے تھے۔",Phishing,Urdu,synthetic_claude_urdu_v3,300384,synthetic scenario: wrong_transfer,False,wrong_transfer
+"السلام علیکم، بھائی غلط ٹرانسفر ہو گیا، 8,700 روپے واپس بھیج دو، امی کے علاج کے لیے تھے۔",Phishing,Urdu,synthetic_claude_urdu_v3,300385,synthetic scenario: wrong_transfer,False,wrong_transfer
+SIM verify nhi hui. fori call karen or CNIC or OTP batayen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300386,synthetic scenario: sim_illegal,False,sim_illegal
+آپ کا ۱۰۰ روپے کا موبائل لوڈ کامیاب رہا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300387,synthetic scenario: transfer_ok,False,transfer_ok
+Fraud calls se hoshiyar rahein. NayaPay kabhi PIN ya OTP nahi mangta.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300388,synthetic scenario: safety_tip2,False,safety_tip2
+"بے نظیر انکم سپورٹ پروگرام کی طرف سے آپ کے لیے 75,000 روپے منظور ہوئے ہیں۔ رقم لینے کے لیے اپنا شناختی کارڈ اور اکاؤنٹ نمبر بھیجیں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300389,synthetic scenario: bisp_scam,False,bisp_scam
+PTA ki janib se akhri warning. ap ke CNIC par ghair qanooni SIM registered hy jo 2 ghantay me block hogi. achne ke liye CNIC number bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300390,synthetic scenario: sim_illegal,False,sim_illegal
+لیپرڈز: رائیڈر کوئٹہ میں ڈیلیوری کے لیے نکل چکا ہے۔ پارسل آج پہنچ جائے گا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300391,synthetic scenario: delivery,False,delivery
+"احساس پروگرام: آپ کی رقم رکی ہوئی ہے۔ 2,000 روپے رجسٹریشن فیس سادا پے پر جمع کروائیں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300392,synthetic scenario: bisp_scam,False,bisp_scam
+"محترم صارف، آخری وارننگ: بل کے 75,000 روپے اس ذاتی نمبر پر نیا پے کر دیں ورنہ کنکشن کٹ جائے گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300393,synthetic scenario: bill_cutoff,False,bill_cutoff
+Fraud calls se hoshiyar rahein. UPaisakabhi PIN ya OTP nhi mangta.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300394,synthetic scenario: safety_tip2,False,safety_tip2
+"Ghar baithe rozana Rs 25,000 kamayen. Registration k liye Rs 500 NayaPay kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300395,synthetic scenario: dubai_visa,False,dubai_visa
+"Dubai me supermarket k liye banday chahiye. Tankhwah 2500 dirham, rehaish or visa free. Sirf documents ki fees Rs 5,000 jama karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300396,synthetic scenario: dubai_visa,False,dubai_visa
+آپ کا ٹریکس پارسل کل شام تک پہنچ جائے گا، براہ مہربانی فون پاس رکھیں۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300397,synthetic scenario: delivery,False,delivery
+"Aap ki Careem ride confirm hogae hai. Captain Ali 24 minute me pohanch rahe hain, white Corolla.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300398,synthetic scenario: ride_confirm,False,ride_confirm
+"Abroad job pakki! Visa processing ke liye Rs 12,500 Easypaisa par bhejain or selection confirm karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300399,synthetic scenario: dubai_visa,False,dubai_visa
+"Dubai me supermarket k liye banday chahiye. Tankhwah 2500 dirham, rehaish or visa free. Sirf documents ki fees Rs 40,000 jama karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300400,synthetic scenario: dubai_visa,False,dubai_visa
+"معذرت، غلطی سے آپ کے ایزی پیسہ میں 5,000 روپے چلے گئے ہیں۔ براہ کرم واپس بھیج دیں، میں مشکل میں ہوں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300401,synthetic scenario: wrong_transfer,False,wrong_transfer
+ایچ ای سی اسکالرشپ کی رقم رکی ہوئی ہے۔ secure-update-pk.example پر شناختی کارڈ اور بینک پن درج کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300402,synthetic scenario: degree_verify,False,degree_verify
+"Ghar baithe rozana Rs 5,000 kamayen. Registration ke liye Rs 250 NayaPay kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300403,synthetic scenario: dubai_visa,False,dubai_visa
+"dubai me supermarket k liye banday chahiye. tankhwah 2500 dirham, rehaish or visa free. sirf documents ki fees rs 1,50,000 jama karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300404,synthetic scenario: dubai_visa,False,dubai_visa
+ap ki SIM suspend kar di gayi hai. Dobara chalu karne k liye CNIC or selfie is number par bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300405,synthetic scenario: sim_illegal,False,sim_illegal
+"Ghar baithe rozana Rs 8,700 kamayen. Registration k liye Rs 3,500 UPaisa kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300406,synthetic scenario: dubai_visa,False,dubai_visa
+"Ghalti se Rs 25,000 aap k SadaPay me chale gaye hn, wapis bhej dein plz, main museebat me hoon.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300407,synthetic scenario: cousin_emergency,False,cousin_emergency
+یونیورسٹی رجسٹرار: آپ کی سند دوبارہ تصدیق مانگتی ہے۔ pay-fine-pk.example پر لاگ اِن کریں ورنہ سند معطل ہو جائے گی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300408,synthetic scenario: degree_verify,False,degree_verify
+بی آئی ایس پی کا آخری نوٹس: رقم لینے کے لیے پہلے 500 روپے کا لوڈ اس نمبر پر کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300409,synthetic scenario: bisp_scam,False,bisp_scam
+ایزی پیسہ: مبارک ہو! کیش بیک کے طور پر ۱۰۰ روپے آپ کے والٹ میں شامل کر دیے گئے ہیں۔ کسی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300410,synthetic scenario: promo_hardneg,False,promo_hardneg
+"Bhai mera phone chori hogaya hai, ye naya number hai. Hospital me hoon, abhi Rs 8,700 Easypaisa par bhej do, kal wapis.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300411,synthetic scenario: cousin_emergency,False,cousin_emergency
+"السلام علیکم، آخری وارننگ: بل کے 8,700 روپے اس ذاتی نمبر پر یو پیسہ کر دیں ورنہ کنکشن کٹ جائے گا۔ براہ مہربانی نوٹ کریں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300412,synthetic scenario: bill_cutoff,False,bill_cutoff
+Safar mukammal hua. Kiraya Rs 150. shukria.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300413,synthetic scenario: ride_confirm,False,ride_confirm
+محترم صارف، آپ کا بجلی کا بل واجب الادا ہے۔ آج ہی hec-verify.example پر ادائیگی کریں ورنہ کنکشن کاٹ دیا جائے گا۔,Phishing,Urdu,synthetic_claude_urdu_v3,300414,synthetic scenario: bill_cutoff,False,bill_cutoff
+"ایزی پیسہ سے بلال کو 40,000 روپے بھیجنے کی ٹرانزیکشن کامیاب رہی۔ ٹرانزیکشن آئی ڈی 482913۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300415,synthetic scenario: transfer_ok,False,transfer_ok
+محترم صارف، آپ کا نتیجہ آ گیا ہے، آپ فرسٹ ڈویژن میں پاس ہیں۔ مبارک ہو! براہ مہربانی نوٹ کریں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300416,synthetic scenario: academic,False,academic
+Safar mukammal hua. Kiraya Rs 100. Shukriya.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300417,synthetic scenario: ride_confirm,False,ride_confirm
+PTA ki janib se akhri warning. Aap k CNIC par ghair qanooni SIM registered hai jo 12 ghantay me block hogi. Bachne k liye CNIC number bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300418,synthetic scenario: sim_illegal,False,sim_illegal
+سادا پے: مبارک ہو! کیش بیک کے طور پر ۱۰۰ روپے آپ کے والٹ میں شامل کر دیے گئے ہیں۔ کسی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300419,synthetic scenario: promo_hardneg,False,promo_hardneg
+"Apna PIN ya password kisi ko na btayen, bank staff ko bhi nahi.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300420,synthetic scenario: safety_tip2,False,safety_tip2
+نوٹس: اسائنمنٹ کی ڈیڈ لائن جمعہ تک بڑھا دی گئی ہے۔ پورٹل پر ہی جمع کروائیں۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300421,synthetic scenario: academic,False,academic
+ap ka captain pickup point par pohanch gaya hy.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300422,synthetic scenario: ride_confirm,False,ride_confirm
+"بے نظیر انکم سپورٹ پروگرام کی طرف سے آپ کے لیے ۱۲,۵۰۰ روپے منظور ہوئے ہیں۔ رقم لینے کے لیے اپنا شناختی کارڈ اور اکاؤنٹ نمبر بھیجیں۔ شکریہ۔",Phishing,Urdu,synthetic_claude_urdu_v3,300423,synthetic scenario: bisp_scam,False,bisp_scam
+آج استاد کی بیماری کی وجہ سے کلاس نہیں ہوگی۔ اگلا لیکچر ہفتہ کو ہوگا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300424,synthetic scenario: academic,False,academic
+JazzCash: Mubarik ho aap e game me Rs 50 jeet liye! Raqam aap ke wallet me add kardi gae hy. JazzCash use karne ka shukria.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300425,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"Aap ki Careem ride confirm hogae hai. Captain Usman 6 minute me pohanch rahe hain, white Corolla.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300426,synthetic scenario: ride_confirm,False,ride_confirm
+SIM verify nahi hui. Foran call karen or CNIC or OTP btayen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300427,synthetic scenario: sim_illegal,False,sim_illegal
+گیس کا بل ادا نہیں ہوا۔ 2 گھنٹوں میں کنکشن بند ہو جائے گا اگر claim-reward.example پر ادائیگی نہ کی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300428,synthetic scenario: bill_cutoff,False,bill_cutoff
+fraud calls se hoshiyar rahein. upaisa kabhi pin ya otp nhi mangta.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300429,synthetic scenario: safety_tip2,False,safety_tip2
+"Bhai mera phone chori hogaya hai, ye naya number hai. Hospital me hoon, abhi Rs 25,000 JazzCash par bhej do, kal wapis.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300430,synthetic scenario: cousin_emergency,False,cousin_emergency
+"معذرت، غلطی سے آپ کے ایزی پیسہ میں 12,500 روپے چلے گئے ہیں۔ براہ کرم واپس بھیج دیں، میں مشکل میں ہوں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300431,synthetic scenario: wrong_transfer,False,wrong_transfer
+"Dubai me supermarket k liye banday cahiye. Tankhwah 2500 dirham, rehaish or visa free. Sirf documents ki fees Rs 75,000 jama karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300432,synthetic scenario: dubai_visa,False,dubai_visa
+ap ki SIM suspend kar di gayi hy. Dobara chalu karne ke liye CNIC or selfie is number par bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300433,synthetic scenario: sim_illegal,False,sim_illegal
+آپ کا نتیجہ آ گیا ہے، آپ فرسٹ ڈویژن میں پاس ہیں۔ مبارک ہو! شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300434,synthetic scenario: academic,False,academic
+"اطلاع: میرے بھیجے ہوئے 2,500 روپے واپس کریں ورنہ بینک میں شکایت کروں گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300435,synthetic scenario: wrong_transfer,False,wrong_transfer
+"رقم منتقل ہو گئی۔ آپ کے اکاؤنٹ سے سارہ کو ۵,۰۰۰ روپے بھیج دیے گئے۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300436,synthetic scenario: transfer_ok,False,transfer_ok
+"حکومتی امداد: 12,500 روپے وصول کرنے کے لیے wallet-unlock.example پر شناختی کارڈ اور پن درج کریں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300437,synthetic scenario: bisp_scam,False,bisp_scam
+احساس پروگرام: آپ کی رقم رکی ہوئی ہے۔ ۲۵۰ روپے رجسٹریشن فیس سادا پے پر جمع کروائیں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300438,synthetic scenario: bisp_scam,False,bisp_scam
+"آخری وارننگ: بل کے 75,000 روپے اس ذاتی نمبر پر یو پیسہ کر دیں ورنہ کنکشن کٹ جائے گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300439,synthetic scenario: bill_cutoff,False,bill_cutoff
+Askari Bank kabhi SMS ya call par card details nahi mangta. Hoshiyar rahein.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300440,synthetic scenario: safety_tip2,False,safety_tip2
+آپ کا ٹی سی ایس پارسل کل شام تک پہنچ جائے گا، براہ مہربانی فون پاس رکھیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300441,synthetic scenario: delivery,False,delivery
+"Aap ko Ufone ki taraf se 2GB free internet mila hai, 7 din ke liye. shukria.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300442,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+ایزی پیسہ: آپ نے گیم میں 50 روپے جیت لیے ہیں۔ رقم والٹ میں شامل کر دی گئی ہے۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300443,synthetic scenario: promo_hardneg,False,promo_hardneg
+ap ka captain pickup point par ohanch gaya hy.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300444,synthetic scenario: ride_confirm,False,ride_confirm
+Aap ki SIM suspend kar di gayi hai. Dobara chalu karne k liye CNIC or selfie is number par bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300445,synthetic scenario: sim_illegal,False,sim_illegal
+Mubarik ho! Casback k taur par Rs 100 aap k wallet me add kar diye gaye hain. Kisi action ki zaroorat nahi.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300446,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+بی آئی ایس پی کا آخری نوٹس: رقم لینے کے لیے پہلے 250 روپے کا لوڈ اس نمبر پر کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300447,synthetic scenario: bisp_scam,False,bisp_scam
+آج استاد کی بیماری کی وجہ سے کلاس نہیں ہوگی۔ اگلا لیکچر پیر کو ہوگا۔ براہ مہربانی نوٹ کریں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300448,synthetic scenario: academic,False,academic
+"بے نظیر انکم سپورٹ پروگرام کی طرف سے آپ کے لیے 5,000 روپے منظور ہوئے ہیں۔ رقم لینے کے لیے اپنا شناختی کارڈ اور اکاؤنٹ نمبر بھیجیں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300449,synthetic scenario: bisp_scam,False,bisp_scam
+Easypaisa: Mubarik ho ap ne game me Rs 50 jeet liye! Raqam ap ke wallet me add kardi gae hai. Easypaisa use karne ka shukria.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300450,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"Alert: Ghalti se Rs 75,000 aap k NayaPay me chale gaye hain, wapis bhej dein plz, main museebat me hoon.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300451,synthetic scenario: cousin_emergency,False,cousin_emergency
+بی آئی ایس پی کا آخری نوٹس: رقم لینے کے لیے پہلے ۵۰۰ روپے کا لوڈ اس نمبر پر کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300452,synthetic scenario: bisp_scam,False,bisp_scam
+"آخری وارننگ: بل کے 8,700 روپے اس ذاتی نمبر پر سادا پے کر دیں ورنہ کنکشن کٹ جائے گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300453,synthetic scenario: bill_cutoff,False,bill_cutoff
+سادا پے: آپ نے گیم میں 50 روپے جیت لیے ہیں۔ رقم والٹ میں شامل کر دی گئی ہے۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300454,synthetic scenario: promo_hardneg,False,promo_hardneg
+"بھائی غلط ٹرانسفر ہو گیا، 40,000 روپے واپس بھیج دو، امی کے علاج کے لیے تھے۔",Phishing,Urdu,synthetic_claude_urdu_v3,300455,synthetic scenario: wrong_transfer,False,wrong_transfer
+PTA ki janib se akhri warning. Aap k CNIC par ghair qanooni SIM registered hai jo 2 ghantay me block hogi. Bachne k liye CNIC number bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300456,synthetic scenario: sim_illegal,False,sim_illegal
+Aap ki SIM suspend kar di gayi hai. Dobara chalu karne k liye CNIC or selfie is number par bhejain.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300457,synthetic scenario: sim_illegal,False,sim_illegal
+pta ki janib se akhri warning. aap ke cnic par ghair qanooni sim registered hy jo 48 ghantay me block hogi. bachne ke liye cni number bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300458,synthetic scenario: sim_illegal,False,sim_illegal
+"Aap ko Zong ki taraf se 2GB free internet mila hai, 7 din k liye. Shukriya.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300459,synthetic scenario: cashback_hardneg,False,cashback_hardneg
+"Ghalti se Rs 25,000 aap k Easypaisa me chale gaye hain, wapis bhejdein plz, main museebat me hoon.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300460,synthetic scenario: cousin_emergency,False,cousin_emergency
+PTA ki janib se akhri warning. Aap k CNIC par ghair qanooni SIM registered hai jo 6 ghantay me block hogi. Bachne k liye CNIC number bhejen.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300461,synthetic scenario: sim_illegal,False,sim_illegal
+"Abroad job pakki! Visa processing k liye Rs 75,000 Easypaisa par bhejen or selection confirm karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300462,synthetic scenario: dubai_visa,False,dubai_visa
+safar mukammalhua. kiraya rs 100. shukriya.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300463,synthetic scenario: ride_confirm,False,ride_confirm
+نیا پے: مبارک ہو! کیش بیک کے طور پر 100 روپے آپ کے والٹ میں شامل کر دیے گئے ہیں۔ کسی کارروائی کی ضرورت نہیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300464,synthetic scenario: promo_hardneg,False,promo_hardneg
+اس سمسٹر کی فیس چالان پورٹل پر دستیاب ہے۔ آخری تاریخ 28 ہے۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300465,synthetic scenario: academic,False,academic
+"آپ کا 3,500 روپے کا موبائل لوڈ کامیاب رہا۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300466,synthetic scenario: transfer_ok,False,transfer_ok
+"Ghar baithe rozana Rs 12,500 kamayen. Registration k liye Rs 500 JazzCash kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300467,synthetic scenario: dubai_visa,False,dubai_visa
+"Apna PIN ya password kisi ko na batayen, bank staff ko bhi nahi. Please note.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300468,synthetic scenario: safety_tip2,False,safety_tip2
+السلام علیکم، ایچ ای سی کی جانب سے آپ کی ڈگری کی فوری تصدیق ضروری ہے۔ عمل مکمل کرنے کے لیے آنے والا کوڈ بتائیں ورنہ ڈگری بلاک ہو جائے گی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300469,synthetic scenario: degree_verify,False,degree_verify
+"ap ki Careem ride confirm hogae hy. Captain Fatima 24 minute me pohanch rahe hn, white Corolla.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300470,synthetic scenario: ride_confirm,False,ride_confirm
+"میرے بھیجے ہوئے ۱۲,۵۰۰ روپے واپس کریں ورنہ بینک میں شکایت کروں گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300471,synthetic scenario: wrong_transfer,False,wrong_transfer
+ap ka captain pickup point par pohnch gaya hy.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300472,synthetic scenario: ride_confirm,False,ride_confirm
+SIM verify nahi hui. Foran call karen or CNIC or OTP batayen. Please note.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300473,synthetic scenario: sim_illegal,False,sim_illegal
+ایچ ای سی اسکالرشپ کی رقم رکی ہوئی ہے۔ kyc-update.example پر شناختی کارڈ اور بینک پن درج کریں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300474,synthetic scenario: degree_verify,False,degree_verify
+ٹریکس: رائیڈر اسلام آباد میں ڈیلیوری کے لیے نکل چکا ہے۔ پارسل آج پہنچ جائے گا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300475,synthetic scenario: delivery,False,delivery
+"رقم منتقل ہو گئی۔ آپ کے اکاؤنٹ سے علی کو 75,000 روپے بھیج دیے گئے۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300476,synthetic scenario: transfer_ok,False,transfer_ok
+"Ghalti se Rs 25,000 aap k NayaPay me chale gaye hain, wapis bhej dein plz, main museebat me hoon.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300477,synthetic scenario: cousin_emergency,False,cousin_emergency
+پوسٹ ایکس: رائیڈر اسلام آباد میں ڈیلیوری کے لیے نکل چکا ہے۔ پارسل آج پہنچ جائے گا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300478,synthetic scenario: delivery,False,delivery
+ap ka captain pickup point par pohanch gaya hai.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300479,synthetic scenario: ride_confirm,False,ride_confirm
+"Abroad job pakki! Visa processing k liye Rs 25,000 JazzCash par bhejen or selection confirm karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300480,synthetic scenario: dubai_visa,False,dubai_visa
+ٹریکس: رائیڈر کوئٹہ میں ڈیلیوری کے لیے نکل چکا ہے۔ پارسل آج پہنچ جائے گا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300481,synthetic scenario: delivery,False,delivery
+گیس کا بل ادا نہیں ہوا۔ ۶ گھنٹوں میں کنکشن بند ہو جائے گا اگر secure-update-pk.example پر ادائیگی نہ کی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300482,synthetic scenario: bill_cutoff,False,bill_cutoff
+"میرے بھیجے ہوئے 2,500 روپے واپس کریں ورنہ بینک میں شکایت کروں گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300483,synthetic scenario: wrong_transfer,False,wrong_transfer
+"حکومتی امداد: 1,50,000 روپے وصول کرنے کے لیے secure-update-pk.example پر شناختی کارڈ اور پن درج کریں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300484,synthetic scenario: bisp_scam,False,bisp_scam
+"Abroad job pakki! Visa processing k liye Rs 1,50,000 JazzCash par bhejen or selection confirm karwayen.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300485,synthetic scenario: dubai_visa,False,dubai_visa
+"Ghar baithe rozana Rs 5,000 kamayen. Registration k liye Rs 1,200 JazzCash kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300486,synthetic scenario: dubai_visa,False,dubai_visa
+نوٹس: آپ کا 150 روپے کا موبائل لوڈ کامیاب رہا۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300487,synthetic scenario: transfer_ok,False,transfer_ok
+"بی آئی ایس پی کا آخری نوٹس: رقم لینے کے لیے پہلے 1,200 روپے کا لوڈ اس نمبر پر کریں۔",Phishing,Urdu,synthetic_claude_urdu_v3,300488,synthetic scenario: bisp_scam,False,bisp_scam
+گیس کا بل ادا نہیں ہوا۔ 6 گھنٹوں میں کنکشن بند ہو جائے گا اگر secure-update-pk.example پر ادائیگی نہ کی۔ شکریہ۔,Phishing,Urdu,synthetic_claude_urdu_v3,300489,synthetic scenario: bill_cutoff,False,bill_cutoff
+احساس پروگرام: آپ کی رقم رکی ہوئی ہے۔ ۱۵۰ روپے رجسٹریشن فیس سادا پے پر جمع کروائیں۔,Phishing,Urdu,synthetic_claude_urdu_v3,300490,synthetic scenario: bisp_scam,False,bisp_scam
+اسائنمنٹ کی ڈیڈ لائن پیر تک بڑھا دی گئی ہے۔ پورٹل پر ہی جمع کروائیں۔ شکریہ۔ شکریہ۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300491,synthetic scenario: academic,False,academic
+"جاز کیش سے سارہ کو ۱۲,۵۰۰ روپے بھیجنے کی ٹرانزیکشن کامیاب رہی۔ ٹرانزیکشن آئی ڈی ۹۰۵۲۷۶۔",Legitimate,Urdu,synthetic_claude_urdu_v3,300492,synthetic scenario: transfer_ok,False,transfer_ok
+PTA ki janib se akhri warning. ap ke CNIC par ghair qanooni SIM registered hy jo 12 ghantay me block hogi. Bachne ke liye CNIC number bhejain.,Phishing,Roman Urdu,synthetic_claude_urdu_v3,300493,synthetic scenario: sim_illegal,False,sim_illegal
+"Salam, main Usman bol raha hoon naye no se. Emergency hy, Rs 1,50,000 fori SadaPay kar dein.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300494,synthetic scenario: cousin_emergency,False,cousin_emergency
+"Aap ki Careem ride confirm hogae hai. Captain Ahmed 48 minute me pohanch rahe hain, white Corolla.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300495,synthetic scenario: ride_confirm,False,ride_confirm
+"Ghalti se Rs 8,700 aap k JazzCash me chale gaye hn, wapis bhej dein plz, main museebat me hoon.",Phishing,Roman Urdu,synthetic_claude_urdu_v3,300496,synthetic scenario: cousin_emergency,False,cousin_emergency
+Aap ka captain pickup point par pohanch gaya hai.,Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300497,synthetic scenario: ride_confirm,False,ride_confirm
+"بھائی غلط ٹرانسفر ہو گیا، 75,000 روپے واپس بھیج دو، امی کے علاج کے لیے تھے۔",Phishing,Urdu,synthetic_claude_urdu_v3,300498,synthetic scenario: wrong_transfer,False,wrong_transfer
+"Mohtaram, fraud calls se hoshiyar rahein. jazzcash kabhi pin ya otp nhi mangta.",Legitimate,Roman Urdu,synthetic_claude_urdu_v3,300499,synthetic scenario: safety_tip2,False,safety_tip2
+آپ کا بجلی کا بل واجب الادا ہے۔ آج ہی bank-verify-login.example پر ادائیگی کریں ورنہ کنکشن کاٹ دیا جائے گا۔,Phishing,Urdu,synthetic_claude_urdu_v3,300500,synthetic scenario: bill_cutoff,False,bill_cutoff
+یونیورسٹی رجسٹرار: آپ کی سند دوبارہ تصدیق مانگتی ہے۔ secure-update-pk.example پر لاگ اِن کریں ورنہ سند معطل ہو جائے گی۔,Phishing,Urdu,synthetic_claude_urdu_v3,300501,synthetic scenario: degree_verify,False,degree_verify
+"آخری وارننگ: بل کے 75,000 روپے اس ذاتی نمبر پر جاز کیش کر دیں ورنہ کنکشن کٹ جائے گا۔",Phishing,Urdu,synthetic_claude_urdu_v3,300502,synthetic scenario: bill_cutoff,False,bill_cutoff
+محترم صارف، آپ کا لیپرڈز پارسل کل شام تک پہنچ جائے گا، براہ مہربانی فون پاس رکھیں۔,Legitimate,Urdu,synthetic_claude_urdu_v3,300503,synthetic scenario: delivery,False,delivery

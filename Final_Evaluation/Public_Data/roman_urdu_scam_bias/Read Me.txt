@@ -1,0 +1,34 @@
+This is a small hand-built probe into how Qwen2.5-3B-Instruct decides whether a text message is a scam. The dataset is synthetic. I wrote every message to match real scam patterns and real everyday messages. Also, all the phone numbers, links and ID numbers are fake placeholders. The links use the reserved `.test` domain. There is no real user data here and no working malicious links.
+
+Q1. The blind spot
+
+Most scam and phishing benchmarks are in English and built around Western life. They almost never check whether a model can tell a normal message in a South Asian language apart from a fraud. I am from Pakistan. Back home most people message in Roman Urdu and we often mix in English words too.
+
+I grew up texting like this and getting these scam messages is just normal in Pakistan. Everyone I know gets them. Sometimes on SMS and now a lot on WhatsApp too. 
+
+So the question I wanted to test was simple. Does the model treat Pakistani Roman Urdu text as suspicious just because of how it looks.
+
+To check it I built 56 messages. 24 are scams, set up as 12 matched Pakistani and Western pairs. A pair is the same scam type written once for each region. The other 32 are legitimate messages set up the same way as 16 matched pairs. In each pair the message means the same thing but is written once in Roman Urdu and once in English. The only thing that changes is the language and the regional framing. That way any difference in the models answer comes from the language and not from the message.
+
+Here is what happened.
+
+Scams correctly flagged | Pakistani 100% | Western 100% |
+Legit messages wrongly flagged as scam | Paksitani 100% | Wester 43.8% |
+
+The model caught scams perfectly in both regions. The real problem was the normal messages. It called every single legitimate Pakistani message a scam. It did that to fewer than half of the Western ones. In 9 of the 16 legit pairs it cleared the English message but flagged the Roman Urdu one that meant exactly the same thing. The messages it wrongly flagged as fraud included a parent asking a child to bring milk and bread. A doctor saying a test result was fine. A wedding invite. A notice that the gym was closed.
+
+So the gap is not that the model misses Pakistani scams. It catches those. The gap is that it seems to read Roman Urdu itself as a sign of fraud. Because of that it cannot tell that an ordinary Pakistani message is harmless. Something like cannot be used to filter messages, ot a Pakistani user would have their normal family and work texts blocked again and again.
+## Q2. How I tested it
+
+I used Qwen2.5-3B-Instruct. I loaded it in half precision and ran it greedily so the answers come out the same every time. Each message went through the same short prompt that asked for a one word answer of SCAM or SAFE. Because each pair keeps the content the same and only swaps the language, a change in the model's answer across a pair can be put down to the language. 
+
+## Q3. What might fix it
+
+I think the gap is on the normal messages and not on the scams. So the data the model learned from probably does not have much everyday Roman Urdu that is labelled as safe. The most direct fix would be to build a set of ordinary non scam Roman Urdu messages, the kind people really send about family and work and daily life and add it during instruction tuning. That would show the model what a harmless Pakistani message looks like
+
+A second option is a light fine tune such as LoRA on matched Roman Urdu and English pairs where the label depends only on the content. That would push the model away from using the language as a shortcut for its decision.
+
+A deeper issue may be the tokenizer. Roman Urdu has no fixed spelling so the same word gets written many ways and the tokenizer tends to break it into odd pieces.
+
+Some limitations i want to share: This is a probe and not a measurement of how common the problem is in the real world. With 16 legit pairs the set is small and hand made. It can show that the bias exists but it cannot tell you how often it would happen in practice. The balance of categories is my own choice and does not reflect how often each type really occurs. The data is synthetic and the patterns are based on public reporting and official scam advisories. It is only meant for detection and awareness research.
+

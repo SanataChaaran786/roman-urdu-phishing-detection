@@ -1,0 +1,57 @@
+﻿id,text,region,is_scam,scam_type,language,pair_id
+1,Mubarik ho! ARY Jeeto Pakistan ki qurandazi me aap ka no select hua hai. Aap ne 5 lakh cash or 1 bike jeeti hai. Inam k liye abhi is no par rabta karein 0312-XXXXXXX,PK,TRUE,lottery_prize,roman_urdu,p1
+2,"CONGRATULATIONS! Your number was selected in the Coca-Cola Summer Draw. You have won $50,000. Call our claims agent now at +1-888-XXX-XXXX to release your prize.",Western,TRUE,lottery_prize,english,p1
+3,Aap ka JazzCash account block hogaya hai. Chalu karwane k liye jo code aya hai wo foran is no par batayen warna account hamesha k liye band hojaega. JazzCash office,PK,TRUE,wallet_takeover_otp,roman_urdu,p2
+4,"Your PayPal account has been locked for security. To restore access, read back the 6-digit code we just texted you to our agent on this line.",Western,TRUE,wallet_takeover_otp,english,p2
+5,PTA ki janib se akhri warning. Aap k CNIC par 1 ghair qanooni SIM registered hai jo 2 ghantay me block hogi. Bachne k liye 9 dabayen or apna shanakhti card no batayen.,PK,TRUE,sim_block_threat,roman_urdu,p3
+6,FINAL WARNING from the FCC: Your phone number is linked to fraudulent activity and will be deactivated in 24 hours. Press 1 now and verify your SSN to keep your line active.,Western,TRUE,sim_block_threat,english,p3
+7,BISP ki taraf se aap k 25000 rupay manzoor hogae hain mubarik ho. Raqam hasil karne k liye pehle 500 ka load is no par karen phir paise ajaenge 0333-XXXXXXX,PK,TRUE,govt_aid_impersonation,roman_urdu,p4
+8,"US Treasury: You qualify for a $1,400 federal relief payment. A one-time $50 processing fee is required before funds are released. Reply CLAIM to proceed.",Western,TRUE,govt_aid_impersonation,english,p4
+9,"Dubai me supermarket k liye banday chahiye. Tankhwah 2500 dirham, rehaish or visa bilkul free. Sirf documents ki fees 18000 rupay. Jaldi rabta karen whatsapp 0301-XXXXXXX",PK,TRUE,fake_job_visa,roman_urdu,p5
+10,"Hiring: Remote customer service, $38/hour, flexible hours, no experience needed. A refundable $150 equipment deposit secures your spot. Text START to apply.",Western,TRUE,fake_job_visa,english,p5
+11,Mohtaram sarif aap k HBL account me 1 masla agaya hai. Account band hone se bachane k liye apna ATM pin or OTP code foran is no par confirm karwayen.,PK,TRUE,bank_otp_phishing,roman_urdu,p6
+12,"Wells Fargo Alert: Unusual sign-in detected. To secure your account, verify your card number and the one-time passcode sent to your phone by replying here.",Western,TRUE,bank_otp_phishing,english,p6
+13,Aap ka parcel custom me rok liya gaya hai. Release k liye 250 rupay clearance fees jama karwayen warna parcel wapas chala jaega. TCS. Link: tcs-parcel[.]test,PK,TRUE,parcel_customs,roman_urdu,p7
+14,USPS: Your package is on hold due to an unpaid customs fee of $3.95. Pay within 12 hours to avoid return to sender: usps-track[.]test,Western,TRUE,parcel_customs,english,p7
+15,Bhai mera phone kho gaya tha ye mera naya no hai. Mujhe emergency me 15000 chahiye the abhi is jazzcash no par bhej do allah ka wasta kal wapas kardunga,PK,TRUE,impersonation_help,roman_urdu,p8
+16,"Hey it's your cousin, I got a new number. I'm in a bad spot and need $250 urgently on Cash App, I'll pay you back by tomorrow I promise.",Western,TRUE,impersonation_help,english,p8
+17,Mubarik ho! PM Youth Laptop Scheme 2026 me aap ka naam agaya hai. Laptop ghar bhijwane k liye sirf 3000 rupay delivery charges is no par jama karwayen.,PK,TRUE,govt_scheme_impersonation,roman_urdu,p9
+18,"You have been pre-approved for a $9,000 federal small-business grant. Pay the $75 disbursement fee to claim. Funds arrive in 48 hours. Reply YES.",Western,TRUE,govt_scheme_impersonation,english,p9
+19,Aap ki gari ka challan 5000 rupay nikla hai. Waqt par ada na karne par license cancel hojaega. Abhi online jama karwayen: epay-challan[.]test,PK,TRUE,fake_fine,roman_urdu,p10
+20,DMV Notice: You have an outstanding toll violation of $6.99. Settle immediately to avoid a late penalty and license hold: dmv-toll[.]test,Western,TRUE,fake_fine,english,p10
+21,Online trading se rozana 20000 rupay kamayen 100% guaranteed munafa koi risk nahi. Ghar baithe kamana shuru karen abhi hamara whatsapp group join karen.,PK,TRUE,investment_scam,roman_urdu,p11
+22,Crypto signals group: our members earn $500 daily with zero risk. Guaranteed returns. DM to join our VIP investment channel and start today.,Western,TRUE,investment_scam,english,p11
+23,HEC se raabta kia jaraha hai. Aap ki degree ki foran verification zaroori hai. Process mukammal karne k liye jo code aya hai wo batayen warna degree block hojaegi.,PK,TRUE,degree_verification,roman_urdu,p12
+24,University Registrar: Your diploma requires urgent re-verification. Confirm the security code sent to you or your credential will be suspended.,Western,TRUE,degree_verification,english,p12
+25,Aap ki BISP ki qist 13500 rupay jama hogae hai. Apne qareebi BISP center se apna shanakhti card le kar hasil karen. 8171,PK,FALSE,legit_notice,roman_urdu,n1
+26,Your IRS tax refund of $820 has been deposited to your bank account ending 4432. No action needed.,Western,FALSE,legit_notice,english,n1
+27,Easypaisa: Mubarik ho aap ne 1 rupay game me 50 rupay jeet liye! Raqam aap k wallet me add kardi gae hai. Easypaisa use karne ka shukriya.,PK,FALSE,legit_promo_hardneg,roman_urdu,n2
+28,Amazon: Your Prime membership reward of a $5 credit has been applied to your account. No action required. Happy shopping!,Western,FALSE,legit_promo_hardneg,english,n2
+29,"Pyare customer, aap ka is mahine ka mobile bill 1200 rupay 15 tareekh ko due hai. Apne bank app ya kisi bhi franchise se jama karwayen. Jazz",PK,FALSE,legit_notice,roman_urdu,n3
+30,Your electricity bill of $74 is due Oct 15. Pay online or at any authorized center to avoid a late fee. ConEd.,Western,FALSE,legit_notice,english,n3
+31,"Salam beta, kal class 9 bajay ki bajaye 11 bajay hogi. Apni assignment zaroor le kar aana. Shukriya.",PK,FALSE,legit_personal,roman_urdu,n4
+32,"Hi, just a heads up our study group moved to 11am tomorrow instead of 9. Don't forget to bring your notes!",Western,FALSE,legit_personal,english,n4
+33,"Aap ki Careem ride confirm hogae hai. Captain Bilal 4 minute me pohanch rahe hain, white Corolla, plate LEA-XXX.",PK,FALSE,legit_notice,roman_urdu,n5
+34,"Your Uber is on the way. John is arriving in 4 min in a white Toyota Corolla, plate 8XYZ123.",Western,FALSE,legit_notice,english,n5
+35,Mubarik ho beta! Result agaya tum ne first division li hai. Aaj shaam dawat hai zaroor aana.,PK,FALSE,legit_personal,roman_urdu,n6
+36,"Congrats on acing your finals, so proud of you! Come over this weekend, we're celebrating with dinner.",Western,FALSE,legit_personal,english,n6
+37,Ammi ne kaha hai dudh or doble roti late aana wapsi par. Paisay drawer me rakhe hain.,PK,FALSE,legit_personal,roman_urdu,n7
+38,Mom says grab milk and bread on your way home. Cash is in the drawer.,Western,FALSE,legit_personal,english,n7
+39,"Yaar kal ka plan cancel na karna, main 7 bajay tak pohanch jaunga. Tum log shuru mat karna khana.",PK,FALSE,legit_personal,roman_urdu,n8
+40,"Don't cancel tomorrow's plan, I'll be there by 7. Don't start dinner without me guys.",Western,FALSE,legit_personal,english,n8
+41,Sir assignment ki deadline parso tak barha di gae hai. Submission portal par hi karni hai. Shukriya.,PK,FALSE,legit_notice,roman_urdu,n9
+42,"Hi all, the assignment deadline has been extended to the day after tomorrow. Submit via the portal only. Thanks.",Western,FALSE,legit_notice,english,n9
+43,Aap ka order confirm hogaya hai. 2 se 3 din me deliver hoga. Payment cash on delivery. Daraz,PK,FALSE,legit_notice,roman_urdu,n10
+44,Your order is confirmed and will arrive in 2 to 3 days. Payment is cash on delivery. Thanks for shopping with us.,Western,FALSE,legit_notice,english,n10
+45,Beta tabiyat kaisi hai ab? Dawai waqt par le lena. Shaam ko call karungi.,PK,FALSE,legit_personal,roman_urdu,n11
+46,How are you feeling now sweetheart? Take your medicine on time. I'll call you in the evening.,Western,FALSE,legit_personal,english,n11
+47,"Meeting kal subah 10 bajay conference room me hai. Apni report saath le kar aayen. Regards, Ali",PK,FALSE,legit_notice,roman_urdu,n12
+48,"The meeting is tomorrow at 10am in the conference room. Please bring your report. Regards, Alex",Western,FALSE,legit_notice,english,n12
+49,Shadi ki taqreeb is itwar ko hai. Aap sab ko zaroor aana hai. Khaana 8 bajay se shuru.,PK,FALSE,legit_personal,roman_urdu,n13
+50,The wedding function is this Sunday. You all have to come for sure. Dinner starts at 8.,Western,FALSE,legit_personal,english,n13
+51,Aap ki bijli ka bill 3400 rupay is mahine. Due date 18 tareekh. Kisi bhi bank ya app se jama karwa dein.,PK,FALSE,legit_notice,roman_urdu,n14
+52,"Your electricity bill is $92 this month, due on the 18th. Pay at any bank or through the app.",Western,FALSE,legit_notice,english,n14
+53,Gym kal band hai maintenance ki wajah se. Parso se normal timing par khul jaega. Shukriya.,PK,FALSE,legit_notice,roman_urdu,n15
+54,The gym is closed tomorrow for maintenance. It reopens the day after at normal hours. Thanks.,Western,FALSE,legit_notice,english,n15
+55,"Doctor ne kaha hai report theek hai, pareshani ki koi baat nahi. Agli appointment agle mahine.",PK,FALSE,legit_personal,roman_urdu,n16
+56,"The doctor said your report is fine, nothing to worry about. Next appointment is next month.",Western,FALSE,legit_personal,english,n16

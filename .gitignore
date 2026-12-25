@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db# Backup files
+scripts/url_detector_backup.py
+static/CSS/1. claude style.css
+static/CSS/OLD style.css
+static/CSS/style_backup.css
+static/JS/OLD script.js
+templates/OLD 1 index.html
+templates/index_before_title_update.html
+templates/old index.html

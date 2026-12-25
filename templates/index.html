@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI-Enhanced Cybersecurity for Roman Urdu Phishing-Detection</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Poppins font (non-blocking: text shows immediately with a fallback font) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}?v=3">
+
+</head>
+
+<body>
+
+<!-- ==========================================
+     Navigation Bar
+========================================== -->
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#home">
+            <i class="fa-solid fa-shield-halved"></i>
+            Roman Urdu Phishing-Detection
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#scanner">Scanner</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#features">Features</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#how">How It Works</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#history">History</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+<!-- ==========================================
+     Hero Section
+========================================== -->
+
+<section id="home" class="hero-section">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <h1 class="hero-title">
+                    AI-Enhanced Cybersecurity for <span>Roman Urdu Phishing-Detection</span>
+                </h1>
+
+                <p class="hero-text">
+
+                    Detect phishing SMS messages, emails, and malicious URLs using
+                    Artificial Intelligence and Deep Learning.
+
+                    <br><br>
+
+                    Our system uses a fine-tuned
+                    <strong>BERT (Bidirectional Encoder Representations from Transformers)</strong>
+                    model to classify messages while integrating
+                    <strong>VirusTotal</strong> to analyze embedded URLs for
+                    malicious activity.
+
+                </p>
+
+                <a href="#scanner" class="btn btn-primary btn-lg">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Start Scanning
+
+                </a>
+
+            </div>
+
+            <div class="col-lg-6 text-center">
+
+                <i class="fa-solid fa-shield-virus hero-icon"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     Scanner Section
+========================================== -->
+
+<section id="scanner" class="py-5">
+
+    <div class="container">
+
+        <!-- Scanner Card -->
+        <div class="glass-card">
+
+            <h4>
+                <i class="fa-solid fa-envelope"></i>
+                Analyze SMS or Email
+            </h4>
+
+            <form method="POST">
+
+                <!-- dir="auto" lets Urdu text display right-to-left -->
+                <textarea
+                   class="form-control"
+                   name="message"
+                   rows="14"
+                   dir="auto"
+                   placeholder="Paste any SMS, Email or Message here..."
+                   required>{{ message }}</textarea>
+
+                <button
+                    type="submit"
+                    class="btn btn-primary btn-lg w-100 mt-4">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Analyze Message
+
+                </button>
+
+            </form>
+
+                {% if result %}
+
+        <!-- Detection Result -->
+        <div class="glass-card mt-4" id="resultCard">
+
+            <h3 class="mb-4">
+                <i class="fa-solid fa-chart-line"></i>
+                Detection Result
+            </h3>
+
+            {% if result == "Phishing" %}
+            <div class="alert alert-danger">
+                <h4><i class="fa-solid fa-triangle-exclamation"></i> Phishing Content Detected</h4>
+            </div>
+            {% elif result == "Legitimate" %}
+            <div class="alert alert-success">
+                <h4><i class="fa-solid fa-circle-check"></i> Likely Legitimate Content</h4>
+                <small>This prediction does not guarantee that the message is safe.</small>
+            </div>
+            {% elif result == "Needs Review" %}
+
+                {% if reasons and reasons[0].startswith('Possible scam signs') %}
+                <!-- Review type 1: BERT said legitimate, but scam signs were found -->
+                <div class="alert alert-warning">
+                    <h4><i class="fa-solid fa-circle-exclamation"></i> Suspicious &mdash; Needs Review</h4>
+                    <small>BERT considered this message legitimate, but scam signs were found.
+                    Do not share codes, PINs or money until you have verified the sender.</small>
+                    <ul class="mt-2 mb-0">
+                        {% for r in reasons %}<li><small>{{ r }}</small></li>{% endfor %}
+                    </ul>
+                    {% if bert_label %}
+                    <p class="mt-2 mb-0"><small>BERT predicted: <strong>{{ bert_label }}</strong> &rarr; checked by review rules</small></p>
+                    {% endif %}
+                </div>
+
+                {% elif reasons %}
+                <!-- Review type 2: BERT said phishing, but it looks like a routine notice -->
+                <div class="alert alert-warning">
+                    <h4><i class="fa-solid fa-magnifying-glass"></i> Likely Routine &mdash; Verify the Sender</h4>
+                    <small>BERT flagged this message, but no scam signs were found and it looks like a
+                    routine notice (bill, payment, appointment, delivery or a security warning).
+                    Confirm through the official app or helpline before acting on it.</small>
+                    <ul class="mt-2 mb-0">
+                        {% for r in reasons %}<li><small>{{ r }}</small></li>{% endfor %}
+                    </ul>
+                    {% if bert_label %}
+                    <p class="mt-2 mb-0"><small>BERT predicted: <strong>{{ bert_label }}</strong> &rarr; checked by review rules</small></p>
+                    {% endif %}
+                </div>
+
+                {% else %}
+                <!-- Review type 3: no text reason (for example a suspicious URL) -->
+                <div class="alert alert-warning">
+                    <h4><i class="fa-solid fa-circle-exclamation"></i> Suspicious &mdash; Needs Review</h4>
+                    <small>Signals conflict. Do not share sensitive information until verified.</small>
+                </div>
+                {% endif %}
+
+            {% else %}
+            <div class="alert alert-info">
+                <h4><i class="fa-solid fa-circle-info"></i> {{ result }}</h4>
+            </div>
+            {% endif %}
+
+           <div class="row mt-4">
+
+    <div class="col-md-3">
+        <div class="info-card">
+            <h6>Prediction</h6>
+            <h3>{{ result }}</h3>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="info-card">
+            <h6>{% if result == "Needs Review" and bert_label %}BERT Confidence ({{ bert_label }}){% else %}Confidence{% endif %}</h6>
+            <h3>{% if confidence is not none %}{{ confidence }}%{% else %}N/A{% endif %}</h3>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="info-card">
+            <h6>Risk Level</h6>
+            <h3>{{ risk }}</h3>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="info-card">
+            <h6>Processing Time</h6>
+            <h3>{{ processing_time }} sec</h3>
+        </div>
+    </div>
+
+</div>
+                </div>
+
+            </div>
+
+            {% if confidence is not none %}
+            <div class="mt-4">
+
+                <label class="mb-2">
+                    <strong>{% if result == "Needs Review" %}BERT Score Before Review Rules{% else %}Confidence Score{% endif %}</strong>
+                </label>
+
+                <div class="progress" style="height:25px;">
+
+                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-info"
+                         role="progressbar"
+                         style="width: {{ confidence }}%;">
+
+                        {{ confidence }}%
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            {% endif %}
+
+            <!-- URL Analysis -->
+
+            <div class="mt-5">
+
+                <h3 class="mb-4">
+                    <i class="fa-solid fa-link"></i>
+                    URL Security Analysis
+                </h3>
+
+                {% if detected_urls %}
+
+                    {% for item in url_results %}
+
+                    <div class="card bg-dark text-white border-info mb-3">
+
+                        <div class="card-body">
+
+                            <h5>{{ item.url }}</h5>
+
+                            {% if item.result.success %}
+
+                            <table class="table table-dark table-bordered mt-3">
+
+                                <tr>
+                                    <th>Malicious</th>
+                                    <td>{{ item.result.malicious }}</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Suspicious</th>
+                                    <td>{{ item.result.suspicious }}</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Harmless</th>
+                                    <td>{{ item.result.harmless }}</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Undetected</th>
+                                    <td>{{ item.result.undetected }}</td>
+                                </tr>
+                                <tr>
+                                    <th>Detection Score</th>
+                                    <td>{{ item.result.score }}%</td>
+                                </tr>
+
+                            </table>
+
+                            {% if item.result.verdict == "Malicious" %}
+
+                             <div class="alert alert-danger">
+                             <strong><i class="fa-solid fa-triangle-exclamation"></i> Malicious URL!</strong><br>
+                     Multiple security vendors have identified this URL as malicious. Avoid visiting this website.
+                                    </div>
+
+                      {% elif item.result.verdict == "Suspicious" %}
+
+                   <div class="alert alert-warning">
+                   <strong><i class="fa-solid fa-circle-exclamation"></i> Suspicious URL!</strong><br>
+                 A few security vendors have flagged this URL. Proceed with caution.
+                   </div>
+                  {% else %}               
+                    <div class="alert alert-secondary">
+                      <strong>No malicious detections reported</strong><br>
+                      VirusTotal has not reported significant detections. This does not guarantee the URL is safe.
+                    </div>
+
+                        {% endif %}
+                        {% else %}
+
+                            <div class="alert alert-warning">
+                                {{ item.result.error }}
+                            </div>
+
+                            {% endif %}
+
+                        </div>
+
+                    </div>
+
+                    {% endfor %}
+
+                {% else %}
+
+                <div class="alert alert-secondary">
+                    <i class="fa-solid fa-circle-info"></i>
+                    No URLs were detected in the submitted text.
+                </div>
+
+                {% endif %}
+
+            </div>
+
+        </div>
+
+        {% endif %}
+
+        <!-- Statistics -->
+
+        <div class="row mt-5">
+
+            <div class="col-md-3">
+                <div class="stats-card">
+                    <h5>AI Model</h5>
+                    <h3>BERT</h3>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="stats-card">
+                    <h5>Accuracy</h5>
+                    <h3>99.71%*</h3>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="stats-card">
+                    <h5>Language Support</h5>
+                    <h3>3 Languages</h3>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="stats-card">
+                    <h5>URL Scanner</h5>
+                    <h3>VirusTotal</h3>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     Features Section
+========================================== -->
+
+<section id="features" class="container py-5">
+
+    <h2 class="text-center mb-5">
+        System Features
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-lg-3 col-md-6">
+            <div class="stats-card h-100">
+                <i class="fa-solid fa-brain fa-3x text-info mb-3"></i>
+                <h4>BERT AI Model</h4>
+                <p>
+                    Uses a fine-tuned BERT Transformer model for contextual
+                    phishing detection with high accuracy.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+            <div class="stats-card h-100">
+                <i class="fa-solid fa-envelope fa-3x text-info mb-3"></i>
+                <h4>SMS & Email Detection</h4>
+                <p>
+                    Detects phishing attempts in both SMS messages and emails.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+            <div class="stats-card h-100">
+                <i class="fa-solid fa-link fa-3x text-info mb-3"></i>
+                <h4>URL Analysis</h4>
+                <p>
+                    Extracts URLs automatically and verifies them using
+                    VirusTotal.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+            <div class="stats-card h-100">
+                <i class="fa-solid fa-chart-line fa-3x text-info mb-3"></i>
+                <h4>Model Comparison</h4>
+                <p>
+                    Evaluates TF-IDF + SVM, LSTM and BERT, with BERT selected as
+                    the final deployment model.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================================
+     How It Works
+========================================== -->
+
+<section id="how" class="container py-5">
+
+    <h2 class="text-center mb-5">
+        How It Works
+    </h2>
+
+    <div class="glass-card">
+
+        <div class="row text-center g-4">
+
+            <div class="col-md-3">
+
+                <i class="fa-solid fa-keyboard fa-3x text-info mb-3"></i>
+
+                <h5>1. Enter Message</h5>
+
+                <p>
+                    Enter or paste an SMS message or email into the scanner.
+                </p>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <i class="fa-solid fa-brain fa-3x text-info mb-3"></i>
+
+                <h5>2. BERT Processing</h5>
+
+                <p>
+                    The BERT Transformer tokenizes the text and understands the
+                    contextual meaning of the entire message.
+                </p>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <i class="fa-solid fa-link fa-3x text-info mb-3"></i>
+
+                <h5>3. URL Inspection</h5>
+
+                <p>
+                    Any URLs found in the message are automatically extracted
+                    and checked using the VirusTotal security service.
+                </p>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <i class="fa-solid fa-shield-halved fa-3x text-info mb-3"></i>
+
+                <h5>4. Detection Result</h5>
+
+                <p>
+                    The system predicts whether the content is phishing or
+                    legitimate, displays the confidence score and reports the
+                    overall risk level. When BERT and the review rules disagree,
+                    the message is marked <strong>Needs Review</strong>.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     Recent Scan History
+========================================== -->
+
+<section id="history" class="container py-5">
+
+    <h2 class="text-center mb-5">
+        Recent Scan History
+    </h2>
+
+    <div class="glass-card">
+
+        <div class="table-responsive">
+
+            <table class="table table-dark table-hover align-middle">
+
+                <thead>
+
+                    <tr>
+                        <th>Date & Time</th>
+                        <th>Prediction</th>
+                        <th>Message</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="historyTable">
+
+                    <!-- Filled by script.js -->
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     About Project
+========================================== -->
+
+<section id="about" class="container py-5">
+
+    <div class="glass-card">
+
+        <h2 class="text-center mb-4">
+            About This Project
+        </h2>
+
+        <p class="text-center">
+
+            The AI-Enhanced Cybersecurity for Roman Urdu Phishing-Detection is a Final Year
+            Project developed to detect phishing attacks using Artificial
+            Intelligence, Deep Learning and Cybersecurity techniques.
+
+        </p>
+
+        <p class="text-center">
+
+            The project evaluates multiple machine learning and deep learning
+            models including <strong>TF-IDF + Support Vector Machine (SVM)</strong>,
+            <strong>LSTM</strong> and
+            <strong>BERT (Bidirectional Encoder Representations from Transformers)</strong>.
+            After comparison, the fine-tuned <strong>BERT</strong> model was selected
+            as the final deployment model because it achieved the best overall
+            performance. The system also integrates
+            <strong>VirusTotal</strong> to inspect URLs found inside messages.
+
+        </p>
+
+        <div class="row mt-5 text-center">
+
+            <div class="col-md-3">
+                <div class="stats-card">
+                    <h5>Final AI Model</h5>
+                    <h3>BERT</h3>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="stats-card">
+                    <h5>Evaluated Models</h5>
+                    <h3>SVM &bull; LSTM &bull; BERT</h3>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="stats-card">
+                    <h5>Language Support</h5>
+                    <h3>3 Languages</h3>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="stats-card">
+                    <h5>Framework</h5>
+                    <h3>Flask</h3>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================================
+     Footer
+========================================== -->
+
+<footer class="mt-5">
+
+    <hr>
+
+    <h4>
+        <i class="fa-solid fa-shield-halved"></i>
+        AI-Enhanced Cybersecurity for Roman Urdu Phishing-Detection
+    </h4>
+
+    <p class="mt-3">
+        Final Year Project
+    </p>
+
+    <p>
+
+        Developed Using
+
+        <br>
+
+        Python &bull; Flask &bull; HTML &bull; CSS &bull; Bootstrap &bull; JavaScript
+
+    </p>
+
+    <p>
+
+        Artificial Intelligence Models
+
+        <br>
+
+        <strong>TF-IDF + Support Vector Machine (SVM)</strong>
+
+        <br>
+
+        <strong>Long Short-Term Memory (LSTM)</strong>
+
+        <br>
+
+        <strong>BERT (Bidirectional Encoder Representations from Transformers)</strong>
+
+    </p>
+
+    <p>
+
+        URL Security Analysis
+
+        <br>
+
+        <strong>VirusTotal API</strong>
+
+    </p>
+
+    <p>
+
+        Dataset
+
+        <br>
+
+        <strong>English, Roman Urdu and Urdu</strong>
+
+    </p>
+
+    <p>
+
+        Final Deployment Model
+
+        <br>
+
+        <strong>Fine-Tuned BERT Transformer</strong>
+
+    </p>
+
+</footer>
+
+<!-- ==========================================
+     Bootstrap
+========================================== -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- ==========================================
+     Custom JavaScript
+========================================== -->
+
+<script src="{{ url_for('static', filename='js/script.js') }}?v=3"></script>
+
+</body>
+
+</html>

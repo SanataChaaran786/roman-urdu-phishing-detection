@@ -1,0 +1,1009 @@
+﻿message,label,language,source,source_id,label_evidence,previously_used,scenario
+"Hi, I sent you a code by mistake on WhatsApp, can you forwad it to me please?",Phishing,English,synthetic_claude_v2,100001,synthetic scenario: account_social,False,account_social
+Notice: Pre-approved personal loan. Share your CNIC and SadaPay PIN to receive funds.,Phishing,English,synthetic_claude_v2,100002,synthetic scenario: loan_fee,False,loan_fee
+Your appointment with Dr. Khan is confirmed for Tuesday at 3pm. Reply C to cancel.,Legitimate,English,synthetic_claude_v2,100003,synthetic scenario: appointment,False,appointment
+Aap ki SadaPay limit kam kar di gayi hay. Upgrade ke liye CNIC aur PIN hamare agent ko bhejein. Please note.,Phishing,Roman Urdu,synthetic_claude_v2,100004,synthetic scenario: wallet_limited,False,wallet_limited
+congratulations on your new job! so proudof you.,Legitimate,English,synthetic_claude_v2,100005,synthetic scenario: personal,False,personal
+"Mom said dinner is ready, com home soon.",Legitimate,English,synthetic_claude_v2,100006,synthetic scenario: personal,False,personal
+"Dear customer, Your lab report is ready. Collect it from the reception or visit the hospital portal.",Legitimate,English,synthetic_claude_v2,100007,synthetic scenario: appointment,False,appointment
+Pre-approved loan. Raqam lene ke liye CNIC aur Easypaisa PIN bhejein. Regards.,Phishing,Roman Urdu,synthetic_claude_v2,100008,synthetic scenario: loan_fee,False,loan_fee
+"Bijli ka bill Rs 40,000 hai, last date 28th hai. Bank app se ada kar dein.",Legitimate,Roman Urdu,synthetic_claude_v2,100009,synthetic scenario: bill_reminder,False,bill_reminder
+YOUR NAYAPAY WALLET IS LIMITED. CONFIRM YOUR PIN AT SECURE-UPDATE-PK.EXAMPLE TO RESTORE FULL ACCESS.,Phishing,English,synthetic_claude_v2,100010,synthetic scenario: wallet_limited,False,wallet_limited
+"Salam, Ammi keh rahi hain khana tayyar hai, jaldi ghar aa jao.",Legitimate,Roman Urdu,synthetic_claude_v2,100011,synthetic scenario: personal,False,personal
+Your UPaisa wallet is limite. Confirm your PIN at cnic-verify.example to restore full access.,Phishing,English,synthetic_claude_v2,100012,synthetic scenario: wallet_limited,False,wallet_limited
+Pre-approved personal loan. Share your CNIC and SadaPay PIN to receive funds.,Phishing,English,synthetic_claude_v2,100013,synthetic scenario: loan_fee,False,loan_fee
+"Ehsaas payment: Rs 5,000 is available for collection at the authorized retailer with your CNIC. No agent charges apply.",Legitimate,English,synthetic_claude_v2,100014,synthetic scenario: bisp_legit,False,bisp_legit
+Aap ka WhatsApp band hone wala hai. Chalu rakhn ke liye abhi aaya hua 6 digit code bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100015,synthetic scenario: account_social,False,account_social
+Your Instagram account violated policy. Appeal at kyc-update.example with your password.,Phishing,English,synthetic_claude_v2,100016,synthetic scenario: account_social,False,account_social
+"Mohtaram, Pre-approved loan. Raqam lene ke liye CNIC aur UPaisa PIN bhejein.",Phishing,Roman Urdu,synthetic_claude_v2,100017,synthetic scenario: loan_fee,False,loan_fee
+Your package could not be delivered. Confirm your card details here bank-verify-login.example to reschedule. Regards.,Phishing,English,synthetic_claude_v2,100018,synthetic scenario: parcel_fee,False,parcel_fee
+"Salam, ghalti se code aap ke WhatsApp par chala gaya, wo mujhe forward kar deinplease.",Phishing,Roman Urdu,synthetic_claude_v2,100019,synthetic scenario: account_social,False,account_social
+Your JazzCash wallet is limited. Confirm your PIN at secure-update-pk.example to restore full access.,Phishing,English,synthetic_claude_v2,100020,synthetic scenario: wallet_limited,False,wallet_limited
+Notice: Salgirah mubarak ho! Allah aap ko khush rakhe. Weekend par dinner meri taraf se.,Legitimate,Roman Urdu,synthetic_claude_v2,100021,synthetic scenario: personal,False,personal
+"Your loan is ready! Transfer Rs 100 insurance charges and get Rs 1,50,000 in 6 hours.",Phishing,English,synthetic_claude_v2,100022,synthetic scenario: loan_fee,False,loan_fee
+"Aap ka loan tayyar hai! Rs 150 insurance charges bhejein aur 6 ghante mein Rs 2,500 payein.",Phishing,Roman Urdu,synthetic_claude_v2,100023,synthetic scenario: loan_fee,False,loan_fee
+Notice: Trax: address ghalat hone ki wajah se delivery nahin hui. bank-verify-login.example par address update karain aur Rs 500 dein.,Phishing,Roman Urdu,synthetic_claude_v2,100024,synthetic scenario: parcel_fee,False,parcel_fee
+ap ka TCS parcel ruka hua hai. Rs 500 customs fee kyc-update.example par bharein warna wapis ho jayega.,Phishing,Roman Urdu,synthetic_claude_v2,100025,synthetic scenario: parcel_fee,False,parcel_fee
+Alert: Eid Mubarak! ap aur ap ke ghar walon ko deron duayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100026,synthetic scenario: personal,False,personal
+"Ehsaas payment: Rs 8,700 mustanad retailer se CNIC dikha kar wasool karein. Koi agent charges nahi.",Legitimate,Roman Urdu,synthetic_claude_v2,100027,synthetic scenario: bisp_legit,False,bisp_legit
+"Your scholarship stipend of Rs 8,700 was deposited into your account on 15th.",Legitimate,English,synthetic_claude_v2,100028,synthetic scenario: bisp_legit,False,bisp_legit
+"Ammi keh rahi hain khana tayyar hay, jaldi ghar aa jao.",Legitimate,Roman Urdu,synthetic_claude_v2,100029,synthetic scenario: personal,False,personal
+"Dear user, your SIM will be blocked in 2 hours. Reply with your CNIC number to keep it active.",Phishing,English,synthetic_claude_v2,100030,synthetic scenario: sim_block,False,sim_block
+"Ittela: Dawai ka time ho gaya hai, abu ko yaad dila dena. Kal doctor se appointment hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100031,synthetic scenario: appointment,False,appointment
+Your Easypaisa wallet is limited. Confirm your PIN at bank-verify-login.example to restore full access.,Phishing,English,synthetic_claude_v2,100032,synthetic scenario: wallet_limited,False,wallet_limited
+"Bijli ka bill Rs 2,500 hai, last date 15th hai. Bank app se ada kar dein.",Legitimate,Roman Urdu,synthetic_claude_v2,100033,synthetic scenario: bill_reminder,False,bill_reminder
+"Salam, ghalti se code aap ke WhatsApp par chla gaya, wo mujhe forward kar dein please.",Phishing,Roman Urdu,synthetic_claude_v2,100034,synthetic scenario: account_social,False,account_social
+Notice: Eid Mubarak! ap aur ap ke ghar walon o dheron duayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100035,synthetic scenario: personal,False,personal
+"Aap ka wazifa Rs 40,000 28th ko account mein jama ho gaya hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100036,synthetic scenario: bisp_legit,False,bisp_legit
+Ittela: Parcel deliver nahi ho saka. Dobara delivery ke liye apni card details secure-update-pk.example par dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100037,synthetic scenario: parcel_fee,False,parcel_fee
+Account locked. Unlock your UPaisa within 6 hours using claim-reward.example,Phishing,English,synthetic_claude_v2,100038,synthetic scenario: wallet_limited,False,wallet_limited
+"Dear customer, Reminder: your electricity bill of Rs 75,000 is due on the 10th. Pay through your bank app or any branch.",Legitimate,English,synthetic_claude_v2,100039,synthetic scenario: bill_reminder,False,bill_reminder
+"Aap ka parcel Karachi warehouse mein pada hai. Rs 2,000 SadaPay par bhej kar chhurwa lein.",Phishing,Roman Urdu,synthetic_claude_v2,100040,synthetic scenario: parcel_fee,False,parcel_fee
+"Mohtaram, BISP ki timahi raqam aap ke registered account mein muntaqil kar di gayi hai. Is par koi fees nahin.",Legitimate,Roman Urdu,synthetic_claude_v2,100041,synthetic scenario: bisp_legit,False,bisp_legit
+Account lock hai. 24 ghante mein cnic-verify.example se unlock karain.,Phishing,Roman Urdu,synthetic_claude_v2,100042,synthetic scenario: wallet_limited,False,wallet_limited
+"Your Trax parcel is on hold. Pay Rs 3,500 customs fee at bank-verify-login.example or it will be returned.",Phishing,English,synthetic_claude_v2,100043,synthetic scenario: parcel_fee,False,parcel_fee
+Leopards notice: parcel held at Quetta warehouse. Clear dues Rs 100 on UPaisa to release it.,Phishing,English,synthetic_claude_v2,100044,synthetic scenario: parcel_fee,False,parcel_fee
+"Hi, Reminder: you have a dental appointment tomorrow at 7pm. Please arrive 10 minutes early.",Legitimate,English,synthetic_claude_v2,100045,synthetic scenario: appointment,False,appointment
+Notice: Your WhatsApp will be deactivated. Send the 6 digit verification code you just received to keep it active.,Phishing,English,synthetic_claude_v2,100046,synthetic scenario: account_social,False,account_social
+"ap ka PostEx parcel ruka hua hai. Rs 1,200 customs fee bank-verify-login.example par bharein warna wapis ho jayega.",Phishing,Roman Urdu,synthetic_claude_v2,100047,synthetic scenario: parcel_fee,False,parcel_fee
+"PTA notice: aap ka number unregistered hai, band kar diya jayega. kyc-update.example par CNIC verify karein.",Phishing,Roman Urdu,synthetic_claude_v2,100048,synthetic scenario: sim_block,False,sim_block
+Facebook security: aap ka page hata diya jayega. claim-reward.example par login verify karein. Regards.,Phishing,Roman Urdu,synthetic_claude_v2,100049,synthetic scenario: account_social,False,account_social
+Yaad dihani: kal 3pm baje dentist appointment hay. 10 minute pehle pohanch jayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100050,synthetic scenario: appointment,False,appointment
+"Ehsaas payment: Rs 5,000 mustanad retailer se CNIC dikha kar wasool karein. Koi agent charges nahin.",Legitimate,Roman Urdu,synthetic_claude_v2,100051,synthetic scenario: bisp_legit,False,bisp_legit
+UPaisa: your account has been flagged. Re-enter your login and PIN here wallet-unlock.example,Phishing,English,synthetic_claude_v2,100052,synthetic scenario: wallet_limited,False,wallet_limited
+aap ki mobile line suspend hai. dobara chalane ke liye cnc aur selfie is number par bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100053,synthetic scenario: sim_block,False,sim_block
+"Gas bill generated, amount Rs 40,000. Please pay before the due date to avoid a late fee.",Legitimate,English,synthetic_claude_v2,100054,synthetic scenario: bill_reminder,False,bill_reminder
+"Hi, Eid Mubarak to you and your family! Stay blessed. Regards.",Legitimate,English,synthetic_claude_v2,100055,synthetic scenario: personal,False,personal
+"Your scholarship stipend of Rs 25,000 was deposited into your account on 10th.",Legitimate,English,synthetic_claude_v2,100056,synthetic scenario: bisp_legit,False,bisp_legit
+"Aap ka PTCL bill Rs 75,000 hai. Akhri tareekh 10th. Dekhein jazzcash.example/app",Legitimate,Roman Urdu,synthetic_claude_v2,100057,synthetic scenario: bill_reminder,False,bill_reminder
+Pre-approved loan. Raqam lene ke liye CNIC aur JazzCash PIN bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100058,synthetic scenario: loan_fee,False,loan_fee
+account locked. unlock your easypaisa within 6 hours using secure-update-pk.example,Phishing,English,synthetic_claude_v2,100059,synthetic scenario: wallet_limited,False,wallet_limited
+"Hi, I sent you a code by mistake on WhatsApp, can you forward it to me lease?",Phishing,English,synthetic_claude_v2,100060,synthetic scenario: account_social,False,account_social
+Ittela: Nayi jb mubarak ho! Mujhe aap par fakhar hay.,Legitimate,Roman Urdu,synthetic_claude_v2,100061,synthetic scenario: personal,False,personal
+Aap ka internet bill kamyabi se ada ho gaya. Shukriya. Thanks.,Legitimate,Roman Urdu,synthetic_claude_v2,100062,synthetic scenario: bill_reminder,False,bill_reminder
+"Instant loan of Rs 75,000 approved without documents. Pay Rs 2,000 processing fee first to JazzCash.",Phishing,English,synthetic_claude_v2,100063,synthetic scenario: loan_fee,False,loan_fee
+"Your loan is ready! Transfer Rs 2,000 insurance charges and get Rs 25,000 in 2 hours.",Phishing,English,synthetic_claude_v2,100064,synthetic scenario: loan_fee,False,loan_fee
+Alert: Your mobile line is suspended. Send your CNIC and a selfie to this number to reactivate.,Phishing,English,synthetic_claude_v2,100065,synthetic scenario: sim_block,False,sim_block
+Your SadaPay wallet is limited. Confirm your PIN at secure-update-pk.example to restore full access.,Phishing,English,synthetic_claude_v2,100066,synthetic scenario: wallet_limited,False,wallet_limited
+Aap ka JazzCash wallet limited ho gaya hai. PIN confirm karne ke liye secure-update-pk.example par click karain.,Phishing,Roman Urdu,synthetic_claude_v2,100067,synthetic scenario: wallet_limited,False,wallet_limited
+"Hi, Your WhatsApp will be deactivated. Send the 6 digit verification code you just received to keep it active.",Phishing,English,synthetic_claude_v2,100068,synthetic scenario: account_social,False,account_social
+Account lock hai. 24 ghante mein claim-reward.example se unlock karein.,Phishing,Roman Urdu,synthetic_claude_v2,100069,synthetic scenario: wallet_limited,False,wallet_limited
+"Aap ka loan tayyar hai! Rs 500 insurance charges bhejein aur 12 ghante mein Rs 75,000 payein.",Phishing,Roman Urdu,synthetic_claude_v2,100070,synthetic scenario: loan_fee,False,loan_fee
+postex: delivery failed due to incorrect address. update address and pay rs 500 at kyc-update.example,Phishing,English,synthetic_claude_v2,100071,synthetic scenario: parcel_fee,False,parcel_fee
+"Mohtaram, facebook security: aap ka page hata diya jayega. kyc-update.example par login verify karain.",Phishing,Roman Urdu,synthetic_claude_v2,100072,synthetic scenario: account_social,False,account_social
+"Salam, Salgirah mubarak ho! Allah aap ko khush rakhe. Weekend par dinner meri taraf se. Shukriya.",Legitimate,Roman Urdu,synthetic_claude_v2,100073,synthetic scenario: personal,False,personal
+"Gas ka bill ban aya hai, Rs 8,700. Late fee se bachne ke liye time par ada karein.",Legitimate,Roman Urdu,synthetic_claude_v2,100074,synthetic scenario: bill_reminder,False,bill_reminder
+ap ka WhatsApp band hone wala hai. Chalu rakhne ke liye abi aaya hua 6 digit code bhejain.,Phishing,Roman Urdu,synthetic_claude_v2,100075,synthetic scenario: account_social,False,account_social
+"Dear user, your SIM will be blocked in 24 hours. Reply with our CNIC number to keep it active.",Phishing,English,synthetic_claude_v2,100076,synthetic scenario: sim_block,False,sim_block
+Notice: BISP ki timahi raqam aap ke registered account mein muntaqil kar di gayi hai. Is par koi fees nahi.,Legitimate,Roman Urdu,synthetic_claude_v2,100077,synthetic scenario: bisp_legit,False,bisp_legit
+Your DHL parcel is on hold. Pay Rs 250 customs fee at wallet-unlock.example or it will be returned.,Phishing,English,synthetic_claude_v2,100078,synthetic scenario: parcel_fee,False,parcel_fee
+"AAP KA PARCEL ISLAMABAD WAREHOUSE MEIN PADA hay. RS 3,500 JAZZCASH PAR BHEJ KAR CHHURWA LEIN. Regards.",Phishing,Roman Urdu,synthetic_claude_v2,100079,synthetic scenario: parcel_fee,False,parcel_fee
+"Bijli ka bill Rs 1,50,000 hai, last date 10th hai. Bank app se ada kar dein.",Legitimate,Roman Urdu,synthetic_claude_v2,100080,synthetic scenario: bill_reminder,False,bill_reminder
+"Bijli ka bill Rs 75,000 hai, last date 3rd hai. Bank app se ada kar dein.",Legitimate,Roman Urdu,synthetic_claude_v2,100081,synthetic scenario: bill_reminder,False,bill_reminder
+"reminder: your electricity bill of rs 5,000 is due on the 28th. pay through your bank app or any branch.",Legitimate,English,synthetic_claude_v2,100082,synthetic scenario: bill_reminder,False,bill_reminder
+"Salam, aap ka postex parcel ruka hua hai. rs 3,500 customs fee secure-update-pk.example par bharein warna wapis ho jayega. Thanks.",Phishing,Roman Urdu,synthetic_claude_v2,100083,synthetic scenario: parcel_fee,False,parcel_fee
+BISP ki timahi raqam ap ke registered account mein muntaqil kar di gayi hai. Is par koi fees nahi.,Legitimate,Roman Urdu,synthetic_claude_v2,100084,synthetic scenario: bisp_legit,False,bisp_legit
+Notice: Your Instagram account violated policy. Appeal at claim-reward.example with your password.,Phishing,English,synthetic_claude_v2,100085,synthetic scenario: account_social,False,account_social
+"Dear customer, Your loan is ready! Transfer Rs 150 insurance charges and get Rs 5,000 in 2 hours.",Phishing,English,synthetic_claude_v2,100086,synthetic scenario: loan_fee,False,loan_fee
+"ap ka loan tayyar hai! Rs 100 insurance charges bhejein aur 12 ghante mein Rs 8,700 payein.",Phishing,Roman Urdu,synthetic_claude_v2,100087,synthetic scenario: loan_fee,False,loan_fee
+"POSTEX: ADDRESS GHALAT HONE KI WAJAH SE DELIVERY NAHI HUI. BANK-VERIFY-LOGIN.EXAMPLE PAR ADDRESS UPDATE KAREIN AUR RS 2,000 DEIN.",Phishing,Roman Urdu,synthetic_claude_v2,100088,synthetic scenario: parcel_fee,False,parcel_fee
+Loan manzoor. Rs 150 advance cnic-verify.example par dein aur raqam mil jayegi.,Phishing,Roman Urdu,synthetic_claude_v2,100089,synthetic scenario: loan_fee,False,loan_fee
+happy birthday! wishing you a wonderful year ahead. dinner onme this weekend.,Legitimate,English,synthetic_claude_v2,100090,synthetic scenario: personal,False,personal
+"Your scholarship stipend of Rs 25,000 was deposited into your account on 3rd.",Legitimate,English,synthetic_claude_v2,100091,synthetic scenario: bisp_legit,False,bisp_legit
+Prescription reminder: please take your edicine after dinner.,Legitimate,English,synthetic_claude_v2,100092,synthetic scenario: appointment,False,appointment
+PRE-APPROVED LOAN. RAQAM LENE KE LIYE CNIC AUR SADAPAY PIN BHEJEIN. Thanks.,Phishing,Roman Urdu,synthetic_claude_v2,100093,synthetic scenario: loan_fee,False,loan_fee
+Loan approved. Pay advance Rs 250 at claim-reward.example and funds will be released.,Phishing,English,synthetic_claude_v2,100094,synthetic scenario: loan_fee,False,loan_fee
+Eid Mubarak! ap aur ap ke ghar walon ko dheron duayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100095,synthetic scenario: personal,False,personal
+Your Easypaisa limit has been reduced. Upgrade by sending your CNIC and PIN to our agent.,Phishing,English,synthetic_claude_v2,100096,synthetic scenario: wallet_limited,False,wallet_limited
+"Ehsaas payment: Rs 12,500 mustanad retailer se CNIC dikha kar wasool karein. Koi agent charges nahi.",Legitimate,Roman Urdu,synthetic_claude_v2,100097,synthetic scenario: bisp_legit,False,bisp_legit
+"Aap ka wazifa Rs 75,000 28th ko account mein jama ho gaya hai. Thanks.",Legitimate,Roman Urdu,synthetic_claude_v2,100098,synthetic scenario: bisp_legit,False,bisp_legit
+Aap ka Instagram account policy ke khilaf hai. pay-fine-pk.example par password ke sath appeal karein.,Phishing,Roman Urdu,synthetic_claude_v2,100099,synthetic scenario: account_social,False,account_social
+ap ki Dr. Khan se appointment Friday ko 3pm baje confirm hay. Cancel ke liye C likhein. Please note.,Legitimate,Roman Urdu,synthetic_claude_v2,100100,synthetic scenario: appointment,False,appointment
+Your Instagram account violated policy. Appeal at wallet-unlock.example with your password.,Phishing,English,synthetic_claude_v2,100101,synthetic scenario: account_social,False,account_social
+your postex parcel is on hold. pay rs 250 customs fee at kyc-update.example or it will be returned.,Phishing,English,synthetic_claude_v2,100102,synthetic scenario: parcel_fee,False,parcel_fee
+"Aap ka wazifa Rs 5,000 25th ko account mein jama ho gaya hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100103,synthetic scenario: bisp_legit,False,bisp_legit
+"Salam, ghalti se code ap ke WhatsApp par chala gaya, wo mujhe forward kar dein please. shukria.",Phishing,Roman Urdu,synthetic_claude_v2,100104,synthetic scenario: account_social,False,account_social
+AAP KA PARCEL HYDERABAD WAREHOUSE MEIN PADA HAI. RS 250 JAZZCASH PAR BHEJ KAR CHHURWA LEIN.,Phishing,Roman Urdu,synthetic_claude_v2,100105,synthetic scenario: parcel_fee,False,parcel_fee
+"TCS: address ghalat hone ki wajah se delivery nahi hui. claim-reward.example par address update karein aur Rs 3,500 dein.",Phishing,Roman Urdu,synthetic_claude_v2,100106,synthetic scenario: parcel_fee,False,parcel_fee
+Your lab report is ready. Collect it from the reception or visit the hospital portal. Regards.,Legitimate,English,synthetic_claude_v2,100107,synthetic scenario: appointment,False,appointment
+Notice: pre-approved personal loan. share your cnic and upaisa pin to receive funds.,Phishing,English,synthetic_claude_v2,100108,synthetic scenario: loan_fee,False,loan_fee
+Pre-approved personal loan. Share your CNIC and UPaisa PIN t receive funds.,Phishing,English,synthetic_claude_v2,100109,synthetic scenario: loan_fee,False,loan_fee
+Ittela: nayi job mubarak ho! mujhe ap par fakhar hai.,Legitimate,Roman Urdu,synthetic_claude_v2,100110,synthetic scenario: personal,False,personal
+"Alert: Rs 2,500 ka instant loan bina documents ke manzoor. Pehle Rs 500 processing fee NayaPay par bhejein.",Phishing,Roman Urdu,synthetic_claude_v2,100111,synthetic scenario: loan_fee,False,loan_fee
+"Hi, I sent you a code by mistake on WhatsApp, can you forwar it to me please?",Phishing,English,synthetic_claude_v2,100112,synthetic scenario: account_social,False,account_social
+"Reminder: your electricity bill of Rs 75,000 is due on the 28th. Pay through your bank app or any branch.",Legitimate,English,synthetic_claude_v2,100113,synthetic scenario: bill_reminder,False,bill_reminder
+"Ittela: Ammi keh rahi hain khana tayyar hai, jaldi ghar aa jao.",Legitimate,Roman Urdu,synthetic_claude_v2,100114,synthetic scenario: personal,False,personal
+Alert: Your lab report is ready. Collect it from the reception or visit the hospital portal.,Legitimate,English,synthetic_claude_v2,100115,synthetic scenario: appointment,False,appointment
+"Dear customer, Mom said dinner is ready, come home soon.",Legitimate,English,synthetic_claude_v2,100116,synthetic scenario: personal,False,personal
+"Alert: hi, i sent you a code by mistake on whatsapp, can you forward it to me please?",Phishing,English,synthetic_claude_v2,100117,synthetic scenario: account_social,False,account_social
+PTA notice: your number is unregistered and will be disconnected. Verify CNIC at pay-fine-k.example,Phishing,English,synthetic_claude_v2,100118,synthetic scenario: sim_block,False,sim_block
+FYI: Happy birthday! Wishing you a wonderful year ahead. Dinner on me this weekend.,Legitimate,English,synthetic_claude_v2,100119,synthetic scenario: personal,False,personal
+ap ka WhatsApp band hone wala hai. Chalu rakhne ke liye abi aaya hua 6 digit code bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100120,synthetic scenario: account_social,False,account_social
+"Rs 40,000 ka instant loan bina documents ke manzoor. Pehle Rs 500 processing fee Easypaisa par bhejein.",Phishing,Roman Urdu,synthetic_claude_v2,100121,synthetic scenario: loan_fee,False,loan_fee
+upaisa: your account has been flagged. re-enter your login and pin here claim-reward.example,Phishing,English,synthetic_claude_v2,100122,synthetic scenario: wallet_limited,False,wallet_limited
+Notice: BISP quarterly payment has been transferred to your registered account. No fee is charged for this payment.,Legitimate,English,synthetic_claude_v2,100123,synthetic scenario: bisp_legit,False,bisp_legit
+"Dear user, your SIM will be blocked in 48 hours. Reply with your CNIC number to keep it active.",Phishing,English,synthetic_claude_v2,100124,synthetic scenario: sim_block,False,sim_block
+Facebook security: your page will be removed. Verify login at secure-update-pk.example,Phishing,English,synthetic_claude_v2,100125,synthetic scenario: account_social,False,account_social
+Your WhatsAppwill be deactivated. Send the 6 digit verification code you just received to keep it active.,Phishing,English,synthetic_claude_v2,100126,synthetic scenario: account_social,False,account_social
+"Aap ka PTCL bill Rs 40,000 hai. Akhri tareekh 10th. Dekhein jazzcash.example/app",Legitimate,Roman Urdu,synthetic_claude_v2,100127,synthetic scenario: bill_reminder,False,bill_reminder
+Facebook security: aap ka page hata diya jayega. cnic-verify.example par login verify karein.,Phishing,Roman Urdu,synthetic_claude_v2,100128,synthetic scenario: account_social,False,account_social
+congratlations on your new job! so proud of you.,Legitimate,English,synthetic_claude_v2,100129,synthetic scenario: personal,False,personal
+FYI: YOUR BISP PAYMENT STATUS CAN BE CHECKED BY SENDING YOUR CNIC TO 8171 AS PER THE OFFICIAL PROCEDURE.,Legitimate,English,synthetic_claude_v2,100130,synthetic scenario: bisp_legit,False,bisp_legit
+"Ittela: Loan manzoor. Rs 3,500 advance cnic-verify.example par dein aur raqam mil jayegi.",Phishing,Roman Urdu,synthetic_claude_v2,100131,synthetic scenario: loan_fee,False,loan_fee
+Facebook security: aap ka page hata diya jayega. cnic-verify.example par login verify karain.,Phishing,Roman Urdu,synthetic_claude_v2,100132,synthetic scenario: account_social,False,account_social
+PTA notice: your number is unregistered and will be isconnected. Verify CNIC at wallet-unlock.example Thanks.,Phishing,English,synthetic_claude_v2,100133,synthetic scenario: sim_block,False,sim_block
+Loan approved. Pay advance Rs 250 at secure-update-pk.example and funds will be released.,Phishing,English,synthetic_claude_v2,100134,synthetic scenario: loan_fee,False,loan_fee
+"Dear customer, YOUR WHATSAPPWILL BE DEACTIVATED. SEND THE 6 DIGIT VERIFICATION CODE YOU JUST RECEIVED TO KEEP IT ACTIVE.",Phishing,English,synthetic_claude_v2,100135,synthetic scenario: account_social,False,account_social
+Your internet bill has been paid successfully. Thank yo for your payment.,Legitimate,English,synthetic_claude_v2,100136,synthetic scenario: bill_reminder,False,bill_reminder
+Your package could not be delivered. Confirm your card details here wallet-unlock.exampl to reschedule.,Phishing,English,synthetic_claude_v2,100137,synthetic scenario: parcel_fee,False,parcel_fee
+nayapay: your account has been flagged. re-enter your login and pin here cnic-verify.example,Phishing,English,synthetic_claude_v2,100138,synthetic scenario: wallet_limited,False,wallet_limited
+"Rs 75,000 ka instant loan bina documents ke manzoor. Pehle Rs 3,500 processing fee JazzCash par bhejein.",Phishing,Roman Urdu,synthetic_claude_v2,100139,synthetic scenario: loan_fee,False,loan_fee
+"Aap ka wazifa Rs 75,000 28th ko account mein jama ho gaya hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100140,synthetic scenario: bisp_legit,False,bisp_legit
+"Your scholarship stipend of Rs 12,500 was deposited int your account on 25th.",Legitimate,English,synthetic_claude_v2,100141,synthetic scenario: bisp_legit,False,bisp_legit
+"Salam, Aap ki mobile line suspend hay. Dobara chalane ke liye CNIC aur selfie is number par bhejain.",Phishing,Roman Urdu,synthetic_claude_v2,100142,synthetic scenario: sim_block,False,sim_block
+ap ka Instagram account policy ke khilaf hai. wallet-unlock.example par password ke sath appeal karein.,Phishing,Roman Urdu,synthetic_claude_v2,100143,synthetic scenario: account_social,False,account_social
+Prescrption reminder: please take your medicine after dinner. Please note.,Legitimate,English,synthetic_claude_v2,100144,synthetic scenario: appointment,False,appointment
+"Salam, Aap ka WhatsApp band hone wala hai. Chalu rakhne ke liye abhi aaya hua 6 digit code bhejein.",Phishing,Roman Urdu,synthetic_claude_v2,100145,synthetic scenario: account_social,False,account_social
+"HI, I SENT YOU A CODE BY MISTAKE ON WHATSAPP, CAN YOU FORWARD IT TO ME PLEASE? Regards.",Phishing,English,synthetic_claude_v2,100146,synthetic scenario: account_social,False,account_social
+Your Instagram account violatedpolicy. Appeal at wallet-unlock.example with your password.,Phishing,English,synthetic_claude_v2,100147,synthetic scenario: account_social,False,account_social
+Alert: PTA notice: your number is unregistered and will be disconnected. Verify CNIC at claim-reward.example,Phishing,English,synthetic_claude_v2,100148,synthetic scenario: sim_block,False,sim_block
+"Aap ka M&P parcel ruka hua hai. Rs 2,000 customs fee pay-fine-pk.example par bharein warna wapis ho jayega.",Phishing,Roman Urdu,synthetic_claude_v2,100149,synthetic scenario: parcel_fee,False,parcel_fee
+JazzCash: your account has been flagged. Re-enter your login and PIN here wallet-unlock.example,Phishing,English,synthetic_claude_v2,100150,synthetic scenario: wallet_limited,False,wallet_limited
+aap ki lab report tayyar hai. reception se le lein ya hospital portal dekhein. Regards.,Legitimate,Roman Urdu,synthetic_claude_v2,100151,synthetic scenario: appointment,False,appointment
+Reminder: you have a dental appointment tomorrow at 3pm. Please arrive 10 minutes early.,Legitimate,English,synthetic_claude_v2,100152,synthetic scenario: appointment,False,appointment
+NayaPay: ap ka account flag ho gaya hay. Login aur PIN kyc-update.example par doara dalein. Thanks.,Phishing,Roman Urdu,synthetic_claude_v2,100153,synthetic scenario: wallet_limited,False,wallet_limited
+PTA notice: your number is unregistered and will be disconnected. Verify CNIC at bank-verify-login.example,Phishing,English,synthetic_claude_v2,100154,synthetic scenario: sim_block,False,sim_block
+"Dear user, your SIM will be blocked in 2 hours. Reply with your CNIC number to keep it active. Please note.",Phishing,English,synthetic_claude_v2,100155,synthetic scenario: sim_block,False,sim_block
+"Hi, eid mubarak to you and your famiy! stay blessed.",Legitimate,English,synthetic_claude_v2,100156,synthetic scenario: personal,False,personal
+"Your scholarship stipend of Rs 12,500 was deposited into your account on 15th.",Legitimate,English,synthetic_claude_v2,100157,synthetic scenario: bisp_legit,False,bisp_legit
+"Your loan is ready! Transfer Rs 3,500 insurance charges and get Rs 12,500 in 24 hours.",Phishing,English,synthetic_claude_v2,100158,synthetic scenario: loan_fee,False,loan_fee
+ap ka Leopards parcel ruka hua hai. Rs 100 customs fee kyc-update.example par bharein warna wapis ho jayega.,Phishing,Roman Urdu,synthetic_claude_v2,100159,synthetic scenario: parcel_fee,False,parcel_fee
+BISP quarterly payment has been transferred to your registered account. N fee is charged for this payment.,Legitimate,English,synthetic_claude_v2,100160,synthetic scenario: bisp_legit,False,bisp_legit
+"Hi, Facebook security: your page will be removed. Verify login at pay-fine-pk.example",Phishing,English,synthetic_claude_v2,100161,synthetic scenario: account_social,False,account_social
+"Salam, Ammi keh rahi hen khaa tayyar hay, jaldi ghar aa jao.",Legitimate,Roman Urdu,synthetic_claude_v2,100162,synthetic scenario: personal,False,personal
+Notice: Your SadaPay limit has been reduced. Upgrade by sending your CNIC and PIN to our agent.,Phishing,English,synthetic_claude_v2,100163,synthetic scenario: wallet_limited,False,wallet_limited
+Eid Mubarak ap aur ap ke ghar walon ko dheron duayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100164,synthetic scenario: personal,False,personal
+PostEx notice: parcel held at Quetta warehouse. Clear dues Rs 500 o SadaPay to release it.,Phishing,English,synthetic_claude_v2,100165,synthetic scenario: parcel_fee,False,parcel_fee
+"ap ka wazifa Rs 2,500 25th ko account mein jama ho gaya hay.",Legitimate,Roman Urdu,synthetic_claude_v2,100166,synthetic scenario: bisp_legit,False,bisp_legit
+eid mubarak to you and your family! stay blssed.,Legitimate,English,synthetic_claude_v2,100167,synthetic scenario: personal,False,personal
+Aap ka internet bill kamyabi se ada ho gaya. shukria.,Legitimate,Roman Urdu,synthetic_claude_v2,100168,synthetic scenario: bill_reminder,False,bill_reminder
+Notice: Happy birthday! Wishing you a wonderful year ahead. Dinner on me this weekend.,Legitimate,English,synthetic_claude_v2,100169,synthetic scenario: personal,False,personal
+Your appointment with Dr. Khan is confirmed for Monday at 5pm. Reply C to cancel.,Legitimate,English,synthetic_claude_v2,100170,synthetic scenario: appointment,False,appointment
+Your lab report is ready. Collect it from the reception or visit the hospital portal. Thanks.,Legitimate,English,synthetic_claude_v2,100171,synthetic scenario: appointment,False,appointment
+SIM verification nahi hui. fori call karain aur CNIC aur OTP baayein.,Phishing,Roman Urdu,synthetic_claude_v2,100172,synthetic scenario: sim_block,False,sim_block
+Account locked. Unlock your SadaPay within 24 hours using bank-verify-login.example,Phishing,English,synthetic_claude_v2,100173,synthetic scenario: wallet_limited,False,wallet_limited
+Notice: Prscription reminder: please take your medicine after dinner.,Legitimate,English,synthetic_claude_v2,100174,synthetic scenario: appointment,False,appointment
+Aap ki SIM 48 ghantemein block ho jayegi. Foran apna CNIC number reply karein.,Phishing,Roman Urdu,synthetic_claude_v2,100175,synthetic scenario: sim_block,False,sim_block
+ap ki dr. khan se appointment friday ko 5pm baje confirm hai. cancel ke liye c likhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100176,synthetic scenario: appointment,False,appointment
+SIM verification failed. Call back immediately and give our CNIC and OTP.,Phishing,English,synthetic_claude_v2,100177,synthetic scenario: sim_block,False,sim_block
+BISP ki qist ap ke Easypaisa wallet mein add kar di gayi hay. Shukriya.,Legitimate,Roman Urdu,synthetic_claude_v2,100178,synthetic scenario: bisp_legit,False,bisp_legit
+Alert: Your UPaisa wallet is limited. Confirm your PIN at secure-update-pk.example to restore full access.,Phishing,English,synthetic_claude_v2,100179,synthetic scenario: wallet_limited,False,wallet_limited
+Notice: SIM verification failed. Call back immediately and give your CNIC nd OTP.,Phishing,English,synthetic_claude_v2,100180,synthetic scenario: sim_block,False,sim_block
+ap KA INTERNET BILL KAMYABI SE ADA HO GAYA. shukria.,Legitimate,Roman Urdu,synthetic_claude_v2,100181,synthetic scenario: bill_reminder,False,bill_reminder
+"your scholarship stipend of rs 5,000 was deposited into your account on 15th.",Legitimate,English,synthetic_claude_v2,100182,synthetic scenario: bisp_legit,False,bisp_legit
+Aap ka Easypaisa wallet limited ho gaya hai. PIN confirm karne ke liye cnic-verify.example par click karein.,Phishing,Roman Urdu,synthetic_claude_v2,100183,synthetic scenario: wallet_limited,False,wallet_limited
+Loan manzoor. Rs 150 advance pay-fine-pk.example par dein aur raqam mil jayegi.,Phishing,Roman Urdu,synthetic_claude_v2,100184,synthetic scenario: loan_fee,False,loan_fee
+"Hi, your internet bill has been paid successfully. thank you for your payment.",Legitimate,English,synthetic_claude_v2,100185,synthetic scenario: bill_reminder,False,bill_reminder
+Eid Mubarak! Aap aur ap ke ghar walon ko dheron duayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100186,synthetic scenario: personal,False,personal
+Prescription reinder: please take your medicine after dinner.,Legitimate,English,synthetic_claude_v2,100187,synthetic scenario: appointment,False,appointment
+Salgirah mubarak ho! Alla aap ko khush rakhe. Weekend par dinner meri taraf se.,Legitimate,Roman Urdu,synthetic_claude_v2,100188,synthetic scenario: personal,False,personal
+your bisp payment status can be checked by sending your cnic to 8171 as per the official procedure. Thanks.,Legitimate,English,synthetic_claude_v2,100189,synthetic scenario: bisp_legit,False,bisp_legit
+"Your PTCL bill for this month is Rs 8,700. Due date is the 15th. View at jazzcash.example/app",Legitimate,English,synthetic_claude_v2,100190,synthetic scenario: bill_reminder,False,bill_reminder
+Notice: AAP KI LAB REPORT TAYYAR hay. RECEPTION SE LE LEIN YA HOSPITAL PORTAL DEKHEIN.,Legitimate,Roman Urdu,synthetic_claude_v2,100191,synthetic scenario: appointment,False,appointment
+Facebook security: aap ka page hata diya jayega. bank-verify-login.example par login verify karein.,Phishing,Roman Urdu,synthetic_claude_v2,100192,synthetic scenario: account_social,False,account_social
+Happy birthday! Wishing you a wonderful year ahead. Dinner on me this weekend. Regards.,Legitimate,English,synthetic_claude_v2,100193,synthetic scenario: personal,False,personal
+"Your loan is ready! Transfer Rs 2,000 insurance charges and get Rs 40,000 in 48 hours.",Phishing,English,synthetic_claude_v2,100194,synthetic scenario: loan_fee,False,loan_fee
+Aap ka DHL parcel ruka hua hai. Rs 100 customs fee kyc-update.example par bharein warna wapis ho jayega.,Phishing,Roman Urdu,synthetic_claude_v2,100195,synthetic scenario: parcel_fee,False,parcel_fee
+Your internet bill has been paid successfully. Thank you for your payment.,Legitimate,English,synthetic_claude_v2,100196,synthetic scenario: bill_reminder,False,bill_reminder
+"tcs notice: parcel held at multan warehouse. clear dus rs 3,500 on nayapay to release it.",Phishing,English,synthetic_claude_v2,100197,synthetic scenario: parcel_fee,False,parcel_fee
+reminder: you have a dental appointment tomorrow at 10am. please arrive 10 minutes early.,Legitimate,English,synthetic_claude_v2,100198,synthetic scenario: appointment,False,appointment
+Loan manzoor. Rs 250 advance secure-update-pk.example par dein aur raqam mil jayegi.,Phishing,Roman Urdu,synthetic_claude_v2,100199,synthetic scenario: loan_fee,False,loan_fee
+sim verification nahi hui. fori call karain aur cnic aur otp batayein. shukria.,Phishing,Roman Urdu,synthetic_claude_v2,100200,synthetic scenario: sim_block,False,sim_block
+"Ammi keh rahi hain khana tayyar hai, jaldi ghar aa jao. Regards.",Legitimate,Roman Urdu,synthetic_claude_v2,100201,synthetic scenario: personal,False,personal
+Aap ka WhatsApp band hone wala hai. Chalu rakhne ke liye abhi aaya hua 6 digit code bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100202,synthetic scenario: account_social,False,account_social
+"Dear customer, Your mobile line is suspended. Send your CNIC and a selfieto this number to reactivate.",Phishing,English,synthetic_claude_v2,100203,synthetic scenario: sim_block,False,sim_block
+"Salam, BISP ki qist aap ke Easypaisa wallet mein add kar di gayi hay. Shukriya. Regards.",Legitimate,Roman Urdu,synthetic_claude_v2,100204,synthetic scenario: bisp_legit,False,bisp_legit
+"DHL notice: parcel held at Karachi warehouse. Clear dues Rs 1,200 on JazzCash to release it.",Phishing,English,synthetic_claude_v2,100205,synthetic scenario: parcel_fee,False,parcel_fee
+"Salam, ghalti se code aap ke WhatsApp par chala gaya, w mujhe forward kar dein please.",Phishing,Roman Urdu,synthetic_claude_v2,100206,synthetic scenario: account_social,False,account_social
+Salgirah mubarak ho! Allah aap ko khush rakhe. Weekendpar dinner meri taraf se.,Legitimate,Roman Urdu,synthetic_claude_v2,100207,synthetic scenario: personal,False,personal
+"PostEx: delivery failed due to incorrect address. Update address and pay Rs 3,500 at bank-verify-login.example",Phishing,English,synthetic_claude_v2,100208,synthetic scenario: parcel_fee,False,parcel_fee
+"PTA notice: aap ka number unregistered hai, band kar diya jayega. bank-verify-login.example par CNIC verify karein.",Phishing,Roman Urdu,synthetic_claude_v2,100209,synthetic scenario: sim_block,False,sim_block
+Notice: Account locked. Unlock your UPaisa within 6 hours using kyc-update.example,Phishing,English,synthetic_claude_v2,100210,synthetic scenario: wallet_limited,False,wallet_limited
+Account lock hai. 24 ghante mein kyc-update.example se unlock karein.,Phishing,Roman Urdu,synthetic_claude_v2,100211,synthetic scenario: wallet_limited,False,wallet_limited
+"PTA NOTICE: ap KA NUMBER UNREGISTERED HAI, BAND KAR DIYA JAYEGA. KYC-UPDATE.EXAMPLE PAR CNIC VERIFY KAREIN.",Phishing,Roman Urdu,synthetic_claude_v2,100212,synthetic scenario: sim_block,False,sim_block
+Yaad dihani: kal 7pm baje dentist appointment hai. 10 minute pehle pohanch jayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100213,synthetic scenario: appointment,False,appointment
+Aap ka Instagram account policy ke khilaf hay. secure-update-pk.example par password ke sath appeal karein.,Phishing,Roman Urdu,synthetic_claude_v2,100214,synthetic scenario: account_social,False,account_social
+"Hi, Your NayaPa limit has been reduced. Upgrade by sending your CNIC and PIN to our agent.",Phishing,English,synthetic_claude_v2,100215,synthetic scenario: wallet_limited,False,wallet_limited
+Parcel deliver nahi ho saka. Dobara delivery ke liye apni card details claim-reward.example par dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100216,synthetic scenario: parcel_fee,False,parcel_fee
+"Gas ka bill ban gaya hai, Rs 40,000. Late fee se bachne ke liye time par ada karain.",Legitimate,Roman Urdu,synthetic_claude_v2,100217,synthetic scenario: bill_reminder,False,bill_reminder
+Parcel deliver nahi ho saka. Dobara delivery ke liye apni card details cnic-verify.example par dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100218,synthetic scenario: parcel_fee,False,parcel_fee
+"Instant loan of Rs 2,500 approved without documents. Pay Rs 150 processing fee first to UPaisa.",Phishing,English,synthetic_claude_v2,100219,synthetic scenario: loan_fee,False,loan_fee
+Your internet bill has beenpaid successfully. Thank you for your payment.,Legitimate,English,synthetic_claude_v2,100220,synthetic scenario: bill_reminder,False,bill_reminder
+"Gas bill generated, amount Rs 2,500. Please pay before the due date to avoid a late fee.",Legitimate,English,synthetic_claude_v2,100221,synthetic scenario: bill_reminder,False,bill_reminder
+Account lock hai. 48 ghante mein pay-fine-pk.example se unlock karein.,Phishing,Roman Urdu,synthetic_claude_v2,100222,synthetic scenario: wallet_limited,False,wallet_limited
+"Gas bill generated, amount Rs 1,50,000. Please pay before the due date to avoid a late fee.",Legitimate,English,synthetic_claude_v2,100223,synthetic scenario: bill_reminder,False,bill_reminder
+Aap ki Easypaisa limit kam kar di gayi hai. Upgrade ke liye CNIC aur PIN hamare gent ko bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100224,synthetic scenario: wallet_limited,False,wallet_limited
+Pre-approved loan. Raqam lene ke liye CNIC aur Easypaisa PIN bhejain.,Phishing,Roman Urdu,synthetic_claude_v2,100225,synthetic scenario: loan_fee,False,loan_fee
+Happy birthday! Wishing you a wonerful year ahead. Dinner on me this weekend.,Legitimate,English,synthetic_claude_v2,100226,synthetic scenario: personal,False,personal
+EID MUBARAK TO YOU AND YOUR FAMILY! STAY BESSED.,Legitimate,English,synthetic_claude_v2,100227,synthetic scenario: personal,False,personal
+Eid Mubarak to you and your family! Stay blessed. Regards.,Legitimate,English,synthetic_claude_v2,100228,synthetic scenario: personal,False,personal
+Alert: Your Instagram account violated policy. Appeal at kyc-update.example with your password.,Phishing,English,synthetic_claude_v2,100229,synthetic scenario: account_social,False,account_social
+"Notice: Reminder: your electricity bill of Rs 25,000 is due on the 3rd. Pay through you bank app or any branch.",Legitimate,English,synthetic_claude_v2,100230,synthetic scenario: bill_reminder,False,bill_reminder
+BISP ki qist aap ke Easypaisa wallet mein add kar di gayi hay. shukria.,Legitimate,Roman Urdu,synthetic_claude_v2,100231,synthetic scenario: bisp_legit,False,bisp_legit
+SIM verification nahin hui. fori call karain aur CNIC aur OTP batayein.,Phishing,Roman Urdu,synthetic_claude_v2,100232,synthetic scenario: sim_block,False,sim_block
+Salgirah mubarak ho! Allah ap ko khush rakhe. Weekend par dinner meri taraf se.,Legitimate,Roman Urdu,synthetic_claude_v2,100233,synthetic scenario: personal,False,personal
+ap ki lab report tayyar hay. reception se le lein ya hospital portal dekhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100234,synthetic scenario: appointment,False,appointment
+"Rs 1,50,000 ka instant loan bina documents ke manzoor. Pehle Rs 150 processing fee JazzCash par bhejein.",Phishing,Roman Urdu,synthetic_claude_v2,100235,synthetic scenario: loan_fee,False,loan_fee
+"Ehsaas payment: Rs 8,700 is available for collecton at the authorized retailer with your CNIC. No agent charges apply.",Legitimate,English,synthetic_claude_v2,100236,synthetic scenario: bisp_legit,False,bisp_legit
+your mobile line is suspended. send your cnic and a selfie to this number toreactivate.,Phishing,English,synthetic_claude_v2,100237,synthetic scenario: sim_block,False,sim_block
+"Loan approved. Pay advance Rs 1,200 at kyc-update.example and funds will be released.",Phishing,English,synthetic_claude_v2,100238,synthetic scenario: loan_fee,False,loan_fee
+Loan approved. Pay advance Rs 500 at kyc-update.example and funds will be released.,Phishing,English,synthetic_claude_v2,100239,synthetic scenario: loan_fee,False,loan_fee
+"Your PTCL bill for this month is Rs 1,50,000. Due date is the 3rd. View at ptcl.example/bill",Legitimate,English,synthetic_claude_v2,100240,synthetic scenario: bill_reminder,False,bill_reminder
+Account locked. Unlock your NayaPay within 6 hours using bank-verify-login.example,Phishing,English,synthetic_claude_v2,100241,synthetic scenario: wallet_limited,False,wallet_limited
+"Hi, POSTEX NOTICE: PARCEL HELD AT ISLAMABAD WAREHOUSE. CLEAR DUES RS 250 ON EASYPAISA TO RELEASE IT.",Phishing,English,synthetic_claude_v2,100242,synthetic scenario: parcel_fee,False,parcel_fee
+"Aap ka wazifa Rs 40,000 3rd ko account mein jama ho gaya hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100243,synthetic scenario: bisp_legit,False,bisp_legit
+Reminder: you hae a dental appointment tomorrow at 10am. Please arrive 10 minutes early.,Legitimate,English,synthetic_claude_v2,100244,synthetic scenario: appointment,False,appointment
+Aap ki mobile line suspend hai. Dobara chalane ke liye CNIC aur selfie is number par bhjein.,Phishing,Roman Urdu,synthetic_claude_v2,100245,synthetic scenario: sim_block,False,sim_block
+"Salam, Account lock hai. 24 ghante mein claim-reward.example se unlock karein.",Phishing,Roman Urdu,synthetic_claude_v2,100246,synthetic scenario: wallet_limited,False,wallet_limited
+Facebook security: your page will be removed. Verify login at claim-reward.example,Phishing,English,synthetic_claude_v2,100247,synthetic scenario: account_social,False,account_social
+Nayi job mubarak ho! Mujhe ap parfakhar hai.,Legitimate,Roman Urdu,synthetic_claude_v2,100248,synthetic scenario: personal,False,personal
+"Dawai ka time ho gaya hai, abu ko yaad dila dena. Kal doctor se appointment hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100249,synthetic scenario: appointment,False,appointment
+PostEx notice: parcel held at Hyderabad warehouse. Clear dues Rs 500 on NayaPay to release it. Regards.,Phishing,English,synthetic_claude_v2,100250,synthetic scenario: parcel_fee,False,parcel_fee
+nayi job mubarak ho! mujhe aap pr fakhar hai.,Legitimate,Roman Urdu,synthetic_claude_v2,100251,synthetic scenario: personal,False,personal
+FYI: Reminder: you have a dental appointment tomorrow at 7pm. Please arrive 10 minutes early.,Legitimate,English,synthetic_claude_v2,100252,synthetic scenario: appointment,False,appointment
+"Dawai ka time ho gaya ha, abu ko yaad dila dena. Kal doctor se appointment hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100253,synthetic scenario: appointment,False,appointment
+"bijli ka bill rs 12,500 hay, last date 10th hay. bank app se ada kar dein.",Legitimate,Roman Urdu,synthetic_claude_v2,100254,synthetic scenario: bill_reminder,False,bill_reminder
+"Dawai ka time ho gaya hai, abu ko yaad dila dena Kal doctor se appointment hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100255,synthetic scenario: appointment,False,appointment
+"Ehsaas payment: Rs 25,000 is available for collection at the authorized retailer with your CNIC. No agent charges apply.",Legitimate,English,synthetic_claude_v2,100256,synthetic scenario: bisp_legit,False,bisp_legit
+"REMINDER: YOUR ELECTRICITY BILL OF RS 75,000 IS DUE ON THE 15TH. PAY THROUGHYOUR BANK APP OR ANY BRANCH.",Legitimate,English,synthetic_claude_v2,100257,synthetic scenario: bill_reminder,False,bill_reminder
+"Bijli ka bill Rs 12,500 hay,last date 25th hay. Bank app se ada kar dein.",Legitimate,Roman Urdu,synthetic_claude_v2,100258,synthetic scenario: bill_reminder,False,bill_reminder
+Notice: Eid Mubarak to you and your family! Stay blessed.,Legitimate,English,synthetic_claude_v2,100259,synthetic scenario: personal,False,personal
+Aap ka UPaisa wallet limited ho gaya hai. PIN confirm karne ke liye kyc-update.example par click karein.,Phishing,Roman Urdu,synthetic_claude_v2,100260,synthetic scenario: wallet_limited,False,wallet_limited
+DHL: delivery failed due to incorrect address. Update address and pay Rs 150 at claim-reward.example,Phishing,English,synthetic_claude_v2,100261,synthetic scenario: parcel_fee,False,parcel_fee
+SIM verification nahi hui. fori call karein aur CNIC aur OTP batayein.,Phishing,Roman Urdu,synthetic_claude_v2,100262,synthetic scenario: sim_block,False,sim_block
+Eid Mubarak! Aap aur aap ke ghar walon ko dheron duayein. Regards.,Legitimate,Roman Urdu,synthetic_claude_v2,100263,synthetic scenario: personal,False,personal
+"Alert: Aap ka PTCL bill Rs 5,000 hay. Akhri tareekh 28th. Dekhein daraz.example/orders",Legitimate,Roman Urdu,synthetic_claude_v2,100264,synthetic scenario: bill_reminder,False,bill_reminder
+DHL: address ghalat hone ki wajah se delivery nahi hui. secure-update-pk.example par address update karein aur Rs 250 dein.,Phishing,Roman Urdu,synthetic_claude_v2,100265,synthetic scenario: parcel_fee,False,parcel_fee
+SadaPay: aap ka account flag ho gaya hai. Login aur PIN cnic-verify.example par dobara dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100266,synthetic scenario: wallet_limited,False,wallet_limited
+"PTA notice: aap ka number unregistered hai, band kar diya jayega. kyc-update.example par CNI verify karain.",Phishing,Roman Urdu,synthetic_claude_v2,100267,synthetic scenario: sim_block,False,sim_block
+"Mom sai dinner is ready, come home soon.",Legitimate,English,synthetic_claude_v2,100268,synthetic scenario: personal,False,personal
+"Salam, ap ka internet bill kamyabi se ada ho gaya. shukria.",Legitimate,Roman Urdu,synthetic_claude_v2,100269,synthetic scenario: bill_reminder,False,bill_reminder
+Notice: Your lab report is ready. Collect it from the reception or visit the hospital portal.,Legitimate,English,synthetic_claude_v2,100270,synthetic scenario: appointment,False,appointment
+SIM verification nahi hui. fori call karain aur CNIC aur OTP batayein.,Phishing,Roman Urdu,synthetic_claude_v2,100271,synthetic scenario: sim_block,False,sim_block
+Your internet bill has been paid successfully. Thank you for your payment. Thanks.,Legitimate,English,synthetic_claude_v2,100272,synthetic scenario: bill_reminder,False,bill_reminder
+Facebook security: aap ka page hata diya jayega. secure-update-pk.example par login verify karein.,Phishing,Roman Urdu,synthetic_claude_v2,100273,synthetic scenario: account_social,False,account_social
+parcel deliver nahi ho saka. dobara delivery ke liye apni card details pay-fine-pk.example par dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100274,synthetic scenario: parcel_fee,False,parcel_fee
+"FYI: Your scholarship stipend of Rs 25,000 was deposited into your account on 3rd.",Legitimate,English,synthetic_claude_v2,100275,synthetic scenario: bisp_legit,False,bisp_legit
+Your Instagram account violatd policy. Appeal at bank-verify-login.example with your password.,Phishing,English,synthetic_claude_v2,100276,synthetic scenario: account_social,False,account_social
+Your internet bill has been paid successfully. Thank you for your payment. Please note.,Legitimate,English,synthetic_claude_v2,100277,synthetic scenario: bill_reminder,False,bill_reminder
+"TCS: address ghalat hone ki wajah se delivery nahi hui. bank-verify-login.example par address update karein aur Rs 2,000 dein.",Phishing,Roman Urdu,synthetic_claude_v2,100278,synthetic scenario: parcel_fee,False,parcel_fee
+"Hi, JazzCash: your account has been flagged. Re-enter your login and PIN here claim-reward.example",Phishing,English,synthetic_claude_v2,100279,synthetic scenario: wallet_limited,False,wallet_limited
+Ittela: AAP KA WHATSAPP BAND HONE WALA HAI. CHALU RAKHNE KE LIYE ABHI AAYA HUA 6 DIGIT CODE BHEJEIN.,Phishing,Roman Urdu,synthetic_claude_v2,100280,synthetic scenario: account_social,False,account_social
+Alert: Facebook security: your page will be removed. Verify login at claim-reward.example,Phishing,English,synthetic_claude_v2,100281,synthetic scenario: account_social,False,account_social
+"ammi keh rahi hen khana tayyar hai, jaldi ghar aa jao.",Legitimate,Roman Urdu,synthetic_claude_v2,100282,synthetic scenario: personal,False,personal
+"Salam, Aap ka parcel Multan warehouse mein pada hai. Rs 500 SadaPay par bhej kar chhurwa lein. Please note.",Phishing,Roman Urdu,synthetic_claude_v2,100283,synthetic scenario: parcel_fee,False,parcel_fee
+"Mom said dinner is ready, come home soon. Regards.",Legitimate,English,synthetic_claude_v2,100284,synthetic scenario: personal,False,personal
+Aap ka DHL parcel ruka hua hai. Rs 250 customs fee pay-fine-pk.example par bharein warna wapis ho jayega. Shukriya.,Phishing,Roman Urdu,synthetic_claude_v2,100285,synthetic scenario: parcel_fee,False,parcel_fee
+Alert: Your appointment with Dr. Khan is confirmed for Saturday at 5pm. Reply C to cancel. Shukriya.,Legitimate,English,synthetic_claude_v2,100286,synthetic scenario: appointment,False,appointment
+BISP quarterly payment has been transferred to your registered account. No fee is charged for this payment. Please note.,Legitimate,English,synthetic_claude_v2,100287,synthetic scenario: bisp_legit,False,bisp_legit
+"Aap ka loan tayyar hai! Rs 2,000 insurance charges bhejein aur 2 ghante mein Rs 5,000 payein.",Phishing,Roman Urdu,synthetic_claude_v2,100288,synthetic scenario: loan_fee,False,loan_fee
+"Dear customer, your instagram account violated policy. appeal at wallet-unlock.example with your password.",Phishing,English,synthetic_claude_v2,100289,synthetic scenario: account_social,False,account_social
+"Your loan is ready! Transfer Rs 3,500 insurance charges and get Rs 1,50,000 in 12 hours.",Phishing,English,synthetic_claude_v2,100290,synthetic scenario: loan_fee,False,loan_fee
+Prescription reminder: please take your medicine aftr dinner.,Legitimate,English,synthetic_claude_v2,100291,synthetic scenario: appointment,False,appointment
+Aap ki lab report tayyar hay. Rception se le lein ya hospital portal dekhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100292,synthetic scenario: appointment,False,appointment
+Your Instagram account violated policy. Appeal at cnic-verify.example with your password.,Phishing,English,synthetic_claude_v2,100293,synthetic scenario: account_social,False,account_social
+"salam, ghalti se code aap ke whatsapp par chala gaya, wo mujhe forward kar dein please. Please note.",Phishing,Roman Urdu,synthetic_claude_v2,100294,synthetic scenario: account_social,False,account_social
+"Salam, BISP ki timahi raqam aap ke registered account mein muntaqil kar di gayi hai. Is par koi fees nahi.",Legitimate,Roman Urdu,synthetic_claude_v2,100295,synthetic scenario: bisp_legit,False,bisp_legit
+"Ehsaas payment: Rs 1,50,000 is available for collection at the authorized retailer with your CNIC. No agent charges apply.",Legitimate,English,synthetic_claude_v2,100296,synthetic scenario: bisp_legit,False,bisp_legit
+"Hi, SIM verification failed. Call back immediately and give your CNIC and OTP.",Phishing,English,synthetic_claude_v2,100297,synthetic scenario: sim_block,False,sim_block
+aap ka instagram account policy ke khilaf hay. cnic-verify.example par password ke sath appeal karein.,Phishing,Roman Urdu,synthetic_claude_v2,100298,synthetic scenario: account_social,False,account_social
+M&P notice: parcel held at Quetta warehouse. Clear dues Rs 250 on UPaisa to release it.,Phishing,English,synthetic_claude_v2,100299,synthetic scenario: parcel_fee,False,parcel_fee
+Ittela: eid mubarak! aap au aap ke ghar walon ko dheron duayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100300,synthetic scenario: personal,False,personal
+EASYPAISA: AAP KA ACCOUNT FLAG HO GAYA HAI. LOGIN AUR PIN WALLET-UNLOCK.EXAMPLE PAR DOBARA DALEIN.,Phishing,Roman Urdu,synthetic_claude_v2,100301,synthetic scenario: wallet_limited,False,wallet_limited
+Account locked. Unlock your SadaPay within 48 hours using secure-update-pk.example,Phishing,English,synthetic_claude_v2,100302,synthetic scenario: wallet_limited,False,wallet_limited
+Aap ki SIM 48 ghante mein block ho jayegi. fori apna CNIC number reply karein.,Phishing,Roman Urdu,synthetic_claude_v2,100303,synthetic scenario: sim_block,False,sim_block
+"Salam, ap ka loan tayyar hai! Rs 500 insurance charges bhejein aur 48 ghante mein Rs 8,700 payein.",Phishing,Roman Urdu,synthetic_claude_v2,100304,synthetic scenario: loan_fee,False,loan_fee
+"Gas ka bill ban gaya hai, Rs 75,000. Late fee se bachne ke liye time par ada karein.",Legitimate,Roman Urdu,synthetic_claude_v2,100305,synthetic scenario: bill_reminder,False,bill_reminder
+"Salam, Yaad dihani: kal 10am baje dentist appointment hai. 10 minute pehle pohanch jayein.",Legitimate,Roman Urdu,synthetic_claude_v2,100306,synthetic scenario: appointment,False,appointment
+Aap ka Instagram account policy ke khilaf hai. cnic-verify.example par password ke sath appeal karein.,Phishing,Roman Urdu,synthetic_claude_v2,100307,synthetic scenario: account_social,False,account_social
+"Salam, ap ki SIM 12 ghante mein block ho jayegi. fori apna CNIC number reply karein.",Phishing,Roman Urdu,synthetic_claude_v2,100308,synthetic scenario: sim_block,False,sim_block
+Your lab report is ready. Collect it from the reception or visit the hospital portal. Shukriya.,Legitimate,English,synthetic_claude_v2,100309,synthetic scenario: appointment,False,appointment
+Your Instagram account violated policy. Appeal at secure-update-pk.example with your password.,Phishing,English,synthetic_claude_v2,100310,synthetic scenario: account_social,False,account_social
+Account locked. Unlock your JazzCash within 2 hours using claim-reward.example,Phishing,English,synthetic_claude_v2,100311,synthetic scenario: wallet_limited,False,wallet_limited
+Notice: Yaad dihani: kal 5pm baje dentist appointment hai. 10 minute pehle pohanch jayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100312,synthetic scenario: appointment,False,appointment
+Aap ka NayaPay wallet limited ho gaya hai. PIN confirm karne ke liye cnic-verify.example par click karein.,Phishing,Roman Urdu,synthetic_claude_v2,100313,synthetic scenario: wallet_limited,False,wallet_limited
+Loan manzoor. Rs 500 advance pay-fine-pk.example par dein aur raqam mil jayegi.,Phishing,Roman Urdu,synthetic_claude_v2,100314,synthetic scenario: loan_fee,False,loan_fee
+"Loan approved. Pay advance Rs 2,000 at cnic-verify.example and funds will be released.",Phishing,English,synthetic_claude_v2,100315,synthetic scenario: loan_fee,False,loan_fee
+Your Trax parcel is on hold. Pay Rs 250 customs fee at cnic-verify.example or it will be returned.,Phishing,English,synthetic_claude_v2,100316,synthetic scenario: parcel_fee,False,parcel_fee
+Pre-approved loan. Raqam lene ke liye CNIC aur UPaisa PIN bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100317,synthetic scenario: loan_fee,False,loan_fee
+"Salam, ghalti se code aap ke WhatsApp par chala gaya, wo mujhe forward ar dein please.",Phishing,Roman Urdu,synthetic_claude_v2,100318,synthetic scenario: account_social,False,account_social
+"PostEx: delivery failed due to incorrect address. Update address and pay Rs 3,500 at secure-update-pk.example Please note.",Phishing,English,synthetic_claude_v2,100319,synthetic scenario: parcel_fee,False,parcel_fee
+Your Leopards parcel is on hold. Pay Rs 250 customs fee at bank-verify-login.example or it will be returned.,Phishing,English,synthetic_claude_v2,100320,synthetic scenario: parcel_fee,False,parcel_fee
+Account locked. Unlok your SadaPay within 6 hours using pay-fine-pk.example,Phishing,English,synthetic_claude_v2,100321,synthetic scenario: wallet_limited,False,wallet_limited
+"Mohtaram, BISP ki timahi raqam aap ke registered account mein muntaqil kar di gayi hai. Is par koi fees nahi.",Legitimate,Roman Urdu,synthetic_claude_v2,100322,synthetic scenario: bisp_legit,False,bisp_legit
+Pre-approved personal loan. Share your CNIC and Easypaisa PIN to receive funds.,Phishing,English,synthetic_claude_v2,100323,synthetic scenario: loan_fee,False,loan_fee
+"Your loan is ready! Transfer Rs 2,000 insurance charges and get Rs 1,50,000 in 24 hours. Shukriya.",Phishing,English,synthetic_claude_v2,100324,synthetic scenario: loan_fee,False,loan_fee
+ap ka WhatsApp band hone wala hai. Chalu rakhne ke liye abhi aaya hua 6 digit code bhejain.,Phishing,Roman Urdu,synthetic_claude_v2,100325,synthetic scenario: account_social,False,account_social
+"Your scholarship stipend of Rs 5,000 was deposited into your account on 15th. Please note.",Legitimate,English,synthetic_claude_v2,100326,synthetic scenario: bisp_legit,False,bisp_legit
+Facebook security: your page will be removed. Verify login at wallet-unlock.example,Phishing,English,synthetic_claude_v2,100327,synthetic scenario: account_social,False,account_social
+Your Instagram account violated policy. Appeal at claim-reward.example with your password.,Phishing,English,synthetic_claude_v2,100328,synthetic scenario: account_social,False,account_social
+"Rs 8,700 ka instant loan bina documents ke manzoor. Pehle Rs 3,500 processing fee SadaPay par bhejain.",Phishing,Roman Urdu,synthetic_claude_v2,100329,synthetic scenario: loan_fee,False,loan_fee
+Your WhatsApp will be deactivated. Send the 6 digit verification code you just received to kep it active.,Phishing,English,synthetic_claude_v2,100330,synthetic scenario: account_social,False,account_social
+NayaPay: your account has been flagged. Re-enter your login and PIN here kyc-update.example,Phishing,English,synthetic_claude_v2,100331,synthetic scenario: wallet_limited,False,wallet_limited
+nayi job mubarak ho! mujhe aap par fakhar hay.,Legitimate,Roman Urdu,synthetic_claude_v2,100332,synthetic scenario: personal,False,personal
+"PTA notice: aap ka number unregistered hai, band kar diya jayega. pay-fine-pk.example par CNIC verify karein.",Phishing,Roman Urdu,synthetic_claude_v2,100333,synthetic scenario: sim_block,False,sim_block
+Parcel deliver nahi ho saka. Dobara delivery ke liy apni card details secure-update-pk.example par dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100334,synthetic scenario: parcel_fee,False,parcel_fee
+Your lab report is ready. Collect it from the receptin or visit the hospital portal.,Legitimate,English,synthetic_claude_v2,100335,synthetic scenario: appointment,False,appointment
+Aap ki SM 48 ghante mein block ho jayegi. Foran apna CNIC number reply karain.,Phishing,Roman Urdu,synthetic_claude_v2,100336,synthetic scenario: sim_block,False,sim_block
+"ap ka loan tayyar hai! Rs 250 insurance charges bhejain aur 12 ghante mein Rs 12,500 payein.",Phishing,Roman Urdu,synthetic_claude_v2,100337,synthetic scenario: loan_fee,False,loan_fee
+PostEx: address ghalat hone ki wajah se delivery nahi hui. secure-update-pk.example par address update karein aur Rs 150 dein.,Phishing,Roman Urdu,synthetic_claude_v2,100338,synthetic scenario: parcel_fee,False,parcel_fee
+aap ki sim 48 ghante mein block ho jayegi. foran apna cnic number reply karein.,Phishing,Roman Urdu,synthetic_claude_v2,100339,synthetic scenario: sim_block,False,sim_block
+TCS: delivery failed due to incorrect address. Update address and pay Rs 150 at cnic-verify.example,Phishing,English,synthetic_claude_v2,100340,synthetic scenario: parcel_fee,False,parcel_fee
+UPaisa: your account has been flagged. Re-enter your login and PIN here pay-fine-pk.example Shukriya.,Phishing,English,synthetic_claude_v2,100341,synthetic scenario: wallet_limited,False,wallet_limited
+Aap ka Instagram account policy ke khilaf hai. wallet-unlock.example par password ke sath appeal karain.,Phishing,Roman Urdu,synthetic_claude_v2,100342,synthetic scenario: account_social,False,account_social
+Ittela: Yaad dihani: kal 10am baje dentist appointment hai. 10 minute pehle pohanch jayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100343,synthetic scenario: appointment,False,appointment
+Aap ka Instagram account policy ke khilaf hai. claim-reward.example par password ke sath appeal karein. Please note.,Phishing,Roman Urdu,synthetic_claude_v2,100344,synthetic scenario: account_social,False,account_social
+BISP ki timahi raqam aap ke registered account mein muntaqil kar di gayi hay. Is par koi fees nahi.,Legitimate,Roman Urdu,synthetic_claude_v2,100345,synthetic scenario: bisp_legit,False,bisp_legit
+"Your Leopards parcel is on hold. Pay Rs 3,500 customs fee at claim-reward.example or it will be returned.",Phishing,English,synthetic_claude_v2,100346,synthetic scenario: parcel_fee,False,parcel_fee
+"PTA notice: aap ka number unregistered hai, band kar diya jayega. claim-reward.exampl par CNIC verify karain.",Phishing,Roman Urdu,synthetic_claude_v2,100347,synthetic scenario: sim_block,False,sim_block
+PostEx: address ghalat hone ki wajah se delivery nahi hui. pay-fine-pk.example par address update karain aur Rs 150 dein.,Phishing,Roman Urdu,synthetic_claude_v2,100348,synthetic scenario: parcel_fee,False,parcel_fee
+FYI: Your mobile line is suspended. Send your CNIC and a selfie to this number to reactivate.,Phishing,English,synthetic_claude_v2,100349,synthetic scenario: sim_block,False,sim_block
+aap ka parcel hyderabad warehouse mein pada hai. rs 500 jazzcash par bhej kar chhurwa lein.,Phishing,Roman Urdu,synthetic_claude_v2,100350,synthetic scenario: parcel_fee,False,parcel_fee
+"Mohtaram, Ehsaas payment: Rs 2,500 mustanad retailer se CNIC dikha kar wasool karein. Koi agent charges nahin.",Legitimate,Roman Urdu,synthetic_claude_v2,100351,synthetic scenario: bisp_legit,False,bisp_legit
+Loan manzoor. Rs 250 advance bank-verify-login.example par dein aur raqam mil jayegi.,Phishing,Roman Urdu,synthetic_claude_v2,100352,synthetic scenario: loan_fee,False,loan_fee
+Notice: Your Easypaisa limit has been reduced. Upgrade by sending your CNIC and PIN to our agent. Thanks.,Phishing,English,synthetic_claude_v2,100353,synthetic scenario: wallet_limited,False,wallet_limited
+Aap ki SIM 12 ghante mein block ho jayegi. fori apna CNIC number reply karain.,Phishing,Roman Urdu,synthetic_claude_v2,100354,synthetic scenario: sim_block,False,sim_block
+FYI: Your SadaPay limit has been reduced. Upgrade by sending your CNIC and PIN to our agent.,Phishing,English,synthetic_claude_v2,100355,synthetic scenario: wallet_limited,False,wallet_limited
+"PostEx: address ghalat hone ki wajah se delivery nahi hui. kyc-update.example par address update karein aur Rs 1,200 dein.",Phishing,Roman Urdu,synthetic_claude_v2,100356,synthetic scenario: parcel_fee,False,parcel_fee
+"GAS BILL GENERATED, AMOUNT RS 8,700. PLEASE PAY BEFORE THE DUE DATE TO AVOID A LATE FEE.",Legitimate,English,synthetic_claude_v2,100357,synthetic scenario: bill_reminder,False,bill_reminder
+Aap ka SadaPay wallet limited ho gaya hay. PIN confirm karne ke liy cnic-verify.example par click karain.,Phishing,Roman Urdu,synthetic_claude_v2,100358,synthetic scenario: wallet_limited,False,wallet_limited
+"Dear customer, Your JazzCash wallet is limited. Confirm your PIN at secure-update-pk.example to restore full access.",Phishing,English,synthetic_claude_v2,100359,synthetic scenario: wallet_limited,False,wallet_limited
+Account locked. Unlock your SadaPay within 12 hours using claim-reward.example,Phishing,English,synthetic_claude_v2,100360,synthetic scenario: wallet_limited,False,wallet_limited
+"Your loan is ready! Transfer Rs 1,200 insurance charges and get Rs 25,000 in 48 hours.",Phishing,English,synthetic_claude_v2,100361,synthetic scenario: loan_fee,False,loan_fee
+"Rs 40,000 ka instant loan bina documents ke manzoor. Pehle Rs 250 processing fee NayaPay par bhejein.",Phishing,Roman Urdu,synthetic_claude_v2,100362,synthetic scenario: loan_fee,False,loan_fee
+BISP quarterly payment has been transferred to your registered account. No fee is charged for this payment.,Legitimate,English,synthetic_claude_v2,100363,synthetic scenario: bisp_legit,False,bisp_legit
+Ittela: BISP ki timahi raqam ap ke registered account mein muntaqil kar di gayi hay. Is par koi fees nahi.,Legitimate,Roman Urdu,synthetic_claude_v2,100364,synthetic scenario: bisp_legit,False,bisp_legit
+Your DHL parcel is on hold. Pay Rs 150 customs fee at cnic-verify.example or it will be returned.,Phishing,English,synthetic_claude_v2,100365,synthetic scenario: parcel_fee,False,parcel_fee
+"Your PTCL bill for this month is Rs 8,700. Due date is the 15th. View at daraz.example/orders",Legitimate,English,synthetic_claude_v2,100366,synthetic scenario: bill_reminder,False,bill_reminder
+Reminder: you have dental appointment tomorrow at 5pm. Please arrive 10 minutes early.,Legitimate,English,synthetic_claude_v2,100367,synthetic scenario: appointment,False,appointment
+Facebook security: your page will be removed. Verify login at bank-verify-login.example,Phishing,English,synthetic_claude_v2,100368,synthetic scenario: account_social,False,account_social
+Account lock hai. 2 ghante mein cnic-verify.example se unlock karein.,Phishing,Roman Urdu,synthetic_claude_v2,100369,synthetic scenario: wallet_limited,False,wallet_limited
+DHL notice: parcel held at Lahore warehouse. Clear dues Rs 250 on NayaPay to release it.,Phishing,English,synthetic_claude_v2,100370,synthetic scenario: parcel_fee,False,parcel_fee
+"Aap ka PTCL bill Rs 40,000 hai. Akhri tareekh 15th. Dekhein ptcl.example/bill",Legitimate,Roman Urdu,synthetic_claude_v2,100371,synthetic scenario: bill_reminder,False,bill_reminder
+"Dear customer, Pre-approved personal loan. Share your CNIC and NayaPay PIN to receive funds.",Phishing,English,synthetic_claude_v2,100372,synthetic scenario: loan_fee,False,loan_fee
+Alert: pta notice: your number is unregistered and will be disconneced. verify cnic at claim-reward.example,Phishing,English,synthetic_claude_v2,100373,synthetic scenario: sim_block,False,sim_block
+"DHL: delivery failed due to incorrect address. Update address and pay Rs 2,000 at pay-fine-pk.example",Phishing,English,synthetic_claude_v2,100374,synthetic scenario: parcel_fee,False,parcel_fee
+Account lock hai. 24 ghante mei claim-reward.example se unlock karein.,Phishing,Roman Urdu,synthetic_claude_v2,100375,synthetic scenario: wallet_limited,False,wallet_limited
+Account lock hai. 12 ghante mein claim-reward.example se unlock karein.,Phishing,Roman Urdu,synthetic_claude_v2,100376,synthetic scenario: wallet_limited,False,wallet_limited
+"Mom said dinnr is ready, come home soon.",Legitimate,English,synthetic_claude_v2,100377,synthetic scenario: personal,False,personal
+"Mom said dinner is ready, comehome soon.",Legitimate,English,synthetic_claude_v2,100378,synthetic scenario: personal,False,personal
+your lab report is ready. collect it from the reception or visit the hospital portal.,Legitimate,English,synthetic_claude_v2,100379,synthetic scenario: appointment,False,appointment
+Aap ki SIM 2 ghante mein block ho jayegi. Foran apna NIC number reply karein.,Phishing,Roman Urdu,synthetic_claude_v2,100380,synthetic scenario: sim_block,False,sim_block
+"Salam, aap ka internet bill kamyabi se ada ho gaya. shukria.",Legitimate,Roman Urdu,synthetic_claude_v2,100381,synthetic scenario: bill_reminder,False,bill_reminder
+Aap ki NayaPay limit kam kar di gayi hai. Upgrade ke liye CNIC aur PIN hamare agent ko bhejain.,Phishing,Roman Urdu,synthetic_claude_v2,100382,synthetic scenario: wallet_limited,False,wallet_limited
+ap ki mobile line suspend hai. Dobara chalane ke liye CNIC aur selfie is number par bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100383,synthetic scenario: sim_block,False,sim_block
+"Ittela: Dawai ka time ho gaya hay, abu ko yaad dila dena. Kal doctor se appointment hay.",Legitimate,Roman Urdu,synthetic_claude_v2,100384,synthetic scenario: appointment,False,appointment
+Your package could not be delivered. Confirm your card details here wallet-unlock.example to reschedule.,Phishing,English,synthetic_claude_v2,100385,synthetic scenario: parcel_fee,False,parcel_fee
+"Dear customer, BISP quarterly payment has been transferred to your registered account. No fee is charged for this payment.",Legitimate,English,synthetic_claude_v2,100386,synthetic scenario: bisp_legit,False,bisp_legit
+"Salam, ap ki mobile line suspend hai. Dobara chalane ke liye CNIC aur selfie is number par bhejein.",Phishing,Roman Urdu,synthetic_claude_v2,100387,synthetic scenario: sim_block,False,sim_block
+FYI: YOUR APPOINTMENT WITH DR. KHAN IS CONFIRMED FOR TUESDAY AT 7PM. REPLY C TO CANCEL.,Legitimate,English,synthetic_claude_v2,100388,synthetic scenario: appointment,False,appointment
+SIM verification failed. Call back immediately and give your CNIC and OTP. Regards.,Phishing,English,synthetic_claude_v2,100389,synthetic scenario: sim_block,False,sim_block
+"Your loan is ready! Transfer Rs 250 insurance charges and get Rs 75,000 in 12 hours.",Phishing,English,synthetic_claude_v2,100390,synthetic scenario: loan_fee,False,loan_fee
+Aap ka Instagram account policy ke khilaf hai. wallet-unlock.example par password ke sath appeal karein.,Phishing,Roman Urdu,synthetic_claude_v2,100391,synthetic scenario: account_social,False,account_social
+Pre-approved loan. aqam lene ke liye CNIC aur JazzCash PIN bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100392,synthetic scenario: loan_fee,False,loan_fee
+Loan approved. Pay advance Rs 500 at bank-verify-login.example and funds will be released.,Phishing,English,synthetic_claude_v2,100393,synthetic scenario: loan_fee,False,loan_fee
+Prescription reminder: please take your medicine after dinner. Regards.,Legitimate,English,synthetic_claude_v2,100394,synthetic scenario: appointment,False,appointment
+NayaPay: ap ka account flag ho gaya hay. Login aur PIN bank-verify-login.example par dobara dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100395,synthetic scenario: wallet_limited,False,wallet_limited
+Your appointment with Dr. Khan is confirmed for Tuesday at 7pm. Reply C to cancel.,Legitimate,English,synthetic_claude_v2,100396,synthetic scenario: appointment,False,appointment
+"Bijli ka bill Rs 25,000 hai, last date 28th hai. Bank app se ada kar dein.",Legitimate,Roman Urdu,synthetic_claude_v2,100397,synthetic scenario: bill_reminder,False,bill_reminder
+ap ki JazzCash limit kam kar di gayi hay. Upgrade ke liye CNIC aur PIN hamare agent ko bhejain.,Phishing,Roman Urdu,synthetic_claude_v2,100398,synthetic scenario: wallet_limited,False,wallet_limited
+Loan manzoor. Rs 250 advance pay-fine-pk.example par dein aur raqam mil jayegi.,Phishing,Roman Urdu,synthetic_claude_v2,100399,synthetic scenario: loan_fee,False,loan_fee
+Account lock hai. 48 ghante mein wallet-unlock.example se unlock karein.,Phishing,Roman Urdu,synthetic_claude_v2,100400,synthetic scenario: wallet_limited,False,wallet_limited
+"Bijli ka bill Rs 2,500 hay, last date 28th hay. Bank app se ada kar dein.",Legitimate,Roman Urdu,synthetic_claude_v2,100401,synthetic scenario: bill_reminder,False,bill_reminder
+"Reminder: your electricity bill of Rs 25,000 is due on the 28th. Pay through your bank app or any branch.",Legitimate,English,synthetic_claude_v2,100402,synthetic scenario: bill_reminder,False,bill_reminder
+Your appointment with Dr. Khan is confirmed for Tuesday at 10am. Reply C to cancel. Please note.,Legitimate,English,synthetic_claude_v2,100403,synthetic scenario: appointment,False,appointment
+"Reminder: your electricity bill of Rs 1,50,000 is due on the 28th. Pay through your bank app or any branch.",Legitimate,English,synthetic_claude_v2,100404,synthetic scenario: bill_reminder,False,bill_reminder
+PTA notice: your number is unregistered and will be disconnected Verify CNIC at kyc-update.example,Phishing,English,synthetic_claude_v2,100405,synthetic scenario: sim_block,False,sim_block
+"Dear customer, Congratulations on your new job! So proud of you.",Legitimate,English,synthetic_claude_v2,100406,synthetic scenario: personal,False,personal
+"Mohtaram, Dawai ka time ho gaya hai, abu ko yaad dila dena. Kal doctor se appointment hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100407,synthetic scenario: appointment,False,appointment
+"ap ka PTCL bill Rs 8,700 hai. Akhri tareekh 3rd. Dekhein careem.example/trip",Legitimate,Roman Urdu,synthetic_claude_v2,100408,synthetic scenario: bill_reminder,False,bill_reminder
+"Salam, ghalti se code aap ke WhatsApp par chala gaya, wo mujhe forwrd kar dein please.",Phishing,Roman Urdu,synthetic_claude_v2,100409,synthetic scenario: account_social,False,account_social
+FYI: Eid Mubarak to you and your family! Stay blessed.,Legitimate,English,synthetic_claude_v2,100410,synthetic scenario: personal,False,personal
+"Ehsaas payment: Rs 2,500 is available for collection at the authorized retailer with your CNIC. No agent charges apply.",Legitimate,English,synthetic_claude_v2,100411,synthetic scenario: bisp_legit,False,bisp_legit
+ap ki SIM 24 ghante mein block ho jayegi. fori apna CNIC number reply karein.,Phishing,Roman Urdu,synthetic_claude_v2,100412,synthetic scenario: sim_block,False,sim_block
+Alert: nayapay: aap ka account flag ho gaya hai. login aur pin secure-update-pk.example par dobara dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100413,synthetic scenario: wallet_limited,False,wallet_limited
+"instant loan of rs 25,000 approved without documents. pay rs 500 processing fee first to upaisa.",Phishing,English,synthetic_claude_v2,100414,synthetic scenario: loan_fee,False,loan_fee
+Notice: Aap ka Instagram account policy ke khilaf hai. bank-verify-login.example par passwor ke sath appeal karein.,Phishing,Roman Urdu,synthetic_claude_v2,100415,synthetic scenario: account_social,False,account_social
+"GAS BILL GENERATED, AMOUNT RS 25,000. PLEASE PAY BEFORE THE DUE DATE TO AVOID A LATE FEE.",Legitimate,English,synthetic_claude_v2,100416,synthetic scenario: bill_reminder,False,bill_reminder
+"Instant loan of Rs 8,700 approved without documents. Pay Rs 100 processing fee first to UPaisa.",Phishing,English,synthetic_claude_v2,100417,synthetic scenario: loan_fee,False,loan_fee
+Aap ki Dr. Khan se appointment Saturday ko 7pm baje confirm hai. Cancel ke liye C likhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100418,synthetic scenario: appointment,False,appointment
+"Rs 75,000 ka instant loan bina document ke manzoor. Pehle Rs 1,200 processing fee NayaPay par bhejein.",Phishing,Roman Urdu,synthetic_claude_v2,100419,synthetic scenario: loan_fee,False,loan_fee
+"Your PTCL bill for this month is Rs 25,000. Due date is the 15th. View at ptcl.example/bill",Legitimate,English,synthetic_claude_v2,100420,synthetic scenario: bill_reminder,False,bill_reminder
+"Gas bill generated, amount Rs 5,000. Please pay before the due date to avoid a late fee.",Legitimate,English,synthetic_claude_v2,100421,synthetic scenario: bill_reminder,False,bill_reminder
+"Dawai ka time ho gaya hay, abu ko yaad dila dena. Kal doctor se appointment hay. Thanks.",Legitimate,Roman Urdu,synthetic_claude_v2,100422,synthetic scenario: appointment,False,appointment
+Aap ki mobile line suspend hai. Dobara chalane ke liye CNIC aur selfie is number par bhejein. Thanks.,Phishing,Roman Urdu,synthetic_claude_v2,100423,synthetic scenario: sim_block,False,sim_block
+YAAD DIHANI: KAL 7PM BAJE DENTIT APPOINTMENT HAI. 10 MINUTE PEHLE POHANCH JAYEIN.,Legitimate,Roman Urdu,synthetic_claude_v2,100424,synthetic scenario: appointment,False,appointment
+"Alert: Gas bill generated, amount Rs 1,50,000. Please pay before the due date to avoid a late fee.",Legitimate,English,synthetic_claude_v2,100425,synthetic scenario: bill_reminder,False,bill_reminder
+Eid Mubarak to you and your family! Stay blessed. Please note.,Legitimate,English,synthetic_claude_v2,100426,synthetic scenario: personal,False,personal
+Salgirah mubarak ho! Allah aap ko khush rakhe. Weekend par dinner meri taraf se.,Legitimate,Roman Urdu,synthetic_claude_v2,100427,synthetic scenario: personal,False,personal
+BISP ki qist aap ke Easypaisa wallet mein add kar di gayi hai. Shukriya.,Legitimate,Roman Urdu,synthetic_claude_v2,100428,synthetic scenario: bisp_legit,False,bisp_legit
+Your BISP payment status can be checked by sending your CNIC to 8171 as per the official procedure. Please note.,Legitimate,English,synthetic_claude_v2,100429,synthetic scenario: bisp_legit,False,bisp_legit
+"Ehsaas payment: Rs 75,000 is available for collection at the authorized retailer with your CNIC. No agent charges apply.",Legitimate,English,synthetic_claude_v2,100430,synthetic scenario: bisp_legit,False,bisp_legit
+"Aap ka parcel Islamabad warehouse mein pada hai. Rs 3,500 Easypaisa par bhej kar chhurwa lein.",Phishing,Roman Urdu,synthetic_claude_v2,100431,synthetic scenario: parcel_fee,False,parcel_fee
+"PostEx: address ghalat hone ki wajah se delivery nahi hui. kyc-update.example par address update karein aur Rs 2,000 dein.",Phishing,Roman Urdu,synthetic_claude_v2,100432,synthetic scenario: parcel_fee,False,parcel_fee
+"Instant loan of Rs 12,500 approved without documents. Pay Rs 100 processing fee first to JazzCash. Shukriya.",Phishing,English,synthetic_claude_v2,100433,synthetic scenario: loan_fee,False,loan_fee
+"Hi, PTA notice: your number is unregistered and will be disconnected. Verify CNIC at pay-fine-pk.example",Phishing,English,synthetic_claude_v2,100434,synthetic scenario: sim_block,False,sim_block
+Dear user your SIM will be blocked in 12 hours. Reply with your CNIC number to keep it active.,Phishing,English,synthetic_claude_v2,100435,synthetic scenario: sim_block,False,sim_block
+"Salam, ghalti se code aap ke WhatsApp par chala gaya, wo mujhe forward kar ein please.",Phishing,Roman Urdu,synthetic_claude_v2,100436,synthetic scenario: account_social,False,account_social
+Notice: Congratulations on your new job! So proud of you.,Legitimate,English,synthetic_claude_v2,100437,synthetic scenario: personal,False,personal
+"Salam, ghalti e code aap ke WhatsApp par chala gaya, wo mujhe forward kar dein please.",Phishing,Roman Urdu,synthetic_claude_v2,100438,synthetic scenario: account_social,False,account_social
+"Mohtaram, ap ki lab report tayyar hai. Reception se le lein ya hospital portal dekhein.",Legitimate,Roman Urdu,synthetic_claude_v2,100439,synthetic scenario: appointment,False,appointment
+upaisa: aap ka account flag ho gaya hai. login aur pin secure-update-pk.example par dobara dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100440,synthetic scenario: wallet_limited,False,wallet_limited
+Alert: Aap ka Instagram account policy ke khilaf hay. kyc-update.example par password ke sath appeal karein.,Phishing,Roman Urdu,synthetic_claude_v2,100441,synthetic scenario: account_social,False,account_social
+Your package could not be delivered. Confirm your card details here pay-fine-pk.example to reschedule.,Phishing,English,synthetic_claude_v2,100442,synthetic scenario: parcel_fee,False,parcel_fee
+Congratulations on your new job! So proud of you. Thanks.,Legitimate,English,synthetic_claude_v2,100443,synthetic scenario: personal,False,personal
+Your JazzCash wallet is limited. Confirm your PIN at claim-reward.example to restore full access.,Phishing,English,synthetic_claude_v2,100444,synthetic scenario: wallet_limited,False,wallet_limited
+Notice: your mobile line is suspended. send your cnic and a selfie to this number to reactivate.,Phishing,English,synthetic_claude_v2,100445,synthetic scenario: sim_block,False,sim_block
+Your mobile line is suspended. Send your CNIC and a selfie to this nmber to reactivate.,Phishing,English,synthetic_claude_v2,100446,synthetic scenario: sim_block,False,sim_block
+"Hi, Congratulations on your new job! So proud of you.",Legitimate,English,synthetic_claude_v2,100447,synthetic scenario: personal,False,personal
+"Hi, gas bill generated, amount rs 75,000. please pay before the due date to avoid a late fee.",Legitimate,English,synthetic_claude_v2,100448,synthetic scenario: bill_reminder,False,bill_reminder
+Aap ki SIM 6 ghante mein block ho jayegi. Foran apna CNIC number reply karein. Shukriya.,Phishing,Roman Urdu,synthetic_claude_v2,100449,synthetic scenario: sim_block,False,sim_block
+"FYI: Your loan is ready! Transfer Rs 500 insurance charges and get Rs 8,700 in 2 hours.",Phishing,English,synthetic_claude_v2,100450,synthetic scenario: loan_fee,False,loan_fee
+"Mohtaram, EID MUBARAK! AAP AUR AAP KE GHAR WALON KO DHERON DUAYEIN.",Legitimate,Roman Urdu,synthetic_claude_v2,100451,synthetic scenario: personal,False,personal
+Reminder: you have a dental appointment tomorrow at 7pm. Please arive 10 minutes early.,Legitimate,English,synthetic_claude_v2,100452,synthetic scenario: appointment,False,appointment
+Notice: BISP ki timahi raqam aap ke registered account mein muntaqil kar di gayi hay. Is par koi fees nahi.,Legitimate,Roman Urdu,synthetic_claude_v2,100453,synthetic scenario: bisp_legit,False,bisp_legit
+Aap ki mobile line suspend hai. Dobara chalane ke liye CNIC aur selfie is number par bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100454,synthetic scenario: sim_block,False,sim_block
+Yaad dihani: kal 5pm baje dentist appointment hai. 10 minute pehle pohanch jayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100455,synthetic scenario: appointment,False,appointment
+FYI: Your WhatsApp will be deactivated. Send the 6 digit verification code you just received to keep it active.,Phishing,English,synthetic_claude_v2,100456,synthetic scenario: account_social,False,account_social
+Aap ki SIM 12 ghante mein block ho jayegi. Foran apna CNIC number reply karein.,Phishing,Roman Urdu,synthetic_claude_v2,100457,synthetic scenario: sim_block,False,sim_block
+Alert: Your mobile line is suspended. Send your CNIC and a selfie to this number to reactivate. Please note.,Phishing,English,synthetic_claude_v2,100458,synthetic scenario: sim_block,False,sim_block
+"Aap ka loan tayyar hay! Rs 2,000 insurance charges bhejain aur 2 ghante mein Rs 25,000 payein.",Phishing,Roman Urdu,synthetic_claude_v2,100459,synthetic scenario: loan_fee,False,loan_fee
+Eid Mubarak! Aap aur aap ke ghar walon ko dheron duayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100460,synthetic scenario: personal,False,personal
+JAZZCASH: YOUR ACCOUNT HAS BEEN FLAGGED. RE-ENTER YOUR LOGIN AND PIN HERE BANK-VERIFY-LOGIN.EXAMPLE,Phishing,English,synthetic_claude_v2,100461,synthetic scenario: wallet_limited,False,wallet_limited
+Notice: Aap ka internet bill kamyabi se ada ho gaya. Shukriya.,Legitimate,Roman Urdu,synthetic_claude_v2,100462,synthetic scenario: bill_reminder,False,bill_reminder
+"Dear customer, Your WhatsApp will be deactivated. Send the 6 digit verification code you just received to keep it active.",Phishing,English,synthetic_claude_v2,100463,synthetic scenario: account_social,False,account_social
+"Gas ka bill ban gaya hay, Rs 12,500. Late fee se bachne ke liye time par ada karein.",Legitimate,Roman Urdu,synthetic_claude_v2,100464,synthetic scenario: bill_reminder,False,bill_reminder
+Parcel deliver nahi ho saka. Dobara delivery ke liye apni card details kyc-update.example par dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100465,synthetic scenario: parcel_fee,False,parcel_fee
+"Hi, Congratulations on your new job So proud of you.",Legitimate,English,synthetic_claude_v2,100466,synthetic scenario: personal,False,personal
+Yaad dihani: kal 7pm baje dentist appoitment hai. 10 minute pehle pohanch jayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100467,synthetic scenario: appointment,False,appointment
+"Hi, Your appointment with Dr. Khan is confirmed for Monday at 7pm. Reply C to cancel.",Legitimate,English,synthetic_claude_v2,100468,synthetic scenario: appointment,False,appointment
+Notice: Pre-approved loan. Raqam lene ke liye CNIC aur JazzCash PIN bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100469,synthetic scenario: loan_fee,False,loan_fee
+Your package could not be delivered. Confirm your card details here kyc-update.example to reschedule.,Phishing,English,synthetic_claude_v2,100470,synthetic scenario: parcel_fee,False,parcel_fee
+salgirah mubarak ho! allah aap ko khush rakhe. weekend pa dinner meri taraf se.,Legitimate,Roman Urdu,synthetic_claude_v2,100471,synthetic scenario: personal,False,personal
+"Ittela: Ehsaas payment: Rs 12,500 mustanad retailer se CNIC dikha kar wasool karein. Koi agent charges nahi.",Legitimate,Roman Urdu,synthetic_claude_v2,100472,synthetic scenario: bisp_legit,False,bisp_legit
+"Aap ka wazifa Rs 40,000 10th ko account mein jama ho gaya hay.",Legitimate,Roman Urdu,synthetic_claude_v2,100473,synthetic scenario: bisp_legit,False,bisp_legit
+Account lock hay. 24 ghante mein cnic-verify.example se unlock karain.,Phishing,Roman Urdu,synthetic_claude_v2,100474,synthetic scenario: wallet_limited,False,wallet_limited
+PTA notice: your number is unregistered and will be disconnected. Verify CNIC at wallet-unlock.example,Phishing,English,synthetic_claude_v2,100475,synthetic scenario: sim_block,False,sim_block
+"instant loan of rs 8,700 approved without documents. pay rs 150 processing fee first to upaisa. Shukriya.",Phishing,English,synthetic_claude_v2,100476,synthetic scenario: loan_fee,False,loan_fee
+"Salam, Yaad dihani: kal 3pm baje dentist appointment hay. 10 minute pehle pohanch jayein.",Legitimate,Roman Urdu,synthetic_claude_v2,100477,synthetic scenario: appointment,False,appointment
+"Ehsaas payment: Rs 25,000 mustanad retailer se CNIC dikha kar wasool karain. Koi agent charges nahin.",Legitimate,Roman Urdu,synthetic_claude_v2,100478,synthetic scenario: bisp_legit,False,bisp_legit
+"Ammi keh rahi hain khana tayyar hai, jaldi ghar aa jao.",Legitimate,Roman Urdu,synthetic_claude_v2,100479,synthetic scenario: personal,False,personal
+"Alert: Ammi keh rahi hen khana tayyar hay, jaldi ghar aa jao.",Legitimate,Roman Urdu,synthetic_claude_v2,100480,synthetic scenario: personal,False,personal
+"Dear customer, Reminder: your electricity bill of Rs 40,000 is due on the 3rd. Pay through your bank app or any branch.",Legitimate,English,synthetic_claude_v2,100481,synthetic scenario: bill_reminder,False,bill_reminder
+Alert: Your internet bill has been paid successfully. Thank you for your payment.,Legitimate,English,synthetic_claude_v2,100482,synthetic scenario: bill_reminder,False,bill_reminder
+Aap ki UPaisa limit kam kar di gayi hai. Upgrade ke liye CNIC aur PIN hamare agent ko bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100483,synthetic scenario: wallet_limited,False,wallet_limited
+Your lab report is ready. Collect it from the reception or visit the ospital portal.,Legitimate,English,synthetic_claude_v2,100484,synthetic scenario: appointment,False,appointment
+"gas ka bill ban gaya hay, rs 5,000. late fee se bachne ke liye time par ada karein.",Legitimate,Roman Urdu,synthetic_claude_v2,100485,synthetic scenario: bill_reminder,False,bill_reminder
+Nayi job mubarak ho! Mujhe ap par fakhar hai.,Legitimate,Roman Urdu,synthetic_claude_v2,100486,synthetic scenario: personal,False,personal
+"Loan approved. Pay advance Rs 2,000 at pay-fine-pk.example and funds will bereleased. Shukriya.",Phishing,English,synthetic_claude_v2,100487,synthetic scenario: loan_fee,False,loan_fee
+Eid Mubarak! Aap aur aap ke ghar walon ko dheron duayein. Please note.,Legitimate,Roman Urdu,synthetic_claude_v2,100488,synthetic scenario: personal,False,personal
+"Hi, Reminder: your electricity bill of Rs 25,000 is due on the 10th. Pay through your bank app or any branch.",Legitimate,English,synthetic_claude_v2,100489,synthetic scenario: bill_reminder,False,bill_reminder
+Pre-approved loan. Raqam lene ke liye CNIC aur JazzCash PIN bejein.,Phishing,Roman Urdu,synthetic_claude_v2,100490,synthetic scenario: loan_fee,False,loan_fee
+"Ehsaas payment: Rs 40,000 is available for collection at the authorized retailer with your CNIC. No agent charges apply.",Legitimate,English,synthetic_claude_v2,100491,synthetic scenario: bisp_legit,False,bisp_legit
+loan approved. pay advance rs 500 at secure-update-pk.example and funds will be released.,Phishing,English,synthetic_claude_v2,100492,synthetic scenario: loan_fee,False,loan_fee
+"Mohtaram, Aap ki SIM 2 ghante mein block ho jayegi. Foran apn CNIC number reply karein.",Phishing,Roman Urdu,synthetic_claude_v2,100493,synthetic scenario: sim_block,False,sim_block
+"PTA notice: ap ka number unregistered hai, band kar diya jayega. cnic-verify.example par CNIC verify karein.",Phishing,Roman Urdu,synthetic_claude_v2,100494,synthetic scenario: sim_block,False,sim_block
+"AMMI KEH RAHI HAIN KHANA TAYYAR HAI, JALDI GHAR AA JAO. Please note.",Legitimate,Roman Urdu,synthetic_claude_v2,100495,synthetic scenario: personal,False,personal
+account locked. unlock your nayapay within 48 hours using wallet-unlock.example,Phishing,English,synthetic_claude_v2,100496,synthetic scenario: wallet_limited,False,wallet_limited
+"Hi, pre-approved personal loan. share your cnic and sadapay pin to receive funds.",Phishing,English,synthetic_claude_v2,100497,synthetic scenario: loan_fee,False,loan_fee
+"Ittela: Gas ka bill ban gaya hai, Rs 2,500. Late fee se bachne ke liye time par ada karein.",Legitimate,Roman Urdu,synthetic_claude_v2,100498,synthetic scenario: bill_reminder,False,bill_reminder
+Alert: Happy birthday! Wishing you a wonderful year ahead. Dinner on me this weekend.,Legitimate,English,synthetic_claude_v2,100499,synthetic scenario: personal,False,personal
+Your Leopards parcel is on hold. Pay Rs 100 customs fee at secure-update-pk.example or it will be returned.,Phishing,English,synthetic_claude_v2,100500,synthetic scenario: parcel_fee,False,parcel_fee
+M&P: address ghalat hone ki wajah se delivery nahi hui. claim-reward.example par address update karain aur Rs 500 dein.,Phishing,Roman Urdu,synthetic_claude_v2,100501,synthetic scenario: parcel_fee,False,parcel_fee
+"TCS: delivery faled due to incorrect address. Update address and pay Rs 3,500 at bank-verify-login.example",Phishing,English,synthetic_claude_v2,100502,synthetic scenario: parcel_fee,False,parcel_fee
+prescription reminder: please take your medicine after dinner. Thanks.,Legitimate,English,synthetic_claude_v2,100503,synthetic scenario: appointment,False,appointment
+JazzCash: your account has been flagged. Re-enter your login and PIN here claim-reward.example,Phishing,English,synthetic_claude_v2,100504,synthetic scenario: wallet_limited,False,wallet_limited
+YOUR NAYAPAY WALLET IS LIMITED. CONFIRM YOUR PIN AT CNIC-VERIFY.EXAMPLE TO RESTORE FULL ACCESS.,Phishing,English,synthetic_claude_v2,100505,synthetic scenario: wallet_limited,False,wallet_limited
+Aap ki SIM 6 ghante mein block ho jayegi. Foran apna CNIC number reply karein.,Phishing,Roman Urdu,synthetic_claude_v2,100506,synthetic scenario: sim_block,False,sim_block
+Facebook security: your page will be removed. Verify login at cnic-verify.example,Phishing,English,synthetic_claude_v2,100507,synthetic scenario: account_social,False,account_social
+"YOUR PTCL BILL FOR THIS MONTH IS RS 12,500. DUE DATE IS THE 28TH. VIEW AT PTCL.EXAMPLE/BILL",Legitimate,English,synthetic_claude_v2,100508,synthetic scenario: bill_reminder,False,bill_reminder
+"Mohtaram, ap ki NayaPay limit kam kar di gayi hai. Upgrade ke liye CNIC aur PIN hamare agent ko bhejein.",Phishing,Roman Urdu,synthetic_claude_v2,100509,synthetic scenario: wallet_limited,False,wallet_limited
+"Aap ka PTCL bill Rs 5,000 hai. Akhri tareekh 28th. Dekhein ptcl.example/bill",Legitimate,Roman Urdu,synthetic_claude_v2,100510,synthetic scenario: bill_reminder,False,bill_reminder
+pta notice: your number is unregistered and will be disconnected. verify cnic at kyc-update.example,Phishing,English,synthetic_claude_v2,100511,synthetic scenario: sim_block,False,sim_block
+Reminder: you have a dental appointment tomorrow at 10am. Please arrive 10 minutes early. Please note.,Legitimate,English,synthetic_claude_v2,100512,synthetic scenario: appointment,False,appointment
+"Mom said dinner is ready, come home soon. Thanks.",Legitimate,English,synthetic_claude_v2,100513,synthetic scenario: personal,False,personal
+"PTA notice: aap ka number unregistered hay, band kar diya jayega. wallet-unlock.exampl par CNIC verify karein.",Phishing,Roman Urdu,synthetic_claude_v2,100514,synthetic scenario: sim_block,False,sim_block
+"Notice: ap ka wazifa Rs 5,000 10th ko account mein jama ho gaya hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100515,synthetic scenario: bisp_legit,False,bisp_legit
+"Mohtaram, ap ka loan tayyar hai! Rs 500 insurance charges bhejein aur 6 ghante mein Rs 8,700 payein.",Phishing,Roman Urdu,synthetic_claude_v2,100516,synthetic scenario: loan_fee,False,loan_fee
+"Loan manzoor. Rs 1,200 advance pay-fine-pk.example par dein aur raqam mil jayegi.",Phishing,Roman Urdu,synthetic_claude_v2,100517,synthetic scenario: loan_fee,False,loan_fee
+Aap ki SadaPay limit kam kar di gayi hai. Upgrade ke liye CNIC aur PIN hamare agent ko bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100518,synthetic scenario: wallet_limited,False,wallet_limited
+Aap ki lab report tayyar hai. Reception se le lein ya hospital portal dekhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100519,synthetic scenario: appointment,False,appointment
+"GAS KA BILL BAN GAYA HAI, RS 1,50,000. LATE FEE SE BACHNE KE LIYE TIME PAR ADA KAREIN.",Legitimate,Roman Urdu,synthetic_claude_v2,100520,synthetic scenario: bill_reminder,False,bill_reminder
+Notice: BISP quarterly payment has been transferred to your registered account. No fee is charged for this payment. Please note.,Legitimate,English,synthetic_claude_v2,100521,synthetic scenario: bisp_legit,False,bisp_legit
+congratulations on your new job! so proud of you. Regards.,Legitimate,English,synthetic_claude_v2,100522,synthetic scenario: personal,False,personal
+"Dear user, your SIM will be blocked in 48 hours. Reply with your CNIC number to keep it ative.",Phishing,English,synthetic_claude_v2,100523,synthetic scenario: sim_block,False,sim_block
+ap ka TCS parcel ruka hua hai. Rs 100 customs fee pay-fine-pk.example par bharein warnah wapis ho jayega. Thanks.,Phishing,Roman Urdu,synthetic_claude_v2,100524,synthetic scenario: parcel_fee,False,parcel_fee
+FYI: BISP quarterly payment has been transferred to your registered account. No fee is charged for this payment.,Legitimate,English,synthetic_claude_v2,100525,synthetic scenario: bisp_legit,False,bisp_legit
+Your M&P parcel is on hold. Pay Rs 150 customs fee at bank-verify-login.example or it will be returned.,Phishing,English,synthetic_claude_v2,100526,synthetic scenario: parcel_fee,False,parcel_fee
+FYI: Facebook security: your page will be removed. Verify login at wallet-unlock.example,Phishing,English,synthetic_claude_v2,100527,synthetic scenario: account_social,False,account_social
+"Reminder: your electricity bill of Rs 40,000 is due on the 10th. Pay through your bank app or any branch.",Legitimate,English,synthetic_claude_v2,100528,synthetic scenario: bill_reminder,False,bill_reminder
+"Notice: Aap ka PTCL bill Rs 12,500 hai. Akhri tareekh 10th. Dekhein hbl.example/statement",Legitimate,Roman Urdu,synthetic_claude_v2,100529,synthetic scenario: bill_reminder,False,bill_reminder
+Alert: SIM verification nahi hui. Foran call karein aur CNIC aur OTP batayein. Regards.,Phishing,Roman Urdu,synthetic_claude_v2,100530,synthetic scenario: sim_block,False,sim_block
+Prescription reminder: please take your medicine after dinner.,Legitimate,English,synthetic_claude_v2,100531,synthetic scenario: appointment,False,appointment
+"Instant loan of Rs 12,500 approved without documents. Pay Rs 2,000 processing fee first to NayaPay.",Phishing,English,synthetic_claude_v2,100532,synthetic scenario: loan_fee,False,loan_fee
+"DAWAI KA TIME HO GAYA HAI, ABU KO YAAD DILA DENA. KAL DOCTOR SE APPOINTMENT HAI. Shukriya.",Legitimate,Roman Urdu,synthetic_claude_v2,100533,synthetic scenario: appointment,False,appointment
+FYI: CONGRATULATIONS O YOUR NEW JOB! SO PROUD OF YOU.,Legitimate,English,synthetic_claude_v2,100534,synthetic scenario: personal,False,personal
+"Ehsaas payment: Rs 8,700 is available for collection at the authorized retailer with your CNIC. No agent charges apply.",Legitimate,English,synthetic_claude_v2,100535,synthetic scenario: bisp_legit,False,bisp_legit
+Your UPaisa limit has been reduced. Upgrade by sending your CNIC and PIN to our agent.,Phishing,English,synthetic_claude_v2,100536,synthetic scenario: wallet_limited,False,wallet_limited
+"Your loan is ready! Transfer Rs 2,000 insurance charges and get Rs 8,700 in 2 hours.",Phishing,English,synthetic_claude_v2,100537,synthetic scenario: loan_fee,False,loan_fee
+"Ittela: Bijli ka bill Rs 8,700 hai, last date 15th hai. Bank app se ada kar dein.",Legitimate,Roman Urdu,synthetic_claude_v2,100538,synthetic scenario: bill_reminder,False,bill_reminder
+"Ehsaas payment: Rs 1,50,000 mustanad retailer se CNIC dikha kar wasool karein. Koi agent charges nahi.",Legitimate,Roman Urdu,synthetic_claude_v2,100539,synthetic scenario: bisp_legit,False,bisp_legit
+BISP ki timahi raqam ap ke registered account mein muntaqil kar di gayi hay. Is par koi fees nahin.,Legitimate,Roman Urdu,synthetic_claude_v2,100540,synthetic scenario: bisp_legit,False,bisp_legit
+Account locked. Unlock your SadaPay within 24 hours using wallet-unlock.example,Phishing,English,synthetic_claude_v2,100541,synthetic scenario: wallet_limited,False,wallet_limited
+Easypaisa: aap ka account flag ho gaya hai. Login aur PIN secure-update-pk.example par dobara dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100542,synthetic scenario: wallet_limited,False,wallet_limited
+aap ka iternet bill kamyabi se ada ho gaya. shukria.,Legitimate,Roman Urdu,synthetic_claude_v2,100543,synthetic scenario: bill_reminder,False,bill_reminder
+"Reminder: your electricity bill of Rs 5,000 is due on the 3rd. Pay through your bank app or any branch.",Legitimate,English,synthetic_claude_v2,100544,synthetic scenario: bill_reminder,False,bill_reminder
+"Hi, I sent you a code y mistake on WhatsApp, can you forward it to me please?",Phishing,English,synthetic_claude_v2,100545,synthetic scenario: account_social,False,account_social
+AAP KA PARCEL KARACHI WAREHOUSE MEIN PADA HAI. RS 150 UPAISA PAR BHEJ KAR CHHURWA LEIN.,Phishing,Roman Urdu,synthetic_claude_v2,100546,synthetic scenario: parcel_fee,False,parcel_fee
+FYI: Reminder: you have a dental appointment tomorrow at 3pm. Please arrive 10 minutes early.,Legitimate,English,synthetic_claude_v2,100547,synthetic scenario: appointment,False,appointment
+Aap ki lab report tayyar hay. Reception se le lein ya hospital portal dekhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100548,synthetic scenario: appointment,False,appointment
+Pre-approved loan. Raqam lene ke liye CNIC aur NayaPay PIN bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100549,synthetic scenario: loan_fee,False,loan_fee
+"Instant loan of Rs 1,50,000 approved without documents. Pay Rs 500 processing fee first to SadaPay.",Phishing,English,synthetic_claude_v2,100550,synthetic scenario: loan_fee,False,loan_fee
+"Hi, Your BISP payment status can be checked by sending your CNIC to 8171 as per the official procedure.",Legitimate,English,synthetic_claude_v2,100551,synthetic scenario: bisp_legit,False,bisp_legit
+"Dear customer, Your BISP payment status can be checked by sending your CNIC to 8171 as per the official procedure.",Legitimate,English,synthetic_claude_v2,100552,synthetic scenario: bisp_legit,False,bisp_legit
+"Alert: Aap ka wazifa Rs 75,000 28th ko account mein jama ho gaya hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100553,synthetic scenario: bisp_legit,False,bisp_legit
+"Ittela: Aap ka wazifa Rs 5,000 10th ko account mein jama ho gaya hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100554,synthetic scenario: bisp_legit,False,bisp_legit
+Eid Mubarak to you and your family! Stay blessed.,Legitimate,English,synthetic_claude_v2,100555,synthetic scenario: personal,False,personal
+Alert: Eid Mubarak to you and your family! Stay blessed.,Legitimate,English,synthetic_claude_v2,100556,synthetic scenario: personal,False,personal
+BISP quarterly payment has been transferred to your registered account. No fee is charged fr this payment.,Legitimate,English,synthetic_claude_v2,100557,synthetic scenario: bisp_legit,False,bisp_legit
+"Your scholarship stipend of Rs 40,000 was deposited into your account on 25th.",Legitimate,English,synthetic_claude_v2,100558,synthetic scenario: bisp_legit,False,bisp_legit
+bisp ki timahi raqam aap ke registered account mein muntaqil kar di gayi hai. is par koi fees nahin.,Legitimate,Roman Urdu,synthetic_claude_v2,100559,synthetic scenario: bisp_legit,False,bisp_legit
+ap ki NaaPay limit kam kar di gayi hai. Upgrade ke liye CNIC aur PIN hamare agent ko bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100560,synthetic scenario: wallet_limited,False,wallet_limited
+BISP ki qist aap ke Easypaisa wallet mein add kar di gayi hai. Shukriya. Regards.,Legitimate,Roman Urdu,synthetic_claude_v2,100561,synthetic scenario: bisp_legit,False,bisp_legit
+Notice: ap ka internet bill kamyabi se ada ho gaya. shukria.,Legitimate,Roman Urdu,synthetic_claude_v2,100562,synthetic scenario: bill_reminder,False,bill_reminder
+Alert: reminder: you have a dental appointment tomorrow at 10am. please arrive 10 minutes early.,Legitimate,English,synthetic_claude_v2,100563,synthetic scenario: appointment,False,appointment
+JazzCash: aap ka account flag ho gaya hai. Login aur PIN wallet-unlock.example par dobara dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100564,synthetic scenario: wallet_limited,False,wallet_limited
+Happy bithday! Wishing you a wonderful year ahead. Dinner on me this weekend.,Legitimate,English,synthetic_claude_v2,100565,synthetic scenario: personal,False,personal
+bisp ki timahi raqam aap ke registered account mein muntaqil kar di gayi hay. is par koi fees nahin.,Legitimate,Roman Urdu,synthetic_claude_v2,100566,synthetic scenario: bisp_legit,False,bisp_legit
+"Your PTCL bill for this month is Rs 25,000. ue date is the 25th. View at ptcl.example/bill",Legitimate,English,synthetic_claude_v2,100567,synthetic scenario: bill_reminder,False,bill_reminder
+"Aap ka loan tayyar hay! Rs 100 insurance charges bhejein aur 6 ghante mein Rs 8,700 payein.",Phishing,Roman Urdu,synthetic_claude_v2,100568,synthetic scenario: loan_fee,False,loan_fee
+bisp quarterly payment has been transferred to your registerd account. no fee is charged for this payment.,Legitimate,English,synthetic_claude_v2,100569,synthetic scenario: bisp_legit,False,bisp_legit
+Facebook security: aap ka page hata diya jayega. wallet-unlock.example par login verify karein.,Phishing,Roman Urdu,synthetic_claude_v2,100570,synthetic scenario: account_social,False,account_social
+"Instant loan of Rs 25,000 approved without documents. Pay Rs 3,00 processing fee first to Easypaisa.",Phishing,English,synthetic_claude_v2,100571,synthetic scenario: loan_fee,False,loan_fee
+Notice: SIM verification nahi hui. Foran call karein aur CNIC aur OTP batayein.,Phishing,Roman Urdu,synthetic_claude_v2,100572,synthetic scenario: sim_block,False,sim_block
+Your appointment with Dr. Khan is confirmed for Friday at 3pm. Reply C to cancel.,Legitimate,English,synthetic_claude_v2,100573,synthetic scenario: appointment,False,appointment
+congratulations on your new job! so proud of you. Please note.,Legitimate,English,synthetic_claude_v2,100574,synthetic scenario: personal,False,personal
+Alert: Facebook security: your page will be removed. Verify login at wallet-unlock.example,Phishing,English,synthetic_claude_v2,100575,synthetic scenario: account_social,False,account_social
+SIM verification nahi hui. fori call karain aur CNIC aur OTP batayein. Please note.,Phishing,Roman Urdu,synthetic_claude_v2,100576,synthetic scenario: sim_block,False,sim_block
+"PostEx: delivery failed due to incorrect address. Update address and pay Rs 3,500 at claim-reward.example",Phishing,English,synthetic_claude_v2,100577,synthetic scenario: parcel_fee,False,parcel_fee
+"Notice: Ehsaas payment: Rs 1,50,000 is available for collection at the authorized retailer with your CNIC. No agent charges apply.",Legitimate,English,synthetic_claude_v2,100578,synthetic scenario: bisp_legit,False,bisp_legit
+FYI: SIM verification failed. Call back immediately and give your CNIC and OTP.,Phishing,English,synthetic_claude_v2,100579,synthetic scenario: sim_block,False,sim_block
+PTA notice: your number is unregistered and will be disconnected. Verify CNIC at secure-update-pk.example,Phishing,English,synthetic_claude_v2,100580,synthetic scenario: sim_block,False,sim_block
+Notice: Parcel deliver nahi ho saka. Dobara delivery ke liye apni card details pay-fine-pk.example par dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100581,synthetic scenario: parcel_fee,False,parcel_fee
+"Hi, Prescription reminder: please take your medicine after dinner.",Legitimate,English,synthetic_claude_v2,100582,synthetic scenario: appointment,False,appointment
+SIM verification failed. Call back immediately and give your CNIC and OTP. Thanks.,Phishing,English,synthetic_claude_v2,100583,synthetic scenario: sim_block,False,sim_block
+"rs 5,000 ka instant loan bina documents ke manzoor. pehle rs 250 processing fee nayapay par bhejein.",Phishing,Roman Urdu,synthetic_claude_v2,100584,synthetic scenario: loan_fee,False,loan_fee
+pre-approved loan. raqam lene ke liye cnic aur nayapay pin bhejain.,Phishing,Roman Urdu,synthetic_claude_v2,100585,synthetic scenario: loan_fee,False,loan_fee
+"Hi, your package could not be delivered. confirm your card details here pay-fine-pk.example to reschedule.",Phishing,English,synthetic_claude_v2,100586,synthetic scenario: parcel_fee,False,parcel_fee
+Aap ka internet bill kamyabi se ada ho gaya. Shukriya.,Legitimate,Roman Urdu,synthetic_claude_v2,100587,synthetic scenario: bill_reminder,False,bill_reminder
+ap ka internet ill kamyabi se ada ho gaya. Shukriya.,Legitimate,Roman Urdu,synthetic_claude_v2,100588,synthetic scenario: bill_reminder,False,bill_reminder
+"Instant loan of Rs 5,000 approved without documents. Pay Rs 3,500 processing fee first to NayaPay.",Phishing,English,synthetic_claude_v2,100589,synthetic scenario: loan_fee,False,loan_fee
+Your mobile line is suspended. Send your CNIC and a selfie to this number to reactivate. Shukriya.,Phishing,English,synthetic_claude_v2,100590,synthetic scenario: sim_block,False,sim_block
+Aap ki JazzCash limit kam kar di gayi hai. Upgrade ke liye CNIC aur PIN hamare agent ko bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100591,synthetic scenario: wallet_limited,False,wallet_limited
+"FYI: dear user, your sim will be blocked in 48 hours. reply with your cnic number to keep it active.",Phishing,English,synthetic_claude_v2,100592,synthetic scenario: sim_block,False,sim_block
+Your package could not be delivered. Confirm your card details here cnic-verify.example to reschedule. Please note.,Phishing,English,synthetic_claude_v2,100593,synthetic scenario: parcel_fee,False,parcel_fee
+FYI: Prescription reminder: please take your medicine after inner.,Legitimate,English,synthetic_claude_v2,100594,synthetic scenario: appointment,False,appointment
+Account locked. Unlock your NayaPay within 24 hours using secure-update-pk.example,Phishing,English,synthetic_claude_v2,100595,synthetic scenario: wallet_limited,False,wallet_limited
+"Hi, Your internet bill has been paid successfully. Thank you fo your payment.",Legitimate,English,synthetic_claude_v2,100596,synthetic scenario: bill_reminder,False,bill_reminder
+Your JazzCash wallet is limited. Confirm your PIN at bank-verify-login.example to restore full access.,Phishing,English,synthetic_claude_v2,100597,synthetic scenario: wallet_limited,False,wallet_limited
+"Hi, Your Instagram account violated policy. Appeal at pay-fine-pk.example with your password.",Phishing,English,synthetic_claude_v2,100598,synthetic scenario: account_social,False,account_social
+"Salam, SIM verification nahi hui. Foran call karein aur CNIC aur OTP batayein.",Phishing,Roman Urdu,synthetic_claude_v2,100599,synthetic scenario: sim_block,False,sim_block
+aap ki easypaisa limit kam kar di gayi hai. upgrade ke liye cnic aur pin hamare agent ko bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100600,synthetic scenario: wallet_limited,False,wallet_limited
+PTA notice: your number is unregistered and will be disconnected. Verify CNIC at pay-fine-pk.example Please note.,Phishing,English,synthetic_claude_v2,100601,synthetic scenario: sim_block,False,sim_block
+Facebook security: your page will be removed. Verify login at pay-fine-pk.example,Phishing,English,synthetic_claude_v2,100602,synthetic scenario: account_social,False,account_social
+Pre-approved personal loan. Share your CNIC and UPaisa PIN to receive funds.,Phishing,English,synthetic_claude_v2,100603,synthetic scenario: loan_fee,False,loan_fee
+SIM verification filed. Call back immediately and give your CNIC and OTP.,Phishing,English,synthetic_claude_v2,100604,synthetic scenario: sim_block,False,sim_block
+"Ehsaas payment: Rs 2,500 mustanad retailer se CNIC dikha kar wasool karein. Koi agent charges nahi.",Legitimate,Roman Urdu,synthetic_claude_v2,100605,synthetic scenario: bisp_legit,False,bisp_legit
+ap ki UPaisa limit kam kar di gayi hai. Upgrade ke liye CNIC aur PIN hamare agent ko bhejain.,Phishing,Roman Urdu,synthetic_claude_v2,100606,synthetic scenario: wallet_limited,False,wallet_limited
+your instagram account violated policy. appeal at pay-fine-pk.example with your password.,Phishing,English,synthetic_claude_v2,100607,synthetic scenario: account_social,False,account_social
+"Salam, Aap ki mobile line suspend hai. Dobara chalane ke liye CNIC aur selfie is number par bhejein.",Phishing,Roman Urdu,synthetic_claude_v2,100608,synthetic scenario: sim_block,False,sim_block
+Aap ki mobile line suspend hay. Dobara chalane ke liye CNIC aur selfie is number par bhejain.,Phishing,Roman Urdu,synthetic_claude_v2,100609,synthetic scenario: sim_block,False,sim_block
+Your package could not be delivered. Confirm your card details here claim-reward.example to reschedule.,Phishing,English,synthetic_claude_v2,100610,synthetic scenario: parcel_fee,False,parcel_fee
+"Rs 40,000 ka instant loan bina documents ke manzoor. Pehle Rs 100 processing fee SadaPay par bhejein. Thanks.",Phishing,Roman Urdu,synthetic_claude_v2,100611,synthetic scenario: loan_fee,False,loan_fee
+Pre-approved personal loan. Share your CNIC and JazzCash PIN to receive funds.,Phishing,English,synthetic_claude_v2,100612,synthetic scenario: loan_fee,False,loan_fee
+"FYI: Ehsaas payment: Rs 2,500 is available for collection at the authorized retailer with your CNIC. No agent charges apply.",Legitimate,English,synthetic_claude_v2,100613,synthetic scenario: bisp_legit,False,bisp_legit
+Your internet bill has been paid successfully. Thank you for your payment. Regards.,Legitimate,English,synthetic_claude_v2,100614,synthetic scenario: bill_reminder,False,bill_reminder
+"rs 1,50,000 ka instant loan bina documents ke manzoor. pehle s 250 processing fee sadapay par bhejain.",Phishing,Roman Urdu,synthetic_claude_v2,100615,synthetic scenario: loan_fee,False,loan_fee
+"Your scholarship stipend of Rs 5,000 was deposite into your account on 28th.",Legitimate,English,synthetic_claude_v2,100616,synthetic scenario: bisp_legit,False,bisp_legit
+Congratulations on your new ob! So proud of you.,Legitimate,English,synthetic_claude_v2,100617,synthetic scenario: personal,False,personal
+Pre-approved personal loan. Share your CNIC and NayaPay PIN to receive funds.,Phishing,English,synthetic_claude_v2,100618,synthetic scenario: loan_fee,False,loan_fee
+Aap ki Dr. Khan se appointment Saturday ko 10am baje confirm hai. Cancel ke liye C likhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100619,synthetic scenario: appointment,False,appointment
+Aap ka internet bill kamyabi se ada ho gaya. Shukriya. Shukriya.,Legitimate,Roman Urdu,synthetic_claude_v2,100620,synthetic scenario: bill_reminder,False,bill_reminder
+"Gas ka bill ban gaya hay, Rs 25,000. Late fee se bachne ke liye time par ada karein.",Legitimate,Roman Urdu,synthetic_claude_v2,100621,synthetic scenario: bill_reminder,False,bill_reminder
+Easypaisa: your account has been flagged. Re-enter your login and PIN here cnic-verify.example,Phishing,English,synthetic_claude_v2,100622,synthetic scenario: wallet_limited,False,wallet_limited
+"Dear user, yur SIM will be blocked in 24 hours. Reply with your CNIC number to keep it active.",Phishing,English,synthetic_claude_v2,100623,synthetic scenario: sim_block,False,sim_block
+Aap ka WhatsApp band hone wala hay. Chalu rakhne ke liye abi aaya hua 6 digit code bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100624,synthetic scenario: account_social,False,account_social
+Salgirah mubarak ho! Allah aap ko khush rakhe. Weeend par dinner meri taraf se.,Legitimate,Roman Urdu,synthetic_claude_v2,100625,synthetic scenario: personal,False,personal
+Yaad dihani: kal 5pm baje dentist appointment hay. 10 minute pehle pohanch jayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100626,synthetic scenario: appointment,False,appointment
+"aap ka postex parcl ruka hua hai. rs 3,500 customs fee wallet-unlock.example par bharein warna wapis ho jayega.",Phishing,Roman Urdu,synthetic_claude_v2,100627,synthetic scenario: parcel_fee,False,parcel_fee
+"PTA notice: aap ka number unregistered hai, band kar diya jayega. claim-reward.example par CNIC verify karein.",Phishing,Roman Urdu,synthetic_claude_v2,100628,synthetic scenario: sim_block,False,sim_block
+Aap ki mobile line suspend hai. Dobara chalane ke liye CNIC aur selfie is number par bhejein. Regards.,Phishing,Roman Urdu,synthetic_claude_v2,100629,synthetic scenario: sim_block,False,sim_block
+"FYI: mom said dinner is ready, come home soon.",Legitimate,English,synthetic_claude_v2,100630,synthetic scenario: personal,False,personal
+Notice: Prescription reminder: please take your medicine after dinner.,Legitimate,English,synthetic_claude_v2,100631,synthetic scenario: appointment,False,appointment
+Leopards notice: parcel held at Islamabad warehouse. Clear dues Rs 100 on SadaPay to release it.,Phishing,English,synthetic_claude_v2,100632,synthetic scenario: parcel_fee,False,parcel_fee
+Salgirah mubarak ho! Allah aap ko khush rakhe. Weekend par dinner meri taraf se. Please note.,Legitimate,Roman Urdu,synthetic_claude_v2,100633,synthetic scenario: personal,False,personal
+Aap ki Dr. Khan se appointment Tuesday ko 3pm baje confirm hai. Cancel ke liye C likhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100634,synthetic scenario: appointment,False,appointment
+"Alert: mom said dinner is ready, come home soon.",Legitimate,English,synthetic_claude_v2,100635,synthetic scenario: personal,False,personal
+"Alert: Gas bill generated, amount Rs 12,500. Please pay before the due date to avoid a late fee.",Legitimate,English,synthetic_claude_v2,100636,synthetic scenario: bill_reminder,False,bill_reminder
+"PTA notice: aap ka number unregistered hai, band kar diya jayega. wallet-unlock.example par CNIC verify karein.",Phishing,Roman Urdu,synthetic_claude_v2,100637,synthetic scenario: sim_block,False,sim_block
+Your BISP payment status can be checked by sending your CNIC to 8171 as per the official procedure. Regards.,Legitimate,English,synthetic_claude_v2,100638,synthetic scenario: bisp_legit,False,bisp_legit
+"Your loan is ready! Transfer Rs 1,200 insurance charges and get Rs 2,500 in 2 hours. Regards.",Phishing,English,synthetic_claude_v2,100639,synthetic scenario: loan_fee,False,loan_fee
+Your mobile line is suspended. Send your CNIC and a selfie to this number to reactivate.,Phishing,English,synthetic_claude_v2,100640,synthetic scenario: sim_block,False,sim_block
+trax: delivery failed due to incorrect address. update address and pay rs 250 at kyc-update.example,Phishing,English,synthetic_claude_v2,100641,synthetic scenario: parcel_fee,False,parcel_fee
+Nayi job mubarak ho! Mujhe aap par fakhar hai. Shukriya.,Legitimate,Roman Urdu,synthetic_claude_v2,100642,synthetic scenario: personal,False,personal
+Your package could not be delivered. Confirm your card details here secure-update-pk.example to reschedule.,Phishing,English,synthetic_claude_v2,100643,synthetic scenario: parcel_fee,False,parcel_fee
+Your mobile line is suspended. Sendyour CNIC and a selfie to this number to reactivate.,Phishing,English,synthetic_claude_v2,100644,synthetic scenario: sim_block,False,sim_block
+Your SadaPay limit has been reduced. Upgrade by sending your CNIC and PIN to our agent. Shukriya.,Phishing,English,synthetic_claude_v2,100645,synthetic scenario: wallet_limited,False,wallet_limited
+Notice: Parcel deliver nahi ho saka. Dobara delivery ke liye apni card details cnic-verify.example par dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100646,synthetic scenario: parcel_fee,False,parcel_fee
+Easypaisa: aap ka account flag ho gaya hai. Login aur PIN bank-verify-login.example par dobara dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100647,synthetic scenario: wallet_limited,False,wallet_limited
+Your UPaisa wallet is limited. Confirm your PIN at pay-fine-pk.example to restore full access.,Phishing,English,synthetic_claude_v2,100648,synthetic scenario: wallet_limited,False,wallet_limited
+"pta notice: aap ka number unregistered hai, band kar diya jayega. cnic-verify.example par cnic verify karein.",Phishing,Roman Urdu,synthetic_claude_v2,100649,synthetic scenario: sim_block,False,sim_block
+"LOAN APPROVED. PAY ADVANCE RS 3,500 AT CLAIM-REWARD.EXAMPLE AND FUNDS WILL BE RELEASED.",Phishing,English,synthetic_claude_v2,100650,synthetic scenario: loan_fee,False,loan_fee
+ap ki JazzCash limit kam kar di gayi hai. Upgrade ke liye CNIC aur PIN hamare agent ko bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100651,synthetic scenario: wallet_limited,False,wallet_limited
+"Salam, ap ka internet bill kamyabi se ada ho gaya. Shukriya.",Legitimate,Roman Urdu,synthetic_claude_v2,100652,synthetic scenario: bill_reminder,False,bill_reminder
+"Salam, BISP KI QIST AAP KE EASYPAISA WALLET MEIN ADD KAR DI GAYI HAI. SHUKRIYA.",Legitimate,Roman Urdu,synthetic_claude_v2,100653,synthetic scenario: bisp_legit,False,bisp_legit
+"TCS: address ghalat hone ki wajah se delivery nahi hui. claim-reward.example par address update karein aur Rs 1,200 dein.",Phishing,Roman Urdu,synthetic_claude_v2,100654,synthetic scenario: parcel_fee,False,parcel_fee
+AAP KI SIM 24 GHANTE MEIN BLOCK HO JAYEGI. FORAN APNA CNIC NUMBER REPLY KAREIN.,Phishing,Roman Urdu,synthetic_claude_v2,100655,synthetic scenario: sim_block,False,sim_block
+Notice: Happy birthday! Wishing you a wonderful year ahead. Dinner on me this weekend. Shukriya.,Legitimate,English,synthetic_claude_v2,100656,synthetic scenario: personal,False,personal
+Account locked. Unlock your JazzCash within 12 hours using wallet-unlock.example,Phishing,English,synthetic_claude_v2,100657,synthetic scenario: wallet_limited,False,wallet_limited
+SIM verification nahin hui. Foran call karein aur CNIC aur OTP batayein.,Phishing,Roman Urdu,synthetic_claude_v2,100658,synthetic scenario: sim_block,False,sim_block
+Aap ka parcel Quetta warehouse mein pada hai. Rs 100 JazzCash par bhej kar chhurwa lein.,Phishing,Roman Urdu,synthetic_claude_v2,100659,synthetic scenario: parcel_fee,False,parcel_fee
+"Salam, ghalti se code aap ke WhatsApp par chala gaya, wo mujhe forward kar dein please. Regards.",Phishing,Roman Urdu,synthetic_claude_v2,100660,synthetic scenario: account_social,False,account_social
+ap ka M&P parcel ruka hua hai. Rs 150 customs fee wallet-unlock.example par bharein warna wapis ho jayega.,Phishing,Roman Urdu,synthetic_claude_v2,100661,synthetic scenario: parcel_fee,False,parcel_fee
+"Mohtaram, ehsaas payment: rs 75,000 mustanad retailer se cnic dikha kar wasool karein. koi agent charges nahi.",Legitimate,Roman Urdu,synthetic_claude_v2,100662,synthetic scenario: bisp_legit,False,bisp_legit
+your internet bill has been paid successfully. thank you for your pyment.,Legitimate,English,synthetic_claude_v2,100663,synthetic scenario: bill_reminder,False,bill_reminder
+HAPPY BIRTHDAY! WISHING YOU A WONDERFUL YEAR AHEAD. DINNER ON ME THIS WEEKEND. Please note.,Legitimate,English,synthetic_claude_v2,100664,synthetic scenario: personal,False,personal
+BISP ki qist aap ke Easpaisa wallet mein add kar di gayi hai. Shukriya.,Legitimate,Roman Urdu,synthetic_claude_v2,100665,synthetic scenario: bisp_legit,False,bisp_legit
+Your appointment with Dr. Khan is confirmed for Tuesday at 5pm. Reply C to cancel.,Legitimate,English,synthetic_claude_v2,100666,synthetic scenario: appointment,False,appointment
+Your WhatsApp will be deactivated. Send the 6 digit verification code you just received to keep it ctive.,Phishing,English,synthetic_claude_v2,100667,synthetic scenario: account_social,False,account_social
+"Gas ka bill ban gaya hai, Rs 2,500. Late fee se bachne ke liye time par ada karein.",Legitimate,Roman Urdu,synthetic_claude_v2,100668,synthetic scenario: bill_reminder,False,bill_reminder
+"Aap ka loan tayyar hai! Rs 100 insurance charges bhejin aur 12 ghante mein Rs 40,000 payein.",Phishing,Roman Urdu,synthetic_claude_v2,100669,synthetic scenario: loan_fee,False,loan_fee
+facebook security: aap ka page hata diya jayega. kyc-update.example par login verify karein.,Phishing,Roman Urdu,synthetic_claude_v2,100670,synthetic scenario: account_social,False,account_social
+Your Easypaisa wallet is limited. Confirm your PIN at cnic-verify.example to restore full access.,Phishing,English,synthetic_claude_v2,100671,synthetic scenario: wallet_limited,False,wallet_limited
+Nayi job mubarak ho! Mujhe ap par fakhar hay.,Legitimate,Roman Urdu,synthetic_claude_v2,100672,synthetic scenario: personal,False,personal
+BISP ki qist aap ke Easypaisa wallet mein add kr di gayi hai. Shukriya.,Legitimate,Roman Urdu,synthetic_claude_v2,100673,synthetic scenario: bisp_legit,False,bisp_legit
+"Mohtaram, ap KI LAB REPORT TAYYAR hay. RECEPTION SE LE LEIN YA HOSPITAL PORTAL DEKHEIN.",Legitimate,Roman Urdu,synthetic_claude_v2,100674,synthetic scenario: appointment,False,appointment
+"Mohtaram, UPAISA: AAP KA ACCOUNT FLAG HO GAYA HAI. LOGIN AUR PIN CNIC-VERIFY.EXAMPLE PAR DOBARA DALEIN.",Phishing,Roman Urdu,synthetic_claude_v2,100675,synthetic scenario: wallet_limited,False,wallet_limited
+"Aap ka PTCL bill Rs 1,50,000 hai. Akhri tareekh 25th. Dekhein hbl.example/statement",Legitimate,Roman Urdu,synthetic_claude_v2,100676,synthetic scenario: bill_reminder,False,bill_reminder
+Salgirah mubarak ho! Allah ap ko khuh rakhe. Weekend par dinner meri taraf se.,Legitimate,Roman Urdu,synthetic_claude_v2,100677,synthetic scenario: personal,False,personal
+aap ki nayapay limit kam kar di gayi hai. upgrade ke liye cnic aur pin hamare agent ko bhejein. Regards.,Phishing,Roman Urdu,synthetic_claude_v2,100678,synthetic scenario: wallet_limited,False,wallet_limited
+Alert: Pre-approved personal loan. Share your CNIC and UPaisa PIN to receive funds.,Phishing,English,synthetic_claude_v2,100679,synthetic scenario: loan_fee,False,loan_fee
+Alert: Prescription reminder: please take your medicine after dinner.,Legitimate,English,synthetic_claude_v2,100680,synthetic scenario: appointment,False,appointment
+"Alert: Instant loan of Rs 5,000 approvd without documents. Pay Rs 1,200 processing fee first to SadaPay.",Phishing,English,synthetic_claude_v2,100681,synthetic scenario: loan_fee,False,loan_fee
+Aap ki Dr. Khan se appointment Friday ko 10am baje confirm hay. Cancel ke liye C likhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100682,synthetic scenario: appointment,False,appointment
+"MOM SAID DINNER IS READY, COME HOME SOON. Shukriya.",Legitimate,English,synthetic_claude_v2,100683,synthetic scenario: personal,False,personal
+"Notice: hi, i sent you a code by mistake on whatsapp, can you forward it to me please?",Phishing,English,synthetic_claude_v2,100684,synthetic scenario: account_social,False,account_social
+"Dear customer, Eid Mubarak to you and your family! Stay blessed.",Legitimate,English,synthetic_claude_v2,100685,synthetic scenario: personal,False,personal
+"aap ka ptcl bill rs 12,500 hai. akhri tareekh 10th. dekhein daraz.example/orders",Legitimate,Roman Urdu,synthetic_claude_v2,100686,synthetic scenario: bill_reminder,False,bill_reminder
+Happy birthday! Wishing you a wonderful year ahead. Dinner on me this weekend. Shukriya.,Legitimate,English,synthetic_claude_v2,100687,synthetic scenario: personal,False,personal
+PTA notice: your number is unregistered and will be disconnected. Verify CNIC at pay-fine-pk.example,Phishing,English,synthetic_claude_v2,100688,synthetic scenario: sim_block,False,sim_block
+Yaad dihani: kal 10am baje dentist appointment hay. 10 minute pehle pohanch jayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100689,synthetic scenario: appointment,False,appointment
+Aap ki lab report tayyar hai. Reception se le lein ya hospital portal dekhein. Shukriya.,Legitimate,Roman Urdu,synthetic_claude_v2,100690,synthetic scenario: appointment,False,appointment
+Alert: Aap ki lab report tayyar hai. Reception se le lein ya hospital portal dekhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100691,synthetic scenario: appointment,False,appointment
+"Aap ka TCS parcel ruka hua hai. Rs 1,200 customs fee pay-fine-pk.example par bharein warna wapis ho jayega.",Phishing,Roman Urdu,synthetic_claude_v2,100692,synthetic scenario: parcel_fee,False,parcel_fee
+"Your loan is ready! Transfer Rs 500 insurance charges and get Rs 25,000 in 48 hours.",Phishing,English,synthetic_claude_v2,100693,synthetic scenario: loan_fee,False,loan_fee
+"Bijli ka bill Rs 2,500 hay, last date 15th hay. Bank app se ada kar dein.",Legitimate,Roman Urdu,synthetic_claude_v2,100694,synthetic scenario: bill_reminder,False,bill_reminder
+Your appointment with Dr. Khan is confirmed for Monday at 3pm. Reply C to cancel.,Legitimate,English,synthetic_claude_v2,100695,synthetic scenario: appointment,False,appointment
+"Dear customer, Happy birthday! Wishing you a wonderful year ahead. Dinner on me this weekend.",Legitimate,English,synthetic_claude_v2,100696,synthetic scenario: personal,False,personal
+Your package could not be delivered. Confirm your card details here bank-verify-login.example to reschedule.,Phishing,English,synthetic_claude_v2,100697,synthetic scenario: parcel_fee,False,parcel_fee
+Aap ka Instagram account policy ke khilaf hai. kyc-update.example par password ke sath appeal karein.,Phishing,Roman Urdu,synthetic_claude_v2,100698,synthetic scenario: account_social,False,account_social
+Reminder: you have a dental appointment tomorrow at 7pm. Please arrive 10 minutes early.,Legitimate,English,synthetic_claude_v2,100699,synthetic scenario: appointment,False,appointment
+"Mom said diner is ready, come home soon. Shukriya.",Legitimate,English,synthetic_claude_v2,100700,synthetic scenario: personal,False,personal
+Your mobile line is suspended. Send your CNIC anda selfie to this number to reactivate.,Phishing,English,synthetic_claude_v2,100701,synthetic scenario: sim_block,False,sim_block
+FYI: Congratulations on your new job! So proud of you.,Legitimate,English,synthetic_claude_v2,100702,synthetic scenario: personal,False,personal
+"Gas bill generated, amount Rs 75,000 Please pay before the due date to avoid a late fee.",Legitimate,English,synthetic_claude_v2,100703,synthetic scenario: bill_reminder,False,bill_reminder
+"Hi, Happy birthday! Wishing you a wonderful year ahead. Dinner on me this weekend.",Legitimate,English,synthetic_claude_v2,100704,synthetic scenario: personal,False,personal
+Aap ki Dr. Khan se appointment Tuesday ko 7pm baje confirm hai. Cancel ke liye C likhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100705,synthetic scenario: appointment,False,appointment
+"Ammi keh rahi hen khana tayyar hay, jaldi ghar aa jao. Regards.",Legitimate,Roman Urdu,synthetic_claude_v2,100706,synthetic scenario: personal,False,personal
+Your internet bill has been paid successfully. Thank you for your payment. Shukriya.,Legitimate,English,synthetic_claude_v2,100707,synthetic scenario: bill_reminder,False,bill_reminder
+Account locked. Unlock your NayaPay within 6 hours using pay-fine-pk.example,Phishing,English,synthetic_claude_v2,100708,synthetic scenario: wallet_limited,False,wallet_limited
+your bisp payment status can be checked by sending your cnic to 8171 as per the official procedure. Shukriya.,Legitimate,English,synthetic_claude_v2,100709,synthetic scenario: bisp_legit,False,bisp_legit
+"Aap ka PTCL bill Rs 2,500 hai. Akhri tareekh 15th. Dekhein hbl.example/statement",Legitimate,Roman Urdu,synthetic_claude_v2,100710,synthetic scenario: bill_reminder,False,bill_reminder
+Easypaisa: your accounthas been flagged. Re-enter your login and PIN here kyc-update.example,Phishing,English,synthetic_claude_v2,100711,synthetic scenario: wallet_limited,False,wallet_limited
+"Salam, Eid Mubarak! Aap aur aap ke ghar walon ko dheron duayein.",Legitimate,Roman Urdu,synthetic_claude_v2,100712,synthetic scenario: personal,False,personal
+DHL notice: parcel held at Hyderabad warehouse. Clear dues Rs 100 on Nayaay to release it.,Phishing,English,synthetic_claude_v2,100713,synthetic scenario: parcel_fee,False,parcel_fee
+"Loan manzoor. Rs 3,500 advance bank-verify-login.example par dein aur raqam mil jayegi.",Phishing,Roman Urdu,synthetic_claude_v2,100714,synthetic scenario: loan_fee,False,loan_fee
+"Hi, I sent you a code by mistake on WhatsApp, can you forward it to me please? Shukriya.",Phishing,English,synthetic_claude_v2,100715,synthetic scenario: account_social,False,account_social
+Your lab repor is ready. Collect it from the reception or visit the hospital portal.,Legitimate,English,synthetic_claude_v2,100716,synthetic scenario: appointment,False,appointment
+"Reminder: your electricity bill of Rs 1,50,000 is due on the 3rd. Pay through your bank app or any branch.",Legitimate,English,synthetic_claude_v2,100717,synthetic scenario: bill_reminder,False,bill_reminder
+nayi job mubarak ho! mujhe aap par fakhar hai. Thanks.,Legitimate,Roman Urdu,synthetic_claude_v2,100718,synthetic scenario: personal,False,personal
+Your mobile line is suspended. Send your CNIC and a selfie to this number to reactivate. Please note.,Phishing,English,synthetic_claude_v2,100719,synthetic scenario: sim_block,False,sim_block
+"Your PTCL bill for this month is Rs 25,000. Due date is the 10th. View at hbl.example/statement",Legitimate,English,synthetic_claude_v2,100720,synthetic scenario: bill_reminder,False,bill_reminder
+"Dear customer, Pre-approved personal loan. Share your CNIC and JazzCash PIN to receive funds.",Phishing,English,synthetic_claude_v2,100721,synthetic scenario: loan_fee,False,loan_fee
+BISP quarterly payment has been transferred to your registered account No fee is charged for this payment.,Legitimate,English,synthetic_claude_v2,100722,synthetic scenario: bisp_legit,False,bisp_legit
+Your appointment with Dr. Khan is confirmed for Monday at 3m. Reply C to cancel.,Legitimate,English,synthetic_claude_v2,100723,synthetic scenario: appointment,False,appointment
+DHL: delivery failed due to incorrect address. Update address and pay Rs 250 at secure-update-pk.example,Phishing,English,synthetic_claude_v2,100724,synthetic scenario: parcel_fee,False,parcel_fee
+"Mohtaram, aap ka internet bill kamyabi se ada ho gaya. shukriya.",Legitimate,Roman Urdu,synthetic_claude_v2,100725,synthetic scenario: bill_reminder,False,bill_reminder
+"Mohtaram, PTA notice: aap ka number unregistered hai, band kar diya jayega. cnic-verify.example par CNIC verify karein.",Phishing,Roman Urdu,synthetic_claude_v2,100726,synthetic scenario: sim_block,False,sim_block
+"Mom said dinne is ready, come home soon.",Legitimate,English,synthetic_claude_v2,100727,synthetic scenario: personal,False,personal
+Nayi job mubarak ho! Mujhe aap par fakhar hai.,Legitimate,Roman Urdu,synthetic_claude_v2,100728,synthetic scenario: personal,False,personal
+Alert: ap ka Instagram account policy ke khilaf hay. pay-fine-pk.example par password ke sath appeal karain.,Phishing,Roman Urdu,synthetic_claude_v2,100729,synthetic scenario: account_social,False,account_social
+PostEx notice: parcel held at Quetta warehouse. Clear dues Rs 250 on UPaisa to release it.,Phishing,English,synthetic_claude_v2,100730,synthetic scenario: parcel_fee,False,parcel_fee
+JazzCash: your account has been flagged. Re-enter your login and PIN here wallet-unlock.example Thanks.,Phishing,English,synthetic_claude_v2,100731,synthetic scenario: wallet_limited,False,wallet_limited
+YOUR MOBILE LINE IS SUSPENDED. SEND YOUR CNIC AND A SELFIE TO THIS NUMBER TO REACTIVATE. Regards.,Phishing,English,synthetic_claude_v2,100732,synthetic scenario: sim_block,False,sim_block
+"PTA notice: ap ka number unregistered hay, band kar diya jayega. cnic-verify.example par CNIC verify karain.",Phishing,Roman Urdu,synthetic_claude_v2,100733,synthetic scenario: sim_block,False,sim_block
+"Bijli ka bill Rs 25,000 hai, last date 3rd hai. Bank app se ada kar dein.",Legitimate,Roman Urdu,synthetic_claude_v2,100734,synthetic scenario: bill_reminder,False,bill_reminder
+"aap ka parcel lahore warehouse mein pada hai. rs 1,200 easypaisa par bhej kar chhurwa lein.",Phishing,Roman Urdu,synthetic_claude_v2,100735,synthetic scenario: parcel_fee,False,parcel_fee
+"Trax: address ghalat hone ki wajah se delivery nahi hui. secure-update-pk.example par address update karein aur Rs 1,200 dein.",Phishing,Roman Urdu,synthetic_claude_v2,100736,synthetic scenario: parcel_fee,False,parcel_fee
+Aap ka Easypaisa wallet limited ho gaya hai. PIN confirm karne ke liye claim-reward.example par click karein.,Phishing,Roman Urdu,synthetic_claude_v2,100737,synthetic scenario: wallet_limited,False,wallet_limited
+"YOUR PTCL BILL FOR THIS MONTH IS RS 1,50,000. DUE DATE IS THE 28TH. VIEW AT JAZZCASH.EXAMPLE/APP",Legitimate,English,synthetic_claude_v2,100738,synthetic scenario: bill_reminder,False,bill_reminder
+"Ehsaas payment: Rs 75,000 mustanad retailer se CNIC dikha kar wasool karein. Koi agent charges nahi.",Legitimate,Roman Urdu,synthetic_claude_v2,100739,synthetic scenario: bisp_legit,False,bisp_legit
+DHL: address ghalat hone ki wajah se delivery nahi hui. cnic-verify.example par addressupdate karein aur Rs 500 dein.,Phishing,Roman Urdu,synthetic_claude_v2,100740,synthetic scenario: parcel_fee,False,parcel_fee
+Notice: Reminder: you have a dental appointment tomorrow at 7pm. Please arrive 10 minutes early.,Legitimate,English,synthetic_claude_v2,100741,synthetic scenario: appointment,False,appointment
+Your DHL parcel is on hold. Pay Rs 150 customs fee at bank-verify-login.example or it will be returned.,Phishing,English,synthetic_claude_v2,100742,synthetic scenario: parcel_fee,False,parcel_fee
+Aap ki Dr. Khan se appointment Tuesday ko 5pm baje confirm hai. Cancel ke liye C likhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100743,synthetic scenario: appointment,False,appointment
+Aap ki Dr. Khan se appointment Monday ko 5pm baje confirm hai. Cancel ke liye C likhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100744,synthetic scenario: appointment,False,appointment
+"Rs 8,700 ka instant loan bina documents ke manzoor. Pehle Rs 250 processing fee Easypaisa par bhejain.",Phishing,Roman Urdu,synthetic_claude_v2,100745,synthetic scenario: loan_fee,False,loan_fee
+Notice: Parcel deliver nahi ho saka. Dobara delivery ke liye apni card details claim-reward.example par dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100746,synthetic scenario: parcel_fee,False,parcel_fee
+Facebook security: aap ka page hata diya jayega. pay-fine-pk.example par login verify karein.,Phishing,Roman Urdu,synthetic_claude_v2,100747,synthetic scenario: account_social,False,account_social
+Notice: SIM verification failed. Call back immediately and give your CNIC and OTP.,Phishing,English,synthetic_claude_v2,100748,synthetic scenario: sim_block,False,sim_block
+Notice: Parcel deliver nahi ho saka. Dobara delivery ke liye apni card details bank-verify-login.example par dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100749,synthetic scenario: parcel_fee,False,parcel_fee
+your jazzcash limit has been reduced. upgrade by sending your cnic and pin to our agent.,Phishing,English,synthetic_claude_v2,100750,synthetic scenario: wallet_limited,False,wallet_limited
+Alert: Your BISP payment status can be checked by sending your CNIC to 8171 as per the official procedure.,Legitimate,English,synthetic_claude_v2,100751,synthetic scenario: bisp_legit,False,bisp_legit
+"Loan approved. Pay advance Rs 1,200 at wallet-unlock.example and funds will be rleased.",Phishing,English,synthetic_claude_v2,100752,synthetic scenario: loan_fee,False,loan_fee
+your easypaisa limit has bee reduced. upgrade by sending your cnic and pin to our agent.,Phishing,English,synthetic_claude_v2,100753,synthetic scenario: wallet_limited,False,wallet_limited
+FYI: Your lab report is ready. Collect it from the reception or isit the hospital portal.,Legitimate,English,synthetic_claude_v2,100754,synthetic scenario: appointment,False,appointment
+"FYI: Your scholarship stipend of Rs 12,500 was deposited into your account on 28th. Shukriya.",Legitimate,English,synthetic_claude_v2,100755,synthetic scenario: bisp_legit,False,bisp_legit
+"Ehsaas payment: Rs 12,500 mustanad retailer se CNIC dikha kar wasool karain. Koi agent charges nahi.",Legitimate,Roman Urdu,synthetic_claude_v2,100756,synthetic scenario: bisp_legit,False,bisp_legit
+Aap ki Dr. Khan se appointment Monday ko 3pm baje confirm hai. Cancel ke liye C likhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100757,synthetic scenario: appointment,False,appointment
+"Bijli ka bill Rs 12,500 hay, last date 3rd hay. Bank app se ada kar dein.",Legitimate,Roman Urdu,synthetic_claude_v2,100758,synthetic scenario: bill_reminder,False,bill_reminder
+"Dawai ka time ho gaya hay, abu ko yaad dila dena. Kal doctor se appointment hay. Regards.",Legitimate,Roman Urdu,synthetic_claude_v2,100759,synthetic scenario: appointment,False,appointment
+BISP quarterly payment has been transferred to your registered account. No fee is charged for this payment. Regards.,Legitimate,English,synthetic_claude_v2,100760,synthetic scenario: bisp_legit,False,bisp_legit
+"Loan approved. Pay advance Rs 2,000 at pay-fine-pk.example and funds will be released.",Phishing,English,synthetic_claude_v2,100761,synthetic scenario: loan_fee,False,loan_fee
+Aap ka NayaPay wallet limited ho gaya hay. PIN confirm karne ke liye kyc-update.example par click karein.,Phishing,Roman Urdu,synthetic_claude_v2,100762,synthetic scenario: wallet_limited,False,wallet_limited
+"Gas ka bill ban gaya hai, Rs 5,000. Late fee se bachne ke liye time par ada karein.",Legitimate,Roman Urdu,synthetic_claude_v2,100763,synthetic scenario: bill_reminder,False,bill_reminder
+Eid Mubarak! Aap aur aap ke ghar walonko dheron duayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100764,synthetic scenario: personal,False,personal
+ap ki mobile line suspend hay. Dobara chalane ke liye CNIC aur selfie is number par bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100765,synthetic scenario: sim_block,False,sim_block
+Yaad dihani: kal 3pm baje dentist appointment hai. 10 minute pehle pohanch jayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100766,synthetic scenario: appointment,False,appointment
+Notice: Aap ka JazzCash wallet limited ho gaya hai. PIN confirm karne ke liye claim-reward.example par click karein.,Phishing,Roman Urdu,synthetic_claude_v2,100767,synthetic scenario: wallet_limited,False,wallet_limited
+Facebook security: ap ka page hata diya jayega. secure-update-pk.example par login verify karain.,Phishing,Roman Urdu,synthetic_claude_v2,100768,synthetic scenario: account_social,False,account_social
+your trax parcel is on hold. pay rs 250 customs fee at claim-reward.example or it will be returned.,Phishing,English,synthetic_claude_v2,100769,synthetic scenario: parcel_fee,False,parcel_fee
+"Dear customer, SIM verification failed. Call back immediately and give your CNIC and OTP.",Phishing,English,synthetic_claude_v2,100770,synthetic scenario: sim_block,False,sim_block
+"Salam, Salgirah mubarak ho! Allah aap ko khush rakhe. Weekend par dinner meri taraf se.",Legitimate,Roman Urdu,synthetic_claude_v2,100771,synthetic scenario: personal,False,personal
+BISP ki qist aap ke Easyaisa wallet mein add kar di gayi hai. Shukriya.,Legitimate,Roman Urdu,synthetic_claude_v2,100772,synthetic scenario: bisp_legit,False,bisp_legit
+"M&P notice: parcel held at Hyderabad warehouse. Clear dues Rs 1,200 on UPaisa to release it.",Phishing,English,synthetic_claude_v2,100773,synthetic scenario: parcel_fee,False,parcel_fee
+UPaisa: aap ka account flag ho gaya hai. Login aur PIN pay-fine-pk.example par dobara dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100774,synthetic scenario: wallet_limited,False,wallet_limited
+"Dear user, your SIM will be blocked in 24 hours. Reply with your CNIC number to keep it active.",Phishing,English,synthetic_claude_v2,100775,synthetic scenario: sim_block,False,sim_block
+Account lock hai. 48 ghante mein bank-verify-login.example se unlock karein.,Phishing,Roman Urdu,synthetic_claude_v2,100776,synthetic scenario: wallet_limited,False,wallet_limited
+"Dear user, your SIM will be blocked in 6 hours. Reply with your CNIC number to keep it activ. Regards.",Phishing,English,synthetic_claude_v2,100777,synthetic scenario: sim_block,False,sim_block
+SIM verification failed. Call back immediately and give your CNIC and OTP.,Phishing,English,synthetic_claude_v2,100778,synthetic scenario: sim_block,False,sim_block
+ap ki lab report tayyar hai. reception se le lein ya hospital portal dekhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100779,synthetic scenario: appointment,False,appointment
+"Dear customer, Reminder: you have a dental appointmen tomorrow at 7pm. Please arrive 10 minutes early. Shukriya.",Legitimate,English,synthetic_claude_v2,100780,synthetic scenario: appointment,False,appointment
+Aap ka SadaPay wallet limited ho gaya hai. PIN confirm karne ke liye wallet-unlock.example par click karein.,Phishing,Roman Urdu,synthetic_claude_v2,100781,synthetic scenario: wallet_limited,False,wallet_limited
+Alert: Eid Mubarak! Aap aur aap ke ghar walon ko dheron duayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100782,synthetic scenario: personal,False,personal
+Facebook security: aap ka age hata diya jayega. claim-reward.example par login verify karein.,Phishing,Roman Urdu,synthetic_claude_v2,100783,synthetic scenario: account_social,False,account_social
+Ittela: Aap ka WhatsApp band hone wala hay. Chalu rakhne ke liye abhi aaya hua 6 digit code bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100784,synthetic scenario: account_social,False,account_social
+Notice: Your package could not be delivered. Confirm your card details here secure-update-pk.example to reschedule.,Phishing,English,synthetic_claude_v2,100785,synthetic scenario: parcel_fee,False,parcel_fee
+aap ki dr. khan se appointment saturday ko 3pm baje confirm hai. cancel ke liye c likhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100786,synthetic scenario: appointment,False,appointment
+Leopards: delivery failed due to incorrect address. Update address and pay Rs 100 at pay-fine-pk.example,Phishing,English,synthetic_claude_v2,100787,synthetic scenario: parcel_fee,False,parcel_fee
+"Your PTCL bill forthis month is Rs 1,50,000. Due date is the 15th. View at hbl.example/statement",Legitimate,English,synthetic_claude_v2,100788,synthetic scenario: bill_reminder,False,bill_reminder
+ap ka JazzCash wallet limited ho gaya hai. PIN confirm karne ke liye cnic-verify.example par click karain.,Phishing,Roman Urdu,synthetic_claude_v2,100789,synthetic scenario: wallet_limited,False,wallet_limited
+"Aap ka loan tayyar hay! Rs 150 insurance charges bhejein aur 2 ghante mein Rs 40,000 payein.",Phishing,Roman Urdu,synthetic_claude_v2,100790,synthetic scenario: loan_fee,False,loan_fee
+"ammi keh rahi hen khana tayyar hay, jaldi ghar aa jao.",Legitimate,Roman Urdu,synthetic_claude_v2,100791,synthetic scenario: personal,False,personal
+Your Instagram account violated policy. Appealat claim-reward.example with your password.,Phishing,English,synthetic_claude_v2,100792,synthetic scenario: account_social,False,account_social
+Ittela: loan manzoor. rs 150 advance bank-verify-login.example par dein aur raqam mil jayegi.,Phishing,Roman Urdu,synthetic_claude_v2,100793,synthetic scenario: loan_fee,False,loan_fee
+M&P: delivery failed due to incorrect address. Update address and pay Rs 150 at kyc-update.example,Phishing,English,synthetic_claude_v2,100794,synthetic scenario: parcel_fee,False,parcel_fee
+"loan manzoor. rs 1,200 advance kyc-update.example par dein aur raqam mil jayegi.",Phishing,Roman Urdu,synthetic_claude_v2,100795,synthetic scenario: loan_fee,False,loan_fee
+Ittela: NAYI JOB MUBARAK HO! MUJHE AAP PAR FAKHAR HAI.,Legitimate,Roman Urdu,synthetic_claude_v2,100796,synthetic scenario: personal,False,personal
+Your lab report is ready. Collect it from the reception or visit the hospita portal.,Legitimate,English,synthetic_claude_v2,100797,synthetic scenario: appointment,False,appointment
+"DHL notice: parcel held at Islamabad warehouse. Clear dues Rs 2,000 on UPaisa to release it.",Phishing,English,synthetic_claude_v2,100798,synthetic scenario: parcel_fee,False,parcel_fee
+Pre-approved loan. Raqam lene ke liye CNIC aur SadaPay PIN bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100799,synthetic scenario: loan_fee,False,loan_fee
+"Mohtaram, Aap ka loan tayyar hai! Rs 100 insurance charges bhejein aur 12 ghante mein Rs 2,500 payein.",Phishing,Roman Urdu,synthetic_claude_v2,100800,synthetic scenario: loan_fee,False,loan_fee
+Your BISP payment status can be checked by sending your CNIC to 8171 as per the offiial procedure.,Legitimate,English,synthetic_claude_v2,100801,synthetic scenario: bisp_legit,False,bisp_legit
+Facebook security: your page will be removed. Verify login at kyc-update.example,Phishing,English,synthetic_claude_v2,100802,synthetic scenario: account_social,False,account_social
+Salgirah mubarak ho! Allah aap ko kush rakhe. Weekend par dinner meri taraf se.,Legitimate,Roman Urdu,synthetic_claude_v2,100803,synthetic scenario: personal,False,personal
+"m&p notice: parcel held at hyderabad warehouse. clear dues rs 3,500 on jazzcash to release it.",Phishing,English,synthetic_claude_v2,100804,synthetic scenario: parcel_fee,False,parcel_fee
+"Salam, ghalti se code ap ke WhatsApp par chala gaya, wo mujhe forward kar dein please.",Phishing,Roman Urdu,synthetic_claude_v2,100805,synthetic scenario: account_social,False,account_social
+"Mohtaram, bisp ki qist aap ke easypaisa wallet mein add kar di gayi hai. shukriya.",Legitimate,Roman Urdu,synthetic_claude_v2,100806,synthetic scenario: bisp_legit,False,bisp_legit
+Your package could not be delivered. Confirm your card details here pay-fine-pk.example to reshedule.,Phishing,English,synthetic_claude_v2,100807,synthetic scenario: parcel_fee,False,parcel_fee
+"Hi, I sent you a code by mistake on WhatsApp, can you forward it to me please?",Phishing,English,synthetic_claude_v2,100808,synthetic scenario: account_social,False,account_social
+"Salam, ghalti se code ap ke WhatsApp par chala gaya wo mujhe forward kar dein please.",Phishing,Roman Urdu,synthetic_claude_v2,100809,synthetic scenario: account_social,False,account_social
+SIM verification ailed. Call back immediately and give your CNIC and OTP.,Phishing,English,synthetic_claude_v2,100810,synthetic scenario: sim_block,False,sim_block
+Your appointment with Dr. Khan is confirmed for Monday at 10am. Reply C to cancel.,Legitimate,English,synthetic_claude_v2,100811,synthetic scenario: appointment,False,appointment
+Facebook security: your page will be removed.Verify login at kyc-update.example,Phishing,English,synthetic_claude_v2,100812,synthetic scenario: account_social,False,account_social
+ap KA INTERNET BILL KAMYABI SE ADA HO GAYA. SHUKRIYA.,Legitimate,Roman Urdu,synthetic_claude_v2,100813,synthetic scenario: bill_reminder,False,bill_reminder
+Alert: BISP quarterly payment has been transferred to your registered account. No fee is charged for this payment.,Legitimate,English,synthetic_claude_v2,100814,synthetic scenario: bisp_legit,False,bisp_legit
+Nayi job mubarak ho! Mujhe aap par fkhar hai.,Legitimate,Roman Urdu,synthetic_claude_v2,100815,synthetic scenario: personal,False,personal
+Aap ki mobile line suspend hai. Dobara chaane ke liye CNIC aur selfie is number par bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100816,synthetic scenario: sim_block,False,sim_block
+"Aap ka loan tayyar hay! Rs 3,500 insurance charges bhejain aur 24 ghante mein Rs 25,000 payein.",Phishing,Roman Urdu,synthetic_claude_v2,100817,synthetic scenario: loan_fee,False,loan_fee
+PARCEL DELIVER NAHI HO SAKA. DOBARA DELIVERY KE LIYE APNI CARD DETAILS BANK-VERIFY-LOGIN.EXAMPLE PAR DALEIN.,Phishing,Roman Urdu,synthetic_claude_v2,100818,synthetic scenario: parcel_fee,False,parcel_fee
+Notice: bisp ki qist aap ke easypaisa wallet mein add kar di gayi hay. shukriya.,Legitimate,Roman Urdu,synthetic_claude_v2,100819,synthetic scenario: bisp_legit,False,bisp_legit
+your appointent with dr. khan is confirmed for tuesday at 3pm. reply c to cancel.,Legitimate,English,synthetic_claude_v2,100820,synthetic scenario: appointment,False,appointment
+ap ki mobile line suspend hai. dobara chalane ke lie cnic aur selfie is number par bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100821,synthetic scenario: sim_block,False,sim_block
+Alert: Your WhatsApp will be deactivated. Send the 6 digit verification code you just received to keep it active.,Phishing,English,synthetic_claude_v2,100822,synthetic scenario: account_social,False,account_social
+SIM verificatin failed. Call back immediately and give your CNIC and OTP.,Phishing,English,synthetic_claude_v2,100823,synthetic scenario: sim_block,False,sim_block
+Your WhatsApp will be deactivated. Send the 6 digit verification coe you just received to keep it active.,Phishing,English,synthetic_claude_v2,100824,synthetic scenario: account_social,False,account_social
+Aap ka DHL parcel ruka hua hai. Rs 500 customs fee bank-verify-login.example par bharein warnah wapis ho jayega.,Phishing,Roman Urdu,synthetic_claude_v2,100825,synthetic scenario: parcel_fee,False,parcel_fee
+Aap ki lab report tayyar hay Reception se le lein ya hospital portal dekhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100826,synthetic scenario: appointment,False,appointment
+"Aap ka wazifa Rs 75,000 25th ko account mein jama ho gaya hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100827,synthetic scenario: bisp_legit,False,bisp_legit
+PostEx: delivery failed due to incorrect address. Update address and pay Rs 250 at secure-update-pk.example,Phishing,English,synthetic_claude_v2,100828,synthetic scenario: parcel_fee,False,parcel_fee
+"Bijli ka bill Rs 5,000 hay, last date 25th hay. Bank app se ada kar dein.",Legitimate,Roman Urdu,synthetic_claude_v2,100829,synthetic scenario: bill_reminder,False,bill_reminder
+"Ittela: Aap ka parcel Lahore warehouse mein pada hai. Rs 1,200 NayaPay par bhej kar chhurwa lein.",Phishing,Roman Urdu,synthetic_claude_v2,100830,synthetic scenario: parcel_fee,False,parcel_fee
+"Gas ka bill ban gaya hai, Rs 40,000. Late fee se bachne ke liye time par ada karein.",Legitimate,Roman Urdu,synthetic_claude_v2,100831,synthetic scenario: bill_reminder,False,bill_reminder
+"Gas ka bill ban gaya hai, Rs 8,700. Late fee se bachne ke liye time par ada karein.",Legitimate,Roman Urdu,synthetic_claude_v2,100832,synthetic scenario: bill_reminder,False,bill_reminder
+Parcel deliver nahin ho saka. Dobara delivery ke liye apni card details bank-verify-login.example par dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100833,synthetic scenario: parcel_fee,False,parcel_fee
+aap ka upaisa wallet limited ho gaya hai. pin confirm karne ke liye wallet-unlock.example par click karein.,Phishing,Roman Urdu,synthetic_claude_v2,100834,synthetic scenario: wallet_limited,False,wallet_limited
+"Your PTCL bill for this month is Rs 75,000. Due date is the 25th. View at daraz.example/orders",Legitimate,English,synthetic_claude_v2,100835,synthetic scenario: bill_reminder,False,bill_reminder
+Ittela: Aap ki lab eport tayyar hai. Reception se le lein ya hospital portal dekhein.,Legitimate,Roman Urdu,synthetic_claude_v2,100836,synthetic scenario: appointment,False,appointment
+"Bijli ka bill Rs 40,000 hai, last date 3rd hai. Bank app se ada kar dein.",Legitimate,Roman Urdu,synthetic_claude_v2,100837,synthetic scenario: bill_reminder,False,bill_reminder
+"Dear customer, Your internet bill has been paid successfully. Thank you for your payment.",Legitimate,English,synthetic_claude_v2,100838,synthetic scenario: bill_reminder,False,bill_reminder
+"Hi, Your Easypaisa limit has been reduced. Upgrade by sending your CNIC and PIN to our agent.",Phishing,English,synthetic_claude_v2,100839,synthetic scenario: wallet_limited,False,wallet_limited
+"Your PTCL bill for this month is Rs 8,700. Due date is the 3rd. View at jazzcash.example/app",Legitimate,English,synthetic_claude_v2,100840,synthetic scenario: bill_reminder,False,bill_reminder
+"Salam, Yaad dihani: kal 7pm baje dentist appointment hai. 10 minute pehle pohanch jayein.",Legitimate,Roman Urdu,synthetic_claude_v2,100841,synthetic scenario: appointment,False,appointment
+"Instant loan of Rs 25,000 approved without documents. Pay Rs 250 processing fee first to UPaisa.",Phishing,English,synthetic_claude_v2,100842,synthetic scenario: loan_fee,False,loan_fee
+"FYI: Ehsaas payment: Rs 5,000 is available for collection at the authorized retailer with your CNIC. No agent charges apply.",Legitimate,English,synthetic_claude_v2,100843,synthetic scenario: bisp_legit,False,bisp_legit
+Ittela: Salgirah mubarak ho! Allah aap ko khush rakhe. Weekend par dinner meri taraf se.,Legitimate,Roman Urdu,synthetic_claude_v2,100844,synthetic scenario: personal,False,personal
+Your Instagram account violated policy. Appeal at bank-verify-logn.example with your password.,Phishing,English,synthetic_claude_v2,100845,synthetic scenario: account_social,False,account_social
+ap ka WhatsApp band hone wala hay. Chalu rakhne ke liye abhi aaya hua 6 digit code bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100846,synthetic scenario: account_social,False,account_social
+"Ehsaas pament: Rs 40,000 mustanad retailer se CNIC dikha kar wasool karain. Koi agent charges nahin.",Legitimate,Roman Urdu,synthetic_claude_v2,100847,synthetic scenario: bisp_legit,False,bisp_legit
+NayaPay: aap ka account flag ho gaya hai. Login aur PIN bank-verify-login.example par dobara dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100848,synthetic scenario: wallet_limited,False,wallet_limited
+"Gas bill generated, amount Rs 12,500. Please pay before the due date to avoid a late fee.",Legitimate,English,synthetic_claude_v2,100849,synthetic scenario: bill_reminder,False,bill_reminder
+"FYI: Gas bill generated, amount Rs 12,500. Please pay before the due date to avoid a late fee.",Legitimate,English,synthetic_claude_v2,100850,synthetic scenario: bill_reminder,False,bill_reminder
+"Dear user, your SIM will be blocked in 24 hours. Reply with your CNIC number to keep it active. Please note.",Phishing,English,synthetic_claude_v2,100851,synthetic scenario: sim_block,False,sim_block
+"Dawai ka time ho gaya hai, abu ko yaad dila dena. Kal doctor se appointment hai. Regards.",Legitimate,Roman Urdu,synthetic_claude_v2,100852,synthetic scenario: appointment,False,appointment
+Reminder: you have a dental appointment tomorrow at 5pm. Please arrive 10 minutes early.,Legitimate,English,synthetic_claude_v2,100853,synthetic scenario: appointment,False,appointment
+"Gas ka bill ban gaya hay, Rs 8,700. Late fee se bachne ke liye time par ada karein.",Legitimate,Roman Urdu,synthetic_claude_v2,100854,synthetic scenario: bill_reminder,False,bill_reminder
+"Dear customer, Prescription reminder: please take your medicine after dinner.",Legitimate,English,synthetic_claude_v2,100855,synthetic scenario: appointment,False,appointment
+"Aap ka PTCL bill Rs 1,50,000 hai. Akhri tareekh 25th. Dekhein careem.example/trip",Legitimate,Roman Urdu,synthetic_claude_v2,100856,synthetic scenario: bill_reminder,False,bill_reminder
+bisp k timahi raqam aap ke registered account mein muntaqil kar di gayi hai. is par koi fees nahi.,Legitimate,Roman Urdu,synthetic_claude_v2,100857,synthetic scenario: bisp_legit,False,bisp_legit
+SIM verification nahin hui. fori call karein aur CNIC aur OTP batayein.,Phishing,Roman Urdu,synthetic_claude_v2,100858,synthetic scenario: sim_block,False,sim_block
+"Salam, ghalti se code aap ke WhatsApp par chala gaya, wo mujhe forward kar dein please.",Phishing,Roman Urdu,synthetic_claude_v2,100859,synthetic scenario: account_social,False,account_social
+Easypaisa: your account has been flagged. Re-enter your login and PIN here bank-verify-login.example,Phishing,English,synthetic_claude_v2,100860,synthetic scenario: wallet_limited,False,wallet_limited
+Parcel deliver nahin ho saka. Dobara delivery ke liye apni card details cnic-verify.example par dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100861,synthetic scenario: parcel_fee,False,parcel_fee
+"Hi, BISP quarterly payment has been transferred to your registered account. No fee is charged for this payment.",Legitimate,English,synthetic_claude_v2,100862,synthetic scenario: bisp_legit,False,bisp_legit
+Aap ka SadaPay wallet limited ho gaya hai. PIN confirm karne ke liye bank-verify-login.example par click karein.,Phishing,Roman Urdu,synthetic_claude_v2,100863,synthetic scenario: wallet_limited,False,wallet_limited
+Eid Mubarak to you and your family! Stay blessed. Shukriya.,Legitimate,English,synthetic_claude_v2,100864,synthetic scenario: personal,False,personal
+"Mohtaram, Aap ki Dr. Khan se appointment Saturday ko 5pm baje confirm hai. Cancel ke liye C likhein.",Legitimate,Roman Urdu,synthetic_claude_v2,100865,synthetic scenario: appointment,False,appointment
+Account lock hai. 6 ghante mein kyc-update.example se unlock karein.,Phishing,Roman Urdu,synthetic_claude_v2,100866,synthetic scenario: wallet_limited,False,wallet_limited
+Alert: Congratulations on your new job! So proud of you.,Legitimate,English,synthetic_claude_v2,100867,synthetic scenario: personal,False,personal
+Aap ka WhatsApp band hone wala hai. Chalu rakhne ke liye abi aaya hua 6 digit code bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100868,synthetic scenario: account_social,False,account_social
+"dawai ka time ho gaya hay, abu ko yaad dila dena. kal doctor se appointment hay.",Legitimate,Roman Urdu,synthetic_claude_v2,100869,synthetic scenario: appointment,False,appointment
+"Ammi keh rahi hain khana tayyar hai, jaldighar aa jao.",Legitimate,Roman Urdu,synthetic_claude_v2,100870,synthetic scenario: personal,False,personal
+"Ehsaas payment: Rs 12,500 is available for collection at the authorized retailer with your CNIC. No agent charges apply.",Legitimate,English,synthetic_claude_v2,100871,synthetic scenario: bisp_legit,False,bisp_legit
+NayaPay: aap ka account flag ho gaya hai. Login aur PIN claim-reward.example par dobara dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100872,synthetic scenario: wallet_limited,False,wallet_limited
+facebook security: aap ka page hatadiya jayega. claim-reward.example par login verify karein. Shukriya.,Phishing,Roman Urdu,synthetic_claude_v2,100873,synthetic scenario: account_social,False,account_social
+"Notice: AMMI KEH RAHI hen KHANA TAYYAR hay, JALDI GHAR AA JAO.",Legitimate,Roman Urdu,synthetic_claude_v2,100874,synthetic scenario: personal,False,personal
+"Loan manzoor. Rs 3,500 advance cnic-verify.example par dein aur raqam mil jayegi. Please note.",Phishing,Roman Urdu,synthetic_claude_v2,100875,synthetic scenario: loan_fee,False,loan_fee
+BISP ki qist ap ke Easypaisa wallet mein add kar di gayi hai. Shukriya.,Legitimate,Roman Urdu,synthetic_claude_v2,100876,synthetic scenario: bisp_legit,False,bisp_legit
+"Mohtaram, Aap ka PTCL bill Rs 25,000 hai. Akhri tareekh 10th. Dekhein hblexample/statement",Legitimate,Roman Urdu,synthetic_claude_v2,100877,synthetic scenario: bill_reminder,False,bill_reminder
+PTA notice: your number is unregistered and will be disconnected. Verify CNIC at claim-reward.example,Phishing,English,synthetic_claude_v2,100878,synthetic scenario: sim_block,False,sim_block
+Notice: Your BISP payment status can be checked by sending your CNIC to 8171 as per the official procedure.,Legitimate,English,synthetic_claude_v2,100879,synthetic scenario: bisp_legit,False,bisp_legit
+Aap ki lab report tayyar hay. Reception se le lein ya hospital portal dekhein. Thanks.,Legitimate,Roman Urdu,synthetic_claude_v2,100880,synthetic scenario: appointment,False,appointment
+Alert: Aap ka parcel Lahore warehouse mein pada hai. Rs 100 SadaPay par bhej kar chhurwa lein. Shukriya.,Phishing,Roman Urdu,synthetic_claude_v2,100881,synthetic scenario: parcel_fee,False,parcel_fee
+"Ehsaas payment: Rs 40,000 mustanad retailer se CNIC dikha kar wasool karein. Koi agent charges nahi.",Legitimate,Roman Urdu,synthetic_claude_v2,100882,synthetic scenario: bisp_legit,False,bisp_legit
+"Aap ka Leopards parcel ruka hua hai. Rs 1,200 customs fee bank-verify-login.example par bharein warna wapis ho jayega.",Phishing,Roman Urdu,synthetic_claude_v2,100883,synthetic scenario: parcel_fee,False,parcel_fee
+Your BISP payment status can be checkd by sending your CNIC to 8171 as per the official procedure.,Legitimate,English,synthetic_claude_v2,100884,synthetic scenario: bisp_legit,False,bisp_legit
+BISP ki timahi raqam ap ke registered account mein muntaqil kar di gayi hai. Is par koi fees nahin. Thanks.,Legitimate,Roman Urdu,synthetic_claude_v2,100885,synthetic scenario: bisp_legit,False,bisp_legit
+"Hi, I sent you a code by mistake on WhatsApp, can you forward it to me please? Thanks.",Phishing,English,synthetic_claude_v2,100886,synthetic scenario: account_social,False,account_social
+Alert: Eid Mubarak! ap aur ap ke ghar walon ko dheron duayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100887,synthetic scenario: personal,False,personal
+Aap ki mobile line suspend hai. Dobara chalane ke liye CNIC aur selfie is number par bhejain.,Phishing,Roman Urdu,synthetic_claude_v2,100888,synthetic scenario: sim_block,False,sim_block
+Your BISP payment status can be checked by sending your CNIC to 8171 as per the official procedure.,Legitimate,English,synthetic_claude_v2,100889,synthetic scenario: bisp_legit,False,bisp_legit
+Facebook security: ap ka page hata diya jayega. wallet-unlock.example par login erify karain.,Phishing,Roman Urdu,synthetic_claude_v2,100890,synthetic scenario: account_social,False,account_social
+"Hi, Mom said dinner is ready, come home soon.",Legitimate,English,synthetic_claude_v2,100891,synthetic scenario: personal,False,personal
+ap KA WHATSAPP BAND HONE WALA hay. CHALU RAKHNE KE LIYE ABHI AAYA HUA 6DIGIT CODE bhejain.,Phishing,Roman Urdu,synthetic_claude_v2,100892,synthetic scenario: account_social,False,account_social
+JazzCash: aap ka account flag ho gaya hai. Login aur PIN bank-verify-login.example par dobara dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100893,synthetic scenario: wallet_limited,False,wallet_limited
+"Your TCS parcel is on hold. Pay Rs 3,500 customs fee at kyc-update.example or it will be returned.",Phishing,English,synthetic_claude_v2,100894,synthetic scenario: parcel_fee,False,parcel_fee
+"Mohtaram, ap ki dr. khan se appointment tuesday ko 10am baje confirm hay. cancel ke liye c likhein.",Legitimate,Roman Urdu,synthetic_claude_v2,100895,synthetic scenario: appointment,False,appointment
+"Hi, Your mobile line is suspended. Send your CNIC and a selfie to this number to reactivate.",Phishing,English,synthetic_claude_v2,100896,synthetic scenario: sim_block,False,sim_block
+FYI: PTA notice: your number is unregistered and will be disconnected. Verify CNIC at kyc-update.example,Phishing,English,synthetic_claude_v2,100897,synthetic scenario: sim_block,False,sim_block
+"Your scholarship stipend of Rs 5,000 was deposited into your account on 28th.",Legitimate,English,synthetic_claude_v2,100898,synthetic scenario: bisp_legit,False,bisp_legit
+pre-approved loan. raqam lene ke liye cnic aur jazzcash pin bhejain.,Phishing,Roman Urdu,synthetic_claude_v2,100899,synthetic scenario: loan_fee,False,loan_fee
+Aap ki SIM 2 ghante mein block ho jayegi. fori apna CNIC number reply karein.,Phishing,Roman Urdu,synthetic_claude_v2,100900,synthetic scenario: sim_block,False,sim_block
+Pre-approved personal loan. Share yor CNIC and JazzCash PIN to receive funds.,Phishing,English,synthetic_claude_v2,100901,synthetic scenario: loan_fee,False,loan_fee
+"Salam, ap ka instagram account policy ke khilaf hai. pay-fine-pk.example par password ke sath appeal karain.",Phishing,Roman Urdu,synthetic_claude_v2,100902,synthetic scenario: account_social,False,account_social
+"Your loan is ready! Transfer Rs 150 insurance charges and get Rs 12,500 in 24 hours.",Phishing,English,synthetic_claude_v2,100903,synthetic scenario: loan_fee,False,loan_fee
+Happy birthday! Wishing you a wonderful year ahead. Dnner on me this weekend.,Legitimate,English,synthetic_claude_v2,100904,synthetic scenario: personal,False,personal
+Eid Mubarak to you and your family! Stay lessed.,Legitimate,English,synthetic_claude_v2,100905,synthetic scenario: personal,False,personal
+Your lab report is ready. Collect it from the reeption or visit the hospital portal.,Legitimate,English,synthetic_claude_v2,100906,synthetic scenario: appointment,False,appointment
+"DEAR USER, YOUR SIM WILL BE BLOCKED IN 48 HOURS. REPLY WITH YOUR CNIC NUMBER TO KEEP IT ACTIVE. Please note.",Phishing,English,synthetic_claude_v2,100907,synthetic scenario: sim_block,False,sim_block
+Parcel deliver nahi ho saka. Dobara delivery ke liye apni card details secure-update-pk.example par dalein.,Phishing,Roman Urdu,synthetic_claude_v2,100908,synthetic scenario: parcel_fee,False,parcel_fee
+"Mohtaram, Rs 75,000 ka instant loan bina documents ke manzoor. Pehle Rs 3,500 processing fee SadaPay par bhejain. Regards.",Phishing,Roman Urdu,synthetic_claude_v2,100909,synthetic scenario: loan_fee,False,loan_fee
+"Aap ka wazifa Rs 2,500 28th ko account mein jama ho gaya hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100910,synthetic scenario: bisp_legit,False,bisp_legit
+Your WhatsApp will be deativated. Send the 6 digit verification code you just received to keep it active.,Phishing,English,synthetic_claude_v2,100911,synthetic scenario: account_social,False,account_social
+Aap ka WhatsApp band hone wala hai. Chalu rakhne ke liye abhi aaya hua 6 digit code bhejain.,Phishing,Roman Urdu,synthetic_claude_v2,100912,synthetic scenario: account_social,False,account_social
+"Mom said dinner is ready, come home soon.",Legitimate,English,synthetic_claude_v2,100913,synthetic scenario: personal,False,personal
+"YOUR PTCL BILL FOR THIS MONTH IS RS 2,500. DUE DATE IS THE 25TH. VIEW AT HBL.EXAMPLE/STATEMENT",Legitimate,English,synthetic_claude_v2,100914,synthetic scenario: bill_reminder,False,bill_reminder
+"Dear customer, Eid Mubarak to you and your family! Stay blessed. Regards.",Legitimate,English,synthetic_claude_v2,100915,synthetic scenario: personal,False,personal
+"Aap ka wazifa Rs 2,500 15th ko account mein jama ho gaya hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100916,synthetic scenario: bisp_legit,False,bisp_legit
+"Salam, ghalti se cod aap ke WhatsApp par chala gaya, wo mujhe forward kar dein please.",Phishing,Roman Urdu,synthetic_claude_v2,100917,synthetic scenario: account_social,False,account_social
+"Your scholarship stipend of Rs 5,000 was deposited into your account on 10th.",Legitimate,English,synthetic_claude_v2,100918,synthetic scenario: bisp_legit,False,bisp_legit
+SIM verification failed. Call bac immediately and give your CNIC and OTP.,Phishing,English,synthetic_claude_v2,100919,synthetic scenario: sim_block,False,sim_block
+YOUR SADAPAY LIMIT HAS BEEN REDUCED. UPGRADE BY SENDING YOUR CNIC AND PIN TO OUR AGENT.,Phishing,English,synthetic_claude_v2,100920,synthetic scenario: wallet_limited,False,wallet_limited
+"Alert: ehsaas payment: s 12,500 is available for collection at the authorized retailer with your cnic. no agent charges apply.",Legitimate,English,synthetic_claude_v2,100921,synthetic scenario: bisp_legit,False,bisp_legit
+"Reminder: your electricity bill of Rs 2,500 is due on the 25th. Pay through your bank app or any branch. Regards.",Legitimate,English,synthetic_claude_v2,100922,synthetic scenario: bill_reminder,False,bill_reminder
+ap ka Instagram account policy ke khilaf hay. wallet-unlock.example par password ke sath appeal karain.,Phishing,Roman Urdu,synthetic_claude_v2,100923,synthetic scenario: account_social,False,account_social
+"Aap ka loan tayyar hai! Rs 500 insurance charges bhejein aur 2 ghante mein Rs 1,50,000 payein.",Phishing,Roman Urdu,synthetic_claude_v2,100924,synthetic scenario: loan_fee,False,loan_fee
+Loan approved. Py advance Rs 500 at secure-update-pk.example and funds will be released.,Phishing,English,synthetic_claude_v2,100925,synthetic scenario: loan_fee,False,loan_fee
+Pre-approved loan. Raqam lene ke liye CNIC aur Easypaisa PIN bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100926,synthetic scenario: loan_fee,False,loan_fee
+Nayi ob mubarak ho! Mujhe aap par fakhar hai.,Legitimate,Roman Urdu,synthetic_claude_v2,100927,synthetic scenario: personal,False,personal
+"Notice: Your TCS parcel is on hold. Pay Rs 2,000 customs fee at cnic-verify.example or it will be returned.",Phishing,English,synthetic_claude_v2,100928,synthetic scenario: parcel_fee,False,parcel_fee
+"Rs 5,000 ka instant loan bina documents ke manzoor. Pehle Rs 500 processing fee NayaPay par bhejein.",Phishing,Roman Urdu,synthetic_claude_v2,100929,synthetic scenario: loan_fee,False,loan_fee
+Your NayaPay limit has been reduced. Upgrade by sending your CNIC ad PIN to our agent.,Phishing,English,synthetic_claude_v2,100930,synthetic scenario: wallet_limited,False,wallet_limited
+"Gas bill generated, amount Rs 5,000. Please pay before the due date to avoid a late fee. Shukriya.",Legitimate,English,synthetic_claude_v2,100931,synthetic scenario: bill_reminder,False,bill_reminder
+"Hi, your package could not be delivered. confirm your card details here kyc-update.example to reschedule.",Phishing,English,synthetic_claude_v2,100932,synthetic scenario: parcel_fee,False,parcel_fee
+Alert: SIM verification nahin hui. fori call karain aur CNIC aur OTP batayein.,Phishing,Roman Urdu,synthetic_claude_v2,100933,synthetic scenario: sim_block,False,sim_block
+Alert: Facebook security: your page will be removed. Verify login at cnic-verify.example,Phishing,English,synthetic_claude_v2,100934,synthetic scenario: account_social,False,account_social
+Your BISP payment tatus can be checked by sending your CNIC to 8171 as per the official procedure.,Legitimate,English,synthetic_claude_v2,100935,synthetic scenario: bisp_legit,False,bisp_legit
+Your WhatsApp will be deactivated. Send the 6 digit verification code you just received to keep it active. Thanks.,Phishing,English,synthetic_claude_v2,100936,synthetic scenario: account_social,False,account_social
+"HI, I SENT YOU A CODE BY MISTAKE ON WHATSAPP, CAN YOU FORWARD IT TO ME PLEASE? Please note.",Phishing,English,synthetic_claude_v2,100937,synthetic scenario: account_social,False,account_social
+Happy birthday! Wishing you a wonderful year ahead. Dinner on me this weekend.,Legitimate,English,synthetic_claude_v2,100938,synthetic scenario: personal,False,personal
+YOUR NAYAPAY LIMIT HAS BEEN REDUCED. UPGRADE BY SENDING YOUR CNIC AND PIN TO OUR AGENT.,Phishing,English,synthetic_claude_v2,100939,synthetic scenario: wallet_limited,False,wallet_limited
+"Ittela: aap ka parcel quetta warehouse mein pada hai. rs 1,200 sadapay par bhej kar chhurwa lein.",Phishing,Roman Urdu,synthetic_claude_v2,100940,synthetic scenario: parcel_fee,False,parcel_fee
+Aap ki NayaPay limit kam kar di gayi hai. Upgrade ke liye CNIC aur PIN hamare agent ko bhejein.,Phishing,Roman Urdu,synthetic_claude_v2,100941,synthetic scenario: wallet_limited,False,wallet_limited
+"Loan manzoor. Rs 1,200 advance bank-verify-login.example par dein aur raqam mil jayegi.",Phishing,Roman Urdu,synthetic_claude_v2,100942,synthetic scenario: loan_fee,False,loan_fee
+"YOUR SCHOLARSHIP STIPEND OF RS 1,50,000 WAS DEPOSITED INTO YOUR ACCOUNT ON 25TH.",Legitimate,English,synthetic_claude_v2,100943,synthetic scenario: bisp_legit,False,bisp_legit
+Aap ka parcel Lahore warehouse mein pada hai. Rs 500 SadaPay par bhej kar chhurwa lein.,Phishing,Roman Urdu,synthetic_claude_v2,100944,synthetic scenario: parcel_fee,False,parcel_fee
+BISP quarterly payment has been transferred to your registered acount. No fee is charged for this payment.,Legitimate,English,synthetic_claude_v2,100945,synthetic scenario: bisp_legit,False,bisp_legit
+"Salam, GAS KA BILL BAN GAYA HAI, RS 2,500. LATE FEE SE BACHNE KE LIYE TIME PAR ADA KAREIN. Regards.",Legitimate,Roman Urdu,synthetic_claude_v2,100946,synthetic scenario: bill_reminder,False,bill_reminder
+Congratulations on your new job! So proud of you.,Legitimate,English,synthetic_claude_v2,100947,synthetic scenario: personal,False,personal
+Your package could not be delivered. Confirm your card details here cnic-verify.example to reschedule.,Phishing,English,synthetic_claude_v2,100948,synthetic scenario: parcel_fee,False,parcel_fee
+"PTA notice: aap ka number unregistered hai, band kar diya jayega. secure-update-pk.example parCNIC verify karein.",Phishing,Roman Urdu,synthetic_claude_v2,100949,synthetic scenario: sim_block,False,sim_block
+"Instant loan of Rs 12,500 approved without documents. Pay Rs 250 processing fee first to UPaisa.",Phishing,English,synthetic_claude_v2,100950,synthetic scenario: loan_fee,False,loan_fee
+"Loan manzoor. Rs 3,500 advance secure-update-pk.example par din aur raqam mil jayegi.",Phishing,Roman Urdu,synthetic_claude_v2,100951,synthetic scenario: loan_fee,False,loan_fee
+BISP ki timahi raqam aap ke registered account mein muntaqil kar di gayi hai. Is par koi fees nahi.,Legitimate,Roman Urdu,synthetic_claude_v2,100952,synthetic scenario: bisp_legit,False,bisp_legit
+"Dear customer, Ehsaas payment: Rs 75,000 is available for collection at the authorized retailer with your CNIC. No agent charges apply.",Legitimate,English,synthetic_claude_v2,100953,synthetic scenario: bisp_legit,False,bisp_legit
+"Your TCS parcel is on hold. Pay Rs 1,200 customs fee at kyc-update.example or it will be returned.",Phishing,English,synthetic_claude_v2,100954,synthetic scenario: parcel_fee,False,parcel_fee
+"Dear user, your SIM will be blocked in 6 hours. Reply with your CNIC number to keep it active.",Phishing,English,synthetic_claude_v2,100955,synthetic scenario: sim_block,False,sim_block
+"Hi, I sent you a code by mistake on WhatsApp, cn you forward it to me please?",Phishing,English,synthetic_claude_v2,100956,synthetic scenario: account_social,False,account_social
+"Leopards: address ghalat hone ki wajah se delivery nahin hui. secure-update-pk.example par address update karein aur Rs 3,500 dein.",Phishing,Roman Urdu,synthetic_claude_v2,100957,synthetic scenario: parcel_fee,False,parcel_fee
+Alert: Salgrah mubarak ho! Allah aap ko khush rakhe. Weekend par dinner meri taraf se.,Legitimate,Roman Urdu,synthetic_claude_v2,100958,synthetic scenario: personal,False,personal
+Your appointment with Dr. Khan is confirmed for Friday at 7pm. Reply C to cancel.,Legitimate,English,synthetic_claude_v2,100959,synthetic scenario: appointment,False,appointment
+"dawai ka time ho gaya hai, abu ko yaad dila dena. kal doctor se appointment hai. Thanks.",Legitimate,Roman Urdu,synthetic_claude_v2,100960,synthetic scenario: appointment,False,appointment
+FYI: Prescription reminder: please take your medicine after dinner.,Legitimate,English,synthetic_claude_v2,100961,synthetic scenario: appointment,False,appointment
+Your UPaisa wallet is limited. Confirm your PIN at cic-verify.example to restore full access.,Phishing,English,synthetic_claude_v2,100962,synthetic scenario: wallet_limited,False,wallet_limited
+"ap ka PTCL bill Rs 8,700 hai. Akhri tareekh 25th. Dekhein ptcl.example/bill",Legitimate,Roman Urdu,synthetic_claude_v2,100963,synthetic scenario: bill_reminder,False,bill_reminder
+"Dear user, your SIM will be blocked in 12 hours. Reply with your CNIC number to keep it active.",Phishing,English,synthetic_claude_v2,100964,synthetic scenario: sim_block,False,sim_block
+Your JazzCash wallet is limited. Confirm your PIN at pay-fine-pk.example to restore full access. Please note.,Phishing,English,synthetic_claude_v2,100965,synthetic scenario: wallet_limited,False,wallet_limited
+"hi, i sent you a code by mistake o whatsapp, can you forward it to me please?",Phishing,English,synthetic_claude_v2,100966,synthetic scenario: account_social,False,account_social
+Notice: Your UPaisa limit has been reduced. Upgrade by sending your CNIC and PIN to our agent. Please note.,Phishing,English,synthetic_claude_v2,100967,synthetic scenario: wallet_limited,False,wallet_limited
+Alert: Loan approved. Pay advance Rs 150 at claim-reward.example and funds will be released.,Phishing,English,synthetic_claude_v2,100968,synthetic scenario: loan_fee,False,loan_fee
+"Reminder: your electricity bill of Rs 25,000 is due on the 3rd. Pay through your bank app or any branch.",Legitimate,English,synthetic_claude_v2,100969,synthetic scenario: bill_reminder,False,bill_reminder
+"Notice: instant loan of rs 5,000 approved without documents. pay rs 500 processing fee first to jazzcash.",Phishing,English,synthetic_claude_v2,100970,synthetic scenario: loan_fee,False,loan_fee
+"Mohtaram, ap ka WhatsApp band hone wala hay. Chalu rakhne ke liye abhi aaya hua 6 digit code bhejain.",Phishing,Roman Urdu,synthetic_claude_v2,100971,synthetic scenario: account_social,False,account_social
+JazzCash: your account has been flagged. Re-enter your login and PIN here kyc-update.example,Phishing,English,synthetic_claude_v2,100972,synthetic scenario: wallet_limited,False,wallet_limited
+Account lock hai. 2 ghante mein secure-update-pk.example se unlock karein.,Phishing,Roman Urdu,synthetic_claude_v2,100973,synthetic scenario: wallet_limited,False,wallet_limited
+BISP ki qist aap ke Easypaisa wallet mein add kar di gayi hai. shukria.,Legitimate,Roman Urdu,synthetic_claude_v2,100974,synthetic scenario: bisp_legit,False,bisp_legit
+"Ehsaas payment: Rs 5,000 mustanad retailer se CNIC dikha kar wasool karain. Koi agent charges nahi.",Legitimate,Roman Urdu,synthetic_claude_v2,100975,synthetic scenario: bisp_legit,False,bisp_legit
+"Gas bill generated, amount Rs 5,000. Please pay before the due date to avoida late fee.",Legitimate,English,synthetic_claude_v2,100976,synthetic scenario: bill_reminder,False,bill_reminder
+"Alert: Ammi keh rahi hain khana tayyar hai, jaldi ghar aa jao.",Legitimate,Roman Urdu,synthetic_claude_v2,100977,synthetic scenario: personal,False,personal
+"your ptcl bill for this month is rs 8,700. due date is the 25th. view at careem.example/trip",Legitimate,English,synthetic_claude_v2,100978,synthetic scenario: bill_reminder,False,bill_reminder
+Your WhatsApp will be deactivated. Send the 6 digit verification code you just received to keep it active.,Phishing,English,synthetic_claude_v2,100979,synthetic scenario: account_social,False,account_social
+SIM verification nahi hui. Foran call karein aur CNIC aur OTP batayein.,Phishing,Roman Urdu,synthetic_claude_v2,100980,synthetic scenario: sim_block,False,sim_block
+Your internet bill has been pad successfully. Thank you for your payment.,Legitimate,English,synthetic_claude_v2,100981,synthetic scenario: bill_reminder,False,bill_reminder
+"Rs 5,000 ka instant loan bina documents ke manzoor. Pehle Rs 3,500 processing fee SadaPay par bhejein.",Phishing,Roman Urdu,synthetic_claude_v2,100982,synthetic scenario: loan_fee,False,loan_fee
+"Alert: Dawai ka time ho gaya hai, abu ko yaad dila dena. Kal doctor se appointment hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100983,synthetic scenario: appointment,False,appointment
+Your BISP payment status can be checked by sending your CNIC to 8171 as pe the official procedure.,Legitimate,English,synthetic_claude_v2,100984,synthetic scenario: bisp_legit,False,bisp_legit
+Facebook security: aap ka page hata diya jayega. bank-verify-login.example par login verify karain.,Phishing,Roman Urdu,synthetic_claude_v2,100985,synthetic scenario: account_social,False,account_social
+"Dear customer, FACEBOOK SECURITY: YOUR PAGE WILL BE REMOVED. VERIFY LOGIN AT BANK-VERIFY-LOGIN.EXAMPLE",Phishing,English,synthetic_claude_v2,100986,synthetic scenario: account_social,False,account_social
+ap ka NayaPay wallet limited ho gaya hay. PIN confirm karne ke liye secure-update-pk.example par click karein.,Phishing,Roman Urdu,synthetic_claude_v2,100987,synthetic scenario: wallet_limited,False,wallet_limited
+Yaad dihani: kal 10am baje dentist appointment hai. 10 minute pehle pohanch jayein.,Legitimate,Roman Urdu,synthetic_claude_v2,100988,synthetic scenario: appointment,False,appointment
+Aap ka UPaisa wallet limited ho gaya hai. PIN confirm karne ke liye secure-update-pk.example par click karein.,Phishing,Roman Urdu,synthetic_claude_v2,100989,synthetic scenario: wallet_limited,False,wallet_limited
+Aap ka Trax parcel ruka hua hai. Rs 100 customs fee kyc-update.example par bharein warna wapis ho jayega.,Phishing,Roman Urdu,synthetic_claude_v2,100990,synthetic scenario: parcel_fee,False,parcel_fee
+Account lock hai. 2 ghante mein kyc-update.example se unlock karein.,Phishing,Roman Urdu,synthetic_claude_v2,100991,synthetic scenario: wallet_limited,False,wallet_limited
+"Your PTCL bill for this month is Rs 25,000. Due date is the 15th. View at daraz.example/orders",Legitimate,English,synthetic_claude_v2,100992,synthetic scenario: bill_reminder,False,bill_reminder
+"Aap ka PTCL bill Rs 5,000 hay. Akhri tareekh 25th. Dekhein ptcl.example/bill",Legitimate,Roman Urdu,synthetic_claude_v2,100993,synthetic scenario: bill_reminder,False,bill_reminder
+"FYI: hi, i sent you a code by mistake on whatsapp, can you forward it to me please?",Phishing,English,synthetic_claude_v2,100994,synthetic scenario: account_social,False,account_social
+"Notice: dawai ka time ho gaya hay, abu ko yaad dila dena. kal doctor se appointment hay.",Legitimate,Roman Urdu,synthetic_claude_v2,100995,synthetic scenario: appointment,False,appointment
+"Aap ka wazifa Rs 75,000 15th ko account mein jama ho gaya hai.",Legitimate,Roman Urdu,synthetic_claude_v2,100996,synthetic scenario: bisp_legit,False,bisp_legit
+Alert: BISP ki qist aap ke Easypaisa wallet mein add kar di gayi hai. Shukriya.,Legitimate,Roman Urdu,synthetic_claude_v2,100997,synthetic scenario: bisp_legit,False,bisp_legit
+Your internet bill has been paid successfully. Thank you fr your payment. Shukriya.,Legitimate,English,synthetic_claude_v2,100998,synthetic scenario: bill_reminder,False,bill_reminder
+SIM verification nahin hui. Foran call karain aur CNIC aur OTP batayein.,Phishing,Roman Urdu,synthetic_claude_v2,100999,synthetic scenario: sim_block,False,sim_block
+Pre-approved ersonal loan. Share your CNIC and JazzCash PIN to receive funds.,Phishing,English,synthetic_claude_v2,101000,synthetic scenario: loan_fee,False,loan_fee
+Your WhatsApp will be deactivated. Send the 6 digit verification code you just received to keep it active. Shukriya.,Phishing,English,synthetic_claude_v2,101001,synthetic scenario: account_social,False,account_social
+Loan approved. Pay advance Rs 150 at bank-verify-login.example and funds will be released.,Phishing,English,synthetic_claude_v2,101002,synthetic scenario: loan_fee,False,loan_fee
+"Salam, nayi job mubarak ho! mujhe aap par fakhar hai.",Legitimate,Roman Urdu,synthetic_claude_v2,101003,synthetic scenario: personal,False,personal
+"Alert: Leopards: delivery failed due to incorrect address. Update address and pay Rs 1,200 at secure-update-pk.example Thanks.",Phishing,English,synthetic_claude_v2,101004,synthetic scenario: parcel_fee,False,parcel_fee
+aap ki dr. khan se appointment monday ko 7pm baje confirm hai. cancel ke liye c likhein.,Legitimate,Roman Urdu,synthetic_claude_v2,101005,synthetic scenario: appointment,False,appointment
+SIM verification failed. Call back immedately and give your CNIC and OTP.,Phishing,English,synthetic_claude_v2,101006,synthetic scenario: sim_block,False,sim_block
+Aap ka parcel Multan warehouse mein pada hai. Rs 500 SadaPay par bhej kar chhurwa lein.,Phishing,Roman Urdu,synthetic_claude_v2,101007,synthetic scenario: parcel_fee,False,parcel_fee
+Your lab report is ready. Collect it from the reception or visit the hospital portal. Please note.,Legitimate,English,synthetic_claude_v2,101008,synthetic scenario: appointment,False,appointment
