@@ -1,6 +1,6 @@
 # AI-Enhanced Cybersecurity for Roman Urdu Phishing Detection
 
-An AI-powered phishing detection system designed to identify suspicious and legitimate SMS messages written in English, Urdu, and Roman Urdu. The project combines machine learning, Natural Language Processing (NLP), and external URL reputation checking to help detect potential phishing attempts.
+An AI-powered phishing detection system designed to identify suspicious and legitimate SMS messages written in English, Urdu, and Roman Urdu. The project combines Machine Learning, Natural Language Processing (NLP), and external URL reputation checking to help detect potential phishing attempts.
 
 ## About the Project
 
@@ -24,25 +24,25 @@ The project was developed as a Final Year Project (FYP) at Mehran University of 
 ## Screenshots
 
 ### 1. Project Overview
-![About Project](assets/screenshots/about-project.jpeg)
+![About Project](assets/about-project.jpeg)
 
 ### 2. Application Homepage
-![Home Page](assets/screenshots/home-page.jpeg)
+![Home Page](assets/home-page.jpeg)
 
 ### 3. Urdu Phishing Detection
-![Urdu Phishing](assets/screenshots/urdu-phishing.jpeg)
+![Urdu Phishing](assets/urdu-phishing.jpeg)
 
 ### 4. Urdu Legitimate Message
-![Urdu Legitimate](assets/screenshots/urdu-legitimate.jpeg)
+![Urdu Legitimate](assets/urdu-legitimate.jpeg)
 
 ### 5. Roman Urdu Phishing Detection
-![Roman Urdu Phishing](assets/screenshots/roman-urdu-phishing.jpeg)
+![Roman Urdu Phishing](assets/roman-urdu-phishing.jpeg)
 
 ### 6. Roman Urdu Legitimate Message
-![Roman Urdu Legitimate](assets/screenshots/roman-urdu-legitimate.jpeg)
+![Roman Urdu Legitimate](assets/roman-urdu-legitimate.jpeg)
 
 ### 7. English Legitimate Message
-![English Legitimate](assets/screenshots/english-legitimate.jpeg)
+![English Legitimate](assets/english-legitimate.jpeg)
 
 ## Machine Learning Models
 
@@ -110,7 +110,13 @@ roman-urdu-phishing-detection/
 ├── templates/
 │
 ├── assets/
-│   └── screenshots/
+│   ├── about-project.jpeg
+│   ├── home-page.jpeg
+│   ├── urdu-phishing.jpeg
+│   ├── urdu-legitimate.jpeg
+│   ├── roman-urdu-phishing.jpeg
+│   ├── roman-urdu-legitimate.jpeg
+│   └── english-legitimate.jpeg
 │
 ├── app.py
 ├── .gitignore
@@ -179,10 +185,12 @@ Open the local address displayed in your terminal to access the application.
 - Rayyan Khalil — 22BSCYS025
 - Aliza Abbasi — 22BSCYS023
 
-**Supervisor:** Dr. Umair Ahmed Korai  
+**Supervisor:** Dr. Umair Ahmed Korai
+
 **Co-Supervisor:** Engr. Unzela Talpur
 
-**Department:** Telecommunication Engineering  
+**Department:** Telecommunication Engineering
+
 **University:** Mehran University of Engineering and Technology (MUET), Jamshoro, Pakistan.
 
 ## Academic Project
